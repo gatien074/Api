@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eef1ec" />
+    <meta name="description" content="Interface locale de l'IA de prédiction de matchs de football." />
+    <title>pronostic — matchs du jour</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#detail">Aller au détail du match</a>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-name">pronostic<span class="brand-dot">.</span></span>
+        <span class="brand-badge mono" id="model-version">v2</span>
+      </div>
+      <p class="topbar-meta mono">
+        <span id="today">—</span>
+        <span class="sep" aria-hidden="true">/</span>
+        <span id="model-status">Chargement…</span>
+      </p>
+    </header>
+
+    <main class="layout">
+      <aside class="rail" aria-labelledby="rail-title">
+        <div class="rail-head">
+          <h1 id="rail-title" class="rail-title">Matchs du jour</h1>
+          <p id="count" class="rail-count mono">—</p>
+          <button id="open-sim" class="btn btn-sim" type="button">Simuler un match</button>
+        </div>
+
+        <ul id="list" class="match-list" aria-label="Liste des matchs du jour"></ul>
+
+        <p id="empty" class="rail-empty" hidden>
+          Aucun match aujourd’hui. Lance <span class="mono">auto_today.bat</span> pour rafraîchir.
+        </p>
+      </aside>
+
+      <article id="detail" class="detail" aria-labelledby="detail-title" tabindex="-1">
+        <p class="placeholder">Chargement des pronostics…</p>
+      </article>
+    </main>
+
+    <p id="announcer" class="sr-only" aria-live="polite"></p>
+
+    <dialog id="sim-dialog" class="dialog" aria-labelledby="sim-title">
+      <form id="sim-form" class="dialog-form" novalidate>
+        <div class="dialog-head">
+          <h2 id="sim-title" class="dialog-title">Simuler un match</h2>
+          <button id="close-sim" class="btn-close" type="button" aria-label="Fermer la fenêtre">
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
+
+        <div class="field">
+          <label for="sim-home">Équipe à domicile</label>
+          <input
+            id="sim-home"
+            name="home"
+            type="text"
+            list="team-list"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Paris Saint-Germain"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="sim-away">Équipe à l’extérieur</label>
+          <input
+            id="sim-away"
+            name="away"
+            type="text"
+            list="team-list"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Olympique de Marseille"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="sim-league">Compétition</label>
+          <select id="sim-league" name="league">
+            <option value="">Déduire du modèle</option>
+          </select>
+        </div>
+
+        <datalist id="team-list"></datalist>
+
+        <p id="sim-error" class="form-error" role="alert" hidden></p>
+
+        <div class="dialog-actions">
+          <button class="btn btn-primary" type="submit">Prédire</button>
+          <button class="btn btn-quiet" type="button" id="cancel-sim">Annuler</button>
+        </div>
+      </form>
+    </dialog>
+
+    <footer class="foot">
+      <p>
+        Modèle statistique (Poisson + forêt aléatoire calibrée). Les probabilités sont des
+        estimations, jamais des certitudes.
+      </p>
+      <p class="mono" id="foot-meta"></p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

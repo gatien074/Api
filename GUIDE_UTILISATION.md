@@ -2,6 +2,24 @@
 
 ## 🚀 Démarrage rapide
 
+### 0. Interface web (le plus simple)
+Double-cliquez sur `lancer_interface.bat`. L'interface s'ouvre dans le
+navigateur sur `http://127.0.0.1:8000` et reste locale à votre machine.
+
+Elle permet de :
+
+- parcourir les matchs du jour, groupés par compétition ;
+- voir les probabilités 1X2, les buts attendus et la grille de tous les scores ;
+- comparer les statistiques des deux équipes (Elo, forme, domicile/extérieur) ;
+- simuler n'importe quel match entre deux équipes du modèle.
+
+Le serveur se lance aussi à la main :
+
+```bash
+python web/server.py
+```
+
+
 ### 1. Prédire un match spécifique
 ```bash
 python predict.py "Paris Saint Germain" "Marseille" --league "Ligue 1"
@@ -123,6 +141,12 @@ API-Sports (repli) :
 appIA/
 ├── auto_predict.py               # Prédictions automatiques (multi-championnats)
 ├── scheduler.py                  # Planificateur (cron)
+├── lancer_interface.bat          # Ouvre l'interface web
+├── web/                          # Interface web (serveur + page)
+│   ├── server.py                 # Serveur local (http://127.0.0.1:8000)
+│   ├── index.html
+│   ├── styles.css
+│   └── app.js
 ├── run_predictions.bat           # Script Windows (double-clic)
 ├── auto_today.bat                # Pronostics du jour (toutes les 3h)
 ├── retrain_weekly.bat            # Réentraînement hebdomadaire
