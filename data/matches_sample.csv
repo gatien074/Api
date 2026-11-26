@@ -1,0 +1,175 @@
+date,league,home_team,away_team,home_score,away_score
+2022-08-12,Bundesliga,Bayern München,VfB Stuttgart,1,0
+2022-08-12,La Liga,Real Madrid,Valencia CF,1,0
+2022-08-12,Ligue 1,Paris Saint-Germain,RC Lens,1,0
+2022-08-15,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,2,1
+2022-08-15,La Liga,FC Barcelona,Sevilla FC,0,0
+2022-08-15,Ligue 1,Olympique de Marseille,Stade Rennais,0,0
+2022-08-16,Bundesliga,RB Leipzig,Eintracht Frankfurt,2,1
+2022-08-16,La Liga,Atlético de Madrid,Real Sociedad,1,3
+2022-08-16,Ligue 1,AS Monaco,OGC Nice,0,0
+2022-08-19,Ligue 1,Olympique Lyonnais,LOSC Lille,0,0
+2022-09-23,Ligue 1,Paris Saint-Germain,Stade Rennais,0,3
+2022-09-26,Ligue 1,RC Lens,OGC Nice,2,0
+2022-09-27,Ligue 1,Olympique de Marseille,LOSC Lille,5,0
+2022-09-30,Ligue 1,AS Monaco,Olympique Lyonnais,0,0
+2022-10-09,Bundesliga,Bayern München,Bayer 04 Leverkusen,2,1
+2022-10-09,La Liga,Real Madrid,Sevilla FC,2,0
+2022-10-12,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,5,0
+2022-10-12,La Liga,Valencia CF,Real Sociedad,0,0
+2022-10-13,Bundesliga,Borussia Dortmund,RB Leipzig,1,0
+2022-10-13,La Liga,FC Barcelona,Atlético de Madrid,7,2
+2022-11-03,Ligue 1,Paris Saint-Germain,OGC Nice,0,0
+2022-11-06,Ligue 1,Stade Rennais,LOSC Lille,0,0
+2022-11-07,Ligue 1,RC Lens,Olympique Lyonnais,0,0
+2022-11-10,Ligue 1,Olympique de Marseille,AS Monaco,0,0
+2022-12-06,Bundesliga,Bayern München,Eintracht Frankfurt,5,0
+2022-12-06,La Liga,Real Madrid,Real Sociedad,2,1
+2022-12-09,Bundesliga,Bayer 04 Leverkusen,RB Leipzig,1,5
+2022-12-09,La Liga,Sevilla FC,Atlético de Madrid,0,0
+2022-12-10,Bundesliga,VfB Stuttgart,Borussia Dortmund,0,0
+2022-12-10,La Liga,Valencia CF,FC Barcelona,0,0
+2022-12-15,Ligue 1,Paris Saint-Germain,LOSC Lille,3,8
+2022-12-18,Ligue 1,OGC Nice,Olympique Lyonnais,0,0
+2022-12-19,Ligue 1,Stade Rennais,AS Monaco,0,2
+2022-12-22,Ligue 1,RC Lens,Olympique de Marseille,1,2
+2023-01-25,Ligue 1,Paris Saint-Germain,Olympique Lyonnais,3,3
+2023-01-28,Ligue 1,LOSC Lille,AS Monaco,2,0
+2023-01-29,Ligue 1,OGC Nice,Olympique de Marseille,1,3
+2023-02-01,Ligue 1,Stade Rennais,RC Lens,0,0
+2023-02-03,Bundesliga,Bayern München,RB Leipzig,4,2
+2023-02-03,La Liga,Real Madrid,Atlético de Madrid,0,0
+2023-02-06,Bundesliga,Eintracht Frankfurt,Borussia Dortmund,2,0
+2023-02-06,La Liga,Real Sociedad,FC Barcelona,0,2
+2023-02-07,Bundesliga,Bayer 04 Leverkusen,VfB Stuttgart,1,0
+2023-02-07,La Liga,Sevilla FC,Valencia CF,0,0
+2023-03-08,Ligue 1,Paris Saint-Germain,AS Monaco,10,0
+2023-03-11,Ligue 1,Olympique Lyonnais,Olympique de Marseille,0,0
+2023-03-12,Ligue 1,LOSC Lille,RC Lens,2,3
+2023-03-15,Ligue 1,OGC Nice,Stade Rennais,0,0
+2023-04-02,Bundesliga,Bayern München,Borussia Dortmund,0,0
+2023-04-02,La Liga,Real Madrid,FC Barcelona,0,1
+2023-04-05,Bundesliga,RB Leipzig,VfB Stuttgart,2,0
+2023-04-05,La Liga,Atlético de Madrid,Valencia CF,1,0
+2023-04-06,Bundesliga,Eintracht Frankfurt,Bayer 04 Leverkusen,0,0
+2023-04-06,La Liga,Real Sociedad,Sevilla FC,2,0
+2023-04-18,Ligue 1,Paris Saint-Germain,Olympique de Marseille,1,3
+2023-04-21,Ligue 1,AS Monaco,RC Lens,4,0
+2023-04-22,Ligue 1,Olympique Lyonnais,Stade Rennais,1,5
+2023-04-25,Ligue 1,LOSC Lille,OGC Nice,0,3
+2023-08-12,Bundesliga,Bayern München,VfB Stuttgart,0,0
+2023-08-12,La Liga,Real Madrid,Valencia CF,1,5
+2023-08-12,Ligue 1,Paris Saint-Germain,RC Lens,0,0
+2023-08-15,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,1,1
+2023-08-15,La Liga,FC Barcelona,Sevilla FC,0,0
+2023-08-15,Ligue 1,Olympique de Marseille,Stade Rennais,1,0
+2023-08-16,Bundesliga,RB Leipzig,Eintracht Frankfurt,3,1
+2023-08-16,La Liga,Atlético de Madrid,Real Sociedad,2,0
+2023-08-16,Ligue 1,AS Monaco,OGC Nice,0,0
+2023-08-19,Ligue 1,Olympique Lyonnais,LOSC Lille,2,0
+2023-09-23,Ligue 1,Paris Saint-Germain,Stade Rennais,8,0
+2023-09-26,Ligue 1,RC Lens,OGC Nice,1,0
+2023-09-27,Ligue 1,Olympique de Marseille,LOSC Lille,0,0
+2023-09-30,Ligue 1,AS Monaco,Olympique Lyonnais,2,2
+2023-10-09,Bundesliga,Bayern München,Bayer 04 Leverkusen,4,0
+2023-10-09,La Liga,Real Madrid,Sevilla FC,0,0
+2023-10-12,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,3,1
+2023-10-12,La Liga,Valencia CF,Real Sociedad,4,0
+2023-10-13,Bundesliga,Borussia Dortmund,RB Leipzig,0,0
+2023-10-13,La Liga,FC Barcelona,Atlético de Madrid,0,2
+2023-11-03,Ligue 1,Paris Saint-Germain,OGC Nice,1,1
+2023-11-06,Ligue 1,Stade Rennais,LOSC Lille,0,0
+2023-11-07,Ligue 1,RC Lens,Olympique Lyonnais,0,0
+2023-11-10,Ligue 1,Olympique de Marseille,AS Monaco,0,0
+2023-12-07,Bundesliga,Bayern München,Eintracht Frankfurt,2,0
+2023-12-07,La Liga,Real Madrid,Real Sociedad,2,0
+2023-12-10,Bundesliga,Bayer 04 Leverkusen,RB Leipzig,0,0
+2023-12-10,La Liga,Sevilla FC,Atlético de Madrid,0,1
+2023-12-11,Bundesliga,VfB Stuttgart,Borussia Dortmund,2,0
+2023-12-11,La Liga,Valencia CF,FC Barcelona,0,0
+2023-12-15,Ligue 1,Paris Saint-Germain,LOSC Lille,0,0
+2023-12-18,Ligue 1,OGC Nice,Olympique Lyonnais,6,0
+2023-12-19,Ligue 1,Stade Rennais,AS Monaco,0,0
+2023-12-22,Ligue 1,RC Lens,Olympique de Marseille,1,0
+2024-01-26,Ligue 1,Paris Saint-Germain,Olympique Lyonnais,0,0
+2024-01-29,Ligue 1,LOSC Lille,AS Monaco,1,0
+2024-01-30,Ligue 1,OGC Nice,Olympique de Marseille,2,3
+2024-02-02,Ligue 1,Stade Rennais,RC Lens,2,0
+2024-02-03,Bundesliga,Bayern München,RB Leipzig,1,1
+2024-02-03,La Liga,Real Madrid,Atlético de Madrid,1,0
+2024-02-06,Bundesliga,Eintracht Frankfurt,Borussia Dortmund,2,4
+2024-02-06,La Liga,Real Sociedad,FC Barcelona,1,1
+2024-02-07,Bundesliga,Bayer 04 Leverkusen,VfB Stuttgart,0,0
+2024-02-07,La Liga,Sevilla FC,Valencia CF,1,0
+2024-03-08,Ligue 1,Paris Saint-Germain,AS Monaco,0,0
+2024-03-11,Ligue 1,Olympique Lyonnais,Olympique de Marseille,2,2
+2024-03-12,Ligue 1,LOSC Lille,RC Lens,2,0
+2024-03-15,Ligue 1,OGC Nice,Stade Rennais,0,0
+2024-04-02,Bundesliga,Bayern München,Borussia Dortmund,0,0
+2024-04-02,La Liga,Real Madrid,FC Barcelona,3,3
+2024-04-05,Bundesliga,RB Leipzig,VfB Stuttgart,2,0
+2024-04-05,La Liga,Atlético de Madrid,Valencia CF,1,2
+2024-04-06,Bundesliga,Eintracht Frankfurt,Bayer 04 Leverkusen,2,0
+2024-04-06,La Liga,Real Sociedad,Sevilla FC,0,0
+2024-04-18,Ligue 1,Paris Saint-Germain,Olympique de Marseille,2,1
+2024-04-21,Ligue 1,AS Monaco,RC Lens,2,0
+2024-04-22,Ligue 1,Olympique Lyonnais,Stade Rennais,1,0
+2024-04-25,Ligue 1,LOSC Lille,OGC Nice,1,0
+2024-08-12,Bundesliga,Bayern München,VfB Stuttgart,1,1
+2024-08-12,La Liga,Real Madrid,Valencia CF,0,2
+2024-08-12,Ligue 1,Paris Saint-Germain,RC Lens,1,0
+2024-08-15,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,4,1
+2024-08-15,La Liga,FC Barcelona,Sevilla FC,3,6
+2024-08-15,Ligue 1,Olympique de Marseille,Stade Rennais,2,0
+2024-08-16,Bundesliga,RB Leipzig,Eintracht Frankfurt,0,2
+2024-08-16,La Liga,Atlético de Madrid,Real Sociedad,2,0
+2024-08-16,Ligue 1,AS Monaco,OGC Nice,5,0
+2024-08-19,Ligue 1,Olympique Lyonnais,LOSC Lille,1,0
+2024-09-23,Ligue 1,Paris Saint-Germain,Stade Rennais,0,1
+2024-09-26,Ligue 1,RC Lens,OGC Nice,2,0
+2024-09-27,Ligue 1,Olympique de Marseille,LOSC Lille,0,0
+2024-09-30,Ligue 1,AS Monaco,Olympique Lyonnais,0,3
+2024-10-09,Bundesliga,Bayern München,Bayer 04 Leverkusen,0,2
+2024-10-09,La Liga,Real Madrid,Sevilla FC,2,0
+2024-10-12,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,0,0
+2024-10-12,La Liga,Valencia CF,Real Sociedad,0,0
+2024-10-13,Bundesliga,Borussia Dortmund,RB Leipzig,1,0
+2024-10-13,La Liga,FC Barcelona,Atlético de Madrid,0,1
+2024-11-03,Ligue 1,Paris Saint-Germain,OGC Nice,0,1
+2024-11-06,Ligue 1,Stade Rennais,LOSC Lille,2,3
+2024-11-07,Ligue 1,RC Lens,Olympique Lyonnais,1,0
+2024-11-10,Ligue 1,Olympique de Marseille,AS Monaco,5,0
+2024-12-06,Bundesliga,Bayern München,Eintracht Frankfurt,0,2
+2024-12-06,La Liga,Real Madrid,Real Sociedad,1,0
+2024-12-09,Bundesliga,Bayer 04 Leverkusen,RB Leipzig,0,0
+2024-12-09,La Liga,Sevilla FC,Atlético de Madrid,0,0
+2024-12-10,Bundesliga,VfB Stuttgart,Borussia Dortmund,1,1
+2024-12-10,La Liga,Valencia CF,FC Barcelona,7,1
+2024-12-15,Ligue 1,Paris Saint-Germain,LOSC Lille,0,0
+2024-12-18,Ligue 1,OGC Nice,Olympique Lyonnais,0,0
+2024-12-19,Ligue 1,Stade Rennais,AS Monaco,1,0
+2024-12-22,Ligue 1,RC Lens,Olympique de Marseille,1,0
+2025-01-25,Ligue 1,Paris Saint-Germain,Olympique Lyonnais,3,2
+2025-01-28,Ligue 1,LOSC Lille,AS Monaco,2,0
+2025-01-29,Ligue 1,OGC Nice,Olympique de Marseille,0,0
+2025-02-01,Ligue 1,Stade Rennais,RC Lens,3,0
+2025-02-03,Bundesliga,Bayern München,RB Leipzig,4,3
+2025-02-03,La Liga,Real Madrid,Atlético de Madrid,1,1
+2025-02-06,Bundesliga,Eintracht Frankfurt,Borussia Dortmund,0,0
+2025-02-06,La Liga,Real Sociedad,FC Barcelona,2,0
+2025-02-07,Bundesliga,Bayer 04 Leverkusen,VfB Stuttgart,2,0
+2025-02-07,La Liga,Sevilla FC,Valencia CF,2,1
+2025-03-08,Ligue 1,Paris Saint-Germain,AS Monaco,5,0
+2025-03-11,Ligue 1,Olympique Lyonnais,Olympique de Marseille,0,0
+2025-03-12,Ligue 1,LOSC Lille,RC Lens,3,0
+2025-03-15,Ligue 1,OGC Nice,Stade Rennais,2,0
+2025-04-02,Bundesliga,Bayern München,Borussia Dortmund,4,0
+2025-04-02,La Liga,Real Madrid,FC Barcelona,2,5
+2025-04-05,Bundesliga,RB Leipzig,VfB Stuttgart,0,0
+2025-04-05,La Liga,Atlético de Madrid,Valencia CF,0,1
+2025-04-06,Bundesliga,Eintracht Frankfurt,Bayer 04 Leverkusen,3,2
+2025-04-06,La Liga,Real Sociedad,Sevilla FC,0,0
+2025-04-18,Ligue 1,Paris Saint-Germain,Olympique de Marseille,3,0
+2025-04-21,Ligue 1,AS Monaco,RC Lens,0,0
+2025-04-22,Ligue 1,Olympique Lyonnais,Stade Rennais,2,0
+2025-04-25,Ligue 1,LOSC Lille,OGC Nice,0,0

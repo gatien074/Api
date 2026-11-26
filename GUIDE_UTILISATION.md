@@ -1,0 +1,195 @@
+# ⚽ IA de Prédiction de Matchs de Football - Guide d'utilisation
+
+## 🚀 Démarrage rapide
+
+### 1. Prédire un match spécifique
+```bash
+python predict.py "Paris Saint Germain" "Marseille" --league "Ligue 1"
+```
+
+Le championnat est affiché dans le résultat. Après chaque réentraînement, le
+rapport indique aussi un niveau de **confiance des données** : il reflète le
+volume d'historique disponible et la netteté de la probabilité, ce n'est pas
+une garantie de résultat.
+
+### 2. Prédictions automatiques (tous les matchs)
+```bash
+# Prédire aujourd'hui → J+8 de Ligue 1 avec GOAL API
+python auto_predict.py --provider goal --league "Ligue 1" --days 8
+
+# Les cinq grands championnats :
+python auto_predict.py --provider goal --league "Premier League" --days 8
+python auto_predict.py --provider goal --league "La Liga" --days 8
+python auto_predict.py --provider goal --league "Bundesliga" --days 8
+python auto_predict.py --provider goal --league "Serie A" --days 8
+python auto_predict.py --provider goal --league "Champions League" --days 8
+python auto_predict.py --provider goal --league "UEFA Europa League" --days 8
+
+# Les cinq grands championnats + compétitions UEFA en une fois
+python auto_predict.py --provider goal --days 8 --estimate-new-teams --output predictions_all.json
+```
+
+### 3. Planificateur automatique
+```bash
+# Toutes les 6 heures
+python scheduler.py --provider goal --league "Ligue 1" --estimate-new-teams
+
+# Toutes les 12 heures
+python scheduler.py --provider goal --league "Ligue 1" --hours 12
+
+# Une seule exécution
+python scheduler.py --provider goal --league "Ligue 1" --once
+```
+
+### 4. Double-clic Windows
+Double-cliquez sur `run_predictions.bat` pour lancer les prédictions automatiquement.
+
+### 5. Automatisation toutes les 3 heures
+Une tâche automatique nommée **« Pronostics du jour toutes les 3h »** exécute
+`auto_today.bat` toutes les 3 heures. Elle prédit uniquement les matchs du jour
+(`--days 0`) sur toutes les compétitions configurées.
+
+- Résultats à jour : `predictions_today.json`
+- Historique et erreurs : `logs\predictions_today.log`
+- La clé est lue dans `GOAL_API_KEY` (variable utilisateur Windows), jamais
+  écrite dans un fichier.
+
+Pour lancer la même chose manuellement : double-cliquez sur `auto_today.bat`.
+
+### 6. Réentraînement hebdomadaire automatique
+Une seconde tâche, **« Réentraînement hebdomadaire (lundi 4h) »**, s'exécute
+chaque **lundi à 04:00** (heure de Paris) :
+
+1. réentraîne le modèle sur les 7 compétitions avec les 3 dernières saisons
+   (`--seasons auto`, calculé automatiquement) ;
+2. lance `evaluate.py` pour mesurer les performances ;
+3. régénère les pronostics du jour.
+
+- Journal complet : `logs\retrain_weekly.log`
+- Lancement manuel : double-clic sur `retrain_weekly.bat`
+- Le modèle précédent reste en place si le réentraînement échoue.
+
+## 📊 Résultats d'exemple
+
+```
+⚽  Le Havre  vs  Paris Saint Germain  (2024-08-16)
+   Compétition : Ligue 1
+   Buts attendus : 1.42 - 1.57
+   Score le plus probable : 1 - 1 (11.2%)
+   Probabilités : Le Havre 10.1% | Nul 18.7% | PSG 71.2%
+   Confiance données : modérée (58/100)
+   Résultat prédit : victoire PSG → score le plus probable 1 - 2 (10.4%)
+   Score réel : 1-4  ← (mode simulation)
+```
+
+## 🔧 Configuration
+
+### Clé API
+- Configure ta clé GOAL API **une seule fois** dans PowerShell :
+  ```powershell
+  [Environment]::SetEnvironmentVariable("GOAL_API_KEY", "TA_NOUVELLE_CLE", "User")
+  ```
+  Ferme puis rouvre le terminal ensuite.
+- L'argument `--api-key` reste disponible pour un essai ponctuel, mais une variable
+  d'environnement évite d'exposer la clé dans l'historique des commandes.
+
+### Championnats supportés
+
+GOAL API (identifiants internes, résolution automatique pour les compétitions UEFA) :
+
+| Compétition |
+|---|
+| Ligue 1 |
+| Premier League |
+| La Liga |
+| Bundesliga |
+| Serie A |
+| Champions League |
+| UEFA Europa League |
+
+API-Sports (repli) :
+
+| ID | Championnat |
+|---|---|
+| 61 | Ligue 1 |
+| 39 | Premier League |
+| 140 | La Liga |
+| 78 | Bundesliga |
+| 135 | Serie A |
+
+## 📁 Fichiers du projet
+
+```
+appIA/
+├── auto_predict.py               # Prédictions automatiques (multi-championnats)
+├── scheduler.py                  # Planificateur (cron)
+├── run_predictions.bat           # Script Windows (double-clic)
+├── auto_today.bat                # Pronostics du jour (toutes les 3h)
+├── retrain_weekly.bat            # Réentraînement hebdomadaire
+├── train_all_championships.bat   # Entraînement multi-championnats
+├── predict.py                    # Prédiction manuelle d'un match
+├── train.py                      # Entraînement (données locales)
+├── train_goal.py                 # Entraînement via GOAL API
+├── evaluate.py                   # Backtest chronologique
+├── diagnose_api.py               # Diagnostic API
+├── prediction/                   # Modules du modèle
+├── data/                         # Données (goal_matches.csv après entraînement)
+└── models/                       # Modèles entraînés
+```
+
+## ⚠️ Notes importantes
+
+- `train_goal.py` réentraîne l'IA avec l'historique GOAL API. Exécute-le avant
+  les prédictions pour que les équipes promues soient reconnues :
+  ```bash
+python train_goal.py --leagues "Ligue 1" --seasons 2024,2025,2026
+```
+Pour les cinq grands championnats, la Champions League et l'Europa League :
+```bash
+python train_goal.py --leagues "Ligue 1,Premier League,La Liga,Bundesliga,Serie A,Champions League,UEFA Europa League" --seasons auto
+```
+`--seasons auto` sélectionne automatiquement les 3 dernières saisons, sans
+devoir mettre à jour les années chaque été.
+- L'option `--estimate-new-teams` produit une estimation moyenne pour un club
+  absent de l'historique et l'indique explicitement dans la sortie.
+- Le modèle V2 prend en compte la forme récente corrigée, l'Elo, les attaques
+  et défenses globales, les performances domicile/extérieur, le niveau de buts
+  du championnat et le volume de données disponible.
+- Ne publie jamais ta clé API dans un fichier, une capture d'écran ou un dépôt.
+
+### Pourquoi le score le plus probable est-il souvent 1-1 ?
+
+C'est mathématique, pas un bug. Le modèle calcule les probabilités de chaque
+score avec deux lois de Poisson. Or le mode d'une loi de Poisson vaut
+`floor(moyenne de buts)`. Dès que les deux équipes ont une moyenne entre 1 et
+2 buts attendus, le score joint le plus probable devient donc `1-1`, autour de
+10-12 % seulement.
+
+Pour une lecture utile, le rapport affiche désormais aussi :
+
+- le **résultat prédit** (victoire domicile, nul ou victoire extérieur) ;
+- le **score le plus probable dans ce résultat**, par exemple `2-1` si le
+  modèle prédit une victoire à domicile.
+
+Le score exact reste très difficile : même le meilleur score possible dépasse
+rarement 13 % de probabilité.
+
+### Évaluer réellement le modèle
+
+Après l'entraînement, mesure le modèle sur la période la plus récente, jamais
+utilisée pendant son entraînement :
+
+```bash
+python evaluate.py --data data/goal_matches.csv
+```
+
+Les métriques affichées sont : précision du résultat 1X2, précision du score
+exact, erreur moyenne de buts, Brier score et log loss. Pour ces deux dernières,
+une valeur plus basse est meilleure.
+
+## 🎯 Cas d'usage
+
+1. **Pronostics week-end** : `python auto_predict.py --provider goal --days 8`
+2. **Analyse d'un match** : `python predict.py "Équipe A" "Équipe B" --league "Ligue 1"`
+3. **Suivi automatique** : `python scheduler.py --provider goal --hours 6 --days 8`
+4. **Backtesting** : `python evaluate.py --data data/goal_matches.csv`

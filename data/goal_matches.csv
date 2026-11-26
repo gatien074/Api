@@ -1,0 +1,2752 @@
+date,league,home_team,away_team,home_score,away_score
+2024-08-01,UEFA Europa League - 2nd Qualifying Round,Trabzonspor,Ružomberok,1.0,0.0
+2024-08-01,UEFA Europa League - 2nd Qualifying Round,Elfsborg,Sheriff,2.0,0.0
+2024-08-06,UEFA Champions League - 3rd Qualifying Round,Salzburg,Twente,2.0,1.0
+2024-08-06,UEFA Champions League - 3rd Qualifying Round,Lille,Fenerbahce,2.0,1.0
+2024-08-06,UEFA Champions League - 3rd Qualifying Round,Sparta Prague,FCSB,1.0,1.0
+2024-08-06,UEFA Champions League - 3rd Qualifying Round,Midtjylland,Ferencváros,2.0,0.0
+2024-08-06,UEFA Champions League - 3rd Qualifying Round,Malmö,PAOK,2.0,2.0
+2024-08-06,UEFA Champions League - 3rd Qualifying Round,Qarabag,Ludogorets,1.0,2.0
+2024-08-06,UEFA Europa League - 3rd Qualifying Round,Petrocub,The New Saints,1.0,0.0
+2024-08-07,UEFA Champions League - 3rd Qualifying Round,Slovan Bratislava,APOEL,2.0,0.0
+2024-08-07,UEFA Champions League - 3rd Qualifying Round,Slavia Prague,Union Saint-Gilloise,3.0,1.0
+2024-08-08,UEFA Europa League - 3rd Qualifying Round,Celje,Shamrock Rovers,1.0,0.0
+2024-08-08,UEFA Europa League - 3rd Qualifying Round,Kryvbas KR,Viktoria Plzen,1.0,2.0
+2024-08-13,UEFA Champions League - 3rd Qualifying Round,Union Saint-Gilloise,Slavia Prague,0.0,1.0
+2024-08-13,UEFA Champions League - 3rd Qualifying Round,Twente,Salzburg,3.0,3.0
+2024-08-13,UEFA Champions League - 3rd Qualifying Round,APOEL,Slovan Bratislava,0.0,0.0
+2024-08-15,UEFA Europa League - 3rd Qualifying Round,Viktoria Plzen,Kryvbas KR,1.0,0.0
+2024-08-16,Premier League,Manchester United,Fulham,1.0,0.0
+2024-08-17,Premier League,Arsenal,Wolverhampton Wanderers,2.0,0.0
+2024-08-17,Premier League,Everton,Brighton & Hove Albion,0.0,3.0
+2024-08-17,Premier League,Ipswich Town,Liverpool,0.0,2.0
+2024-08-19,La Liga,Real Valladolid,Espanyol,1.0,0.0
+2024-08-20,UEFA Champions League - Play-offs,Bodø / Glimt,Red Star Belgrade,2.0,1.0
+2024-08-20,UEFA Champions League - Play-offs,Lille,Slavia Prague,2.0,0.0
+2024-08-20,UEFA Champions League - Play-offs,Dinamo Zagreb,Qarabag,3.0,0.0
+2024-08-21,UEFA Champions League - Play-offs,Malmö,Sparta Prague,0.0,2.0
+2024-08-21,UEFA Champions League - Play-offs,Midtjylland,Slovan Bratislava,1.0,1.0
+2024-08-21,UEFA Champions League - Play-offs,Dinamo Kiev,Salzburg,0.0,2.0
+2024-08-22,UEFA Europa League - Play-offs,Sporting Braga,Rapid Vienna,2.0,1.0
+2024-08-22,UEFA Europa League - Play-offs,Ludogorets,Petrocub,4.0,0.0
+2024-08-22,UEFA Europa League - Play-offs,LASK,FCSB,1.0,1.0
+2024-08-22,UEFA Europa League - Play-offs,Rigas FS,APOEL,2.0,1.0
+2024-08-24,La Liga,Espanyol,Real Sociedad,0.0,1.0
+2024-08-25,La Liga,Leganes,Las Palmas,2.0,1.0
+2024-08-28,La Liga,Atletico Madrid,Espanyol,0.0,0.0
+2024-08-28,La Liga,Real Valladolid,Leganes,0.0,0.0
+2024-08-28,UEFA Champions League - Play-offs,Slovan Bratislava,Midtjylland,3.0,2.0
+2024-08-29,UEFA Europa League - Play-offs,Rapid Vienna,Sporting Braga,2.0,2.0
+2024-08-29,UEFA Europa League - Play-offs,TSC,Maccabi Tel Aviv,1.0,5.0
+2024-08-29,UEFA Europa League - Play-offs,Shamrock Rovers,PAOK,0.0,2.0
+2024-08-29,UEFA Europa League - Play-offs,Hearts,Viktoria Plzen,0.0,1.0
+2024-08-29,UEFA Europa League - Play-offs,FCSB,LASK,1.0,0.0
+2024-08-29,UEFA Europa League - Play-offs,Anderlecht,Dinamo Minsk,1.0,0.0
+2024-08-29,UEFA Europa League - Play-offs,Ajax,Jagiellonia Białystok,3.0,0.0
+2024-08-29,UEFA Europa League - Play-offs,Besiktas,Lugano,5.0,1.0
+2024-08-29,UEFA Europa League - Play-offs,Petrocub,Ludogorets,1.0,2.0
+2024-08-31,Ligue 1,Toulouse,Marseille,1.0,3.0
+2024-08-31,Ligue 1,Montpellier,Nantes,1.0,3.0
+2024-08-31,Premier League,West Ham United,Manchester City,1.0,3.0
+2024-08-31,Premier League,Ipswich Town,Fulham,1.0,1.0
+2024-08-31,Premier League,Leicester City,Aston Villa,1.0,2.0
+2024-08-31,Premier League,Nottingham Forest,Wolverhampton Wanderers,1.0,1.0
+2024-08-31,La Liga,Valencia,Villarreal,1.0,1.0
+2024-08-31,La Liga,Leganes,Mallorca,0.0,1.0
+2024-08-31,La Liga,Espanyol,Rayo Vallecano,2.0,1.0
+2024-08-31,La Liga,Athletic Bilbao,Atletico Madrid,0.0,1.0
+2024-08-31,La Liga,Barcelona,Real Valladolid,7.0,0.0
+2024-09-01,Ligue 1,Angers,Nice,1.0,4.0
+2024-09-01,Ligue 1,Le Havre,Auxerre,3.0,1.0
+2024-09-01,Ligue 1,Reims,Rennes,2.0,1.0
+2024-09-01,Ligue 1,Monaco,Lens,1.0,1.0
+2024-09-01,Premier League,Manchester United,Liverpool,0.0,3.0
+2024-09-01,Premier League,Newcastle United,Tottenham Hotspur,2.0,1.0
+2024-09-01,La Liga,Real Madrid,Real Betis,2.0,0.0
+2024-09-01,La Liga,Getafe,Real Sociedad,0.0,0.0
+2024-09-01,La Liga,Sevilla,Girona,0.0,2.0
+2024-09-01,La Liga,Alaves,Las Palmas,2.0,0.0
+2024-09-01,La Liga,Osasuna,Celta Vigo,3.0,2.0
+2024-09-13,Ligue 1,Saint-Etienne,Lille,1.0,0.0
+2024-09-14,Ligue 1,PSG,Brest,3.0,1.0
+2024-09-14,Ligue 1,Auxerre,Monaco,0.0,3.0
+2024-09-14,Ligue 1,Marseille,Nice,2.0,0.0
+2024-09-14,Premier League,AFC Bournemouth,Chelsea,0.0,1.0
+2024-09-14,Premier League,Aston Villa,Everton,3.0,2.0
+2024-09-14,Premier League,Brighton & Hove Albion,Ipswich Town,0.0,0.0
+2024-09-14,Premier League,Crystal Palace,Leicester City,2.0,2.0
+2024-09-14,La Liga,Espanyol,Alaves,3.0,2.0
+2024-09-15,Ligue 1,Lens,Lyon,0.0,0.0
+2024-09-15,Ligue 1,Nantes,Reims,1.0,2.0
+2024-09-15,Ligue 1,Toulouse,Le Havre,2.0,0.0
+2024-09-15,Ligue 1,Strasbourg,Angers,1.0,1.0
+2024-09-15,Ligue 1,Rennes,Montpellier,3.0,0.0
+2024-09-17,UEFA Champions League - League Stage,Bayern Munich,Dinamo Zagreb,9.0,2.0
+2024-09-17,UEFA Champions League - League Stage,AC Milan,Liverpool,1.0,3.0
+2024-09-17,UEFA Champions League - League Stage,Sporting Lisbon,Lille,2.0,0.0
+2024-09-17,UEFA Champions League - League Stage,Real Madrid,Stuttgart,3.0,1.0
+2024-09-17,UEFA Champions League - League Stage,Juventus,PSV,3.0,1.0
+2024-09-17,UEFA Champions League - League Stage,Young Boys,Aston Villa,0.0,3.0
+2024-09-18,UEFA Champions League - League Stage,Celtic,Slovan Bratislava,5.0,1.0
+2024-09-18,UEFA Champions League - League Stage,Club Brugge,Borussia Dortmund,0.0,3.0
+2024-09-18,UEFA Champions League - League Stage,Manchester City,Inter Milan,0.0,0.0
+2024-09-18,UEFA Champions League - League Stage,PSG,Girona,1.0,0.0
+2024-09-18,UEFA Champions League - League Stage,Bologna,Shakhtar Donetsk,0.0,0.0
+2024-09-18,UEFA Champions League - League Stage,Sparta Prague,Salzburg,3.0,0.0
+2024-09-19,UEFA Champions League - League Stage,Atalanta,Arsenal,0.0,0.0
+2024-09-19,UEFA Champions League - League Stage,Atletico Madrid,RB Leipzig,2.0,1.0
+2024-09-19,UEFA Champions League - League Stage,Brest,Sturm Graz,2.0,1.0
+2024-09-19,UEFA Champions League - League Stage,Monaco,Barcelona,2.0,1.0
+2024-09-19,UEFA Champions League - League Stage,Red Star Belgrade,Benfica,1.0,2.0
+2024-09-19,UEFA Champions League - League Stage,Feyenoord,Bayer Leverkusen,0.0,4.0
+2024-09-20,Ligue 1,Nice,Saint-Etienne,8.0,0.0
+2024-09-21,Ligue 1,Reims,PSG,1.0,1.0
+2024-09-21,Ligue 1,Rennes,Lens,1.0,1.0
+2024-09-21,Ligue 1,Lille,Strasbourg,3.0,3.0
+2024-09-21,La Liga,Real Madrid,Espanyol,4.0,1.0
+2024-09-22,Ligue 1,Lyon,Marseille,2.0,3.0
+2024-09-22,Ligue 1,Montpellier,Auxerre,3.0,2.0
+2024-09-22,Ligue 1,Angers,Nantes,1.0,1.0
+2024-09-22,Ligue 1,Brest,Toulouse,2.0,0.0
+2024-09-22,Ligue 1,Monaco,Le Havre,3.0,1.0
+2024-09-25,UEFA Europa League - League Stage,Dinamo Kiev,Lazio,0.0,3.0
+2024-09-25,UEFA Europa League - League Stage,Midtjylland,Hoffenheim,1.0,1.0
+2024-09-25,UEFA Europa League - League Stage,Galatasaray,PAOK,3.0,1.0
+2024-09-25,UEFA Europa League - League Stage,Ludogorets,Slavia Prague,0.0,2.0
+2024-09-25,UEFA Europa League - League Stage,Manchester United,Twente,1.0,1.0
+2024-09-25,UEFA Europa League - League Stage,Nice,Real Sociedad,1.0,1.0
+2024-09-25,UEFA Europa League - League Stage,Anderlecht,Ferencváros,2.0,1.0
+2024-09-25,UEFA Europa League - League Stage,AZ,Elfsborg,3.0,2.0
+2024-09-25,UEFA Europa League - League Stage,Bodø / Glimt,Porto,3.0,2.0
+2024-09-26,La Liga,Espanyol,Villarreal,1.0,2.0
+2024-09-26,UEFA Europa League - League Stage,Sporting Braga,Maccabi Tel Aviv,2.0,1.0
+2024-09-26,UEFA Europa League - League Stage,Tottenham Hotspur,Qarabag,3.0,0.0
+2024-09-26,UEFA Europa League - League Stage,Ajax,Besiktas,4.0,0.0
+2024-09-26,UEFA Europa League - League Stage,Eintracht Frankfurt,Viktoria Plzen,3.0,3.0
+2024-09-26,UEFA Europa League - League Stage,FCSB,Rigas FS,4.0,1.0
+2024-09-26,UEFA Europa League - League Stage,Lyon,Olympiakos,2.0,0.0
+2024-09-26,UEFA Europa League - League Stage,Roma,Athletic Bilbao,1.0,1.0
+2024-09-26,UEFA Europa League - League Stage,Fenerbahce,Union Saint-Gilloise,2.0,1.0
+2024-09-26,UEFA Europa League - League Stage,Malmö,Rangers,0.0,2.0
+2024-09-27,Ligue 1,PSG,Rennes,3.0,1.0
+2024-09-27,Ligue 1,Auxerre,Brest,3.0,0.0
+2024-09-28,Ligue 1,Monaco,Montpellier,2.0,1.0
+2024-09-28,Ligue 1,Le Havre,Lille,0.0,3.0
+2024-09-28,Ligue 1,Lens,Nice,0.0,0.0
+2024-09-29,Ligue 1,Strasbourg,Marseille,1.0,0.0
+2024-09-29,Ligue 1,Nantes,Saint-Etienne,2.0,2.0
+2024-09-29,Ligue 1,Angers,Reims,1.0,3.0
+2024-09-29,Ligue 1,Toulouse,Lyon,1.0,2.0
+2024-09-29,La Liga,Real Betis,Espanyol,1.0,0.0
+2024-10-01,UEFA Champions League - League Stage,Barcelona,Young Boys,5.0,0.0
+2024-10-01,UEFA Champions League - League Stage,Salzburg,Brest,0.0,4.0
+2024-10-01,UEFA Champions League - League Stage,Stuttgart,Sparta Prague,1.0,1.0
+2024-10-03,UEFA Europa League - League Stage,Rangers,Lyon,1.0,4.0
+2024-10-03,UEFA Europa League - League Stage,Union Saint-Gilloise,Bodø / Glimt,0.0,0.0
+2024-10-03,UEFA Europa League - League Stage,Viktoria Plzen,Ludogorets,0.0,0.0
+2024-10-03,UEFA Europa League - League Stage,Athletic Bilbao,AZ,2.0,0.0
+2024-10-03,UEFA Europa League - League Stage,Besiktas,Eintracht Frankfurt,1.0,3.0
+2024-10-03,UEFA Europa League - League Stage,Elfsborg,Roma,1.0,0.0
+2024-10-03,UEFA Europa League - League Stage,Porto,Manchester United,3.0,3.0
+2024-10-03,UEFA Europa League - League Stage,PAOK,FCSB,0.0,1.0
+2024-10-03,UEFA Europa League - League Stage,Twente,Fenerbahce,1.0,1.0
+2024-10-03,UEFA Europa League - League Stage,Ferencváros,Tottenham Hotspur,1.0,2.0
+2024-10-03,UEFA Europa League - League Stage,Lazio,Nice,4.0,1.0
+2024-10-03,UEFA Europa League - League Stage,Maccabi Tel Aviv,Midtjylland,0.0,2.0
+2024-10-03,UEFA Europa League - League Stage,Olympiakos,Sporting Braga,3.0,0.0
+2024-10-03,UEFA Europa League - League Stage,Qarabag,Malmö,1.0,2.0
+2024-10-03,UEFA Europa League - League Stage,Real Sociedad,Anderlecht,1.0,2.0
+2024-10-03,UEFA Europa League - League Stage,Rigas FS,Galatasaray,2.0,2.0
+2024-10-03,UEFA Europa League - League Stage,Slavia Prague,Ajax,1.0,1.0
+2024-10-03,UEFA Europa League - League Stage,Hoffenheim,Dinamo Kiev,2.0,0.0
+2024-10-04,Ligue 1,Marseille,Angers,1.0,1.0
+2024-10-05,Ligue 1,Rennes,Monaco,1.0,2.0
+2024-10-05,Ligue 1,Lille,Toulouse,2.0,1.0
+2024-10-05,Ligue 1,Saint-Etienne,Auxerre,3.0,1.0
+2024-10-05,La Liga,Espanyol,Mallorca,2.0,1.0
+2024-10-06,Ligue 1,Nice,PSG,1.0,1.0
+2024-10-06,Ligue 1,Brest,Le Havre,2.0,0.0
+2024-10-06,Ligue 1,Strasbourg,Lens,2.0,2.0
+2024-10-06,Ligue 1,Reims,Montpellier,4.0,2.0
+2024-10-06,Ligue 1,Lyon,Nantes,2.0,0.0
+2024-10-06,Premier League,Brighton & Hove Albion,Tottenham Hotspur,3.0,2.0
+2024-10-18,Ligue 1,Monaco,Lille,0.0,0.0
+2024-10-19,Ligue 1,PSG,Strasbourg,4.0,2.0
+2024-10-19,Ligue 1,Saint-Etienne,Lens,0.0,2.0
+2024-10-19,Ligue 1,Brest,Rennes,1.0,1.0
+2024-10-19,La Liga,Athletic Bilbao,Espanyol,4.0,1.0
+2024-10-20,Ligue 1,Montpellier,Marseille,0.0,5.0
+2024-10-20,Ligue 1,Auxerre,Reims,2.0,1.0
+2024-10-20,Ligue 1,Toulouse,Angers,1.0,1.0
+2024-10-20,Ligue 1,Nantes,Nice,1.0,1.0
+2024-10-20,Ligue 1,Le Havre,Lyon,0.0,4.0
+2024-10-23,UEFA Europa League - League Stage,Galatasaray,Elfsborg,4.0,3.0
+2024-10-23,UEFA Europa League - League Stage,Sporting Braga,Bodø / Glimt,1.0,2.0
+2024-10-24,UEFA Europa League - League Stage,Athletic Bilbao,Slavia Prague,1.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Porto,Hoffenheim,2.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Twente,Lazio,0.0,2.0
+2024-10-24,UEFA Europa League - League Stage,Fenerbahce,Manchester United,1.0,1.0
+2024-10-24,UEFA Europa League - League Stage,Lyon,Besiktas,0.0,1.0
+2024-10-24,UEFA Europa League - League Stage,Malmö,Olympiakos,0.0,1.0
+2024-10-24,UEFA Europa League - League Stage,Rangers,FCSB,4.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Anderlecht,Ludogorets,2.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Tottenham Hotspur,AZ,1.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Eintracht Frankfurt,Rigas FS,1.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Midtjylland,Union Saint-Gilloise,1.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Ferencváros,Nice,1.0,0.0
+2024-10-24,UEFA Europa League - League Stage,Maccabi Tel Aviv,Real Sociedad,1.0,2.0
+2024-10-24,UEFA Europa League - League Stage,PAOK,Viktoria Plzen,2.0,2.0
+2024-10-24,UEFA Europa League - League Stage,Qarabag,Ajax,0.0,3.0
+2024-10-24,UEFA Europa League - League Stage,Roma,Dinamo Kiev,1.0,0.0
+2024-10-25,Ligue 1,Rennes,Le Havre,1.0,0.0
+2024-10-25,La Liga,Espanyol,Sevilla,0.0,2.0
+2024-10-26,Ligue 1,Lens,Lille,0.0,2.0
+2024-10-26,Ligue 1,Reims,Brest,1.0,2.0
+2024-10-26,Ligue 1,Angers,Saint-Etienne,4.0,2.0
+2024-10-27,Ligue 1,Marseille,PSG,0.0,3.0
+2024-10-27,Ligue 1,Nice,Monaco,2.0,1.0
+2024-10-27,Ligue 1,Montpellier,Toulouse,0.0,3.0
+2024-10-27,Ligue 1,Strasbourg,Nantes,3.0,1.0
+2024-10-27,Ligue 1,Lyon,Auxerre,2.0,2.0
+2024-11-01,Ligue 1,Lille,Lyon,1.0,1.0
+2024-11-01,Ligue 1,Monaco,Angers,0.0,1.0
+2024-11-02,Ligue 1,Saint-Etienne,Strasbourg,2.0,0.0
+2024-11-02,Ligue 1,Brest,Nice,0.0,1.0
+2024-11-02,Ligue 1,PSG,Lens,1.0,0.0
+2024-11-02,Bundesliga,Holstein Kiel,Heidenheim,1.0,0.0
+2024-11-03,Ligue 1,Nantes,Marseille,1.0,2.0
+2024-11-03,Ligue 1,Auxerre,Rennes,4.0,0.0
+2024-11-03,Ligue 1,Le Havre,Montpellier,1.0,0.0
+2024-11-03,Ligue 1,Toulouse,Reims,1.0,0.0
+2024-11-03,La Liga,Barcelona,Espanyol,3.0,1.0
+2024-11-05,UEFA Champions League - League Stage,Liverpool,Bayer Leverkusen,4.0,0.0
+2024-11-05,UEFA Champions League - League Stage,Real Madrid,AC Milan,1.0,3.0
+2024-11-05,UEFA Champions League - League Stage,Sporting Lisbon,Manchester City,4.0,1.0
+2024-11-06,UEFA Champions League - League Stage,Red Star Belgrade,Barcelona,2.0,5.0
+2024-11-06,UEFA Champions League - League Stage,Bayern Munich,Benfica,1.0,0.0
+2024-11-06,UEFA Champions League - League Stage,Feyenoord,Salzburg,1.0,3.0
+2024-11-06,UEFA Champions League - League Stage,Inter Milan,Arsenal,1.0,0.0
+2024-11-06,UEFA Champions League - League Stage,PSG,Atletico Madrid,1.0,2.0
+2024-11-06,UEFA Champions League - League Stage,Sparta Prague,Brest,1.0,2.0
+2024-11-06,UEFA Champions League - League Stage,Stuttgart,Atalanta,0.0,2.0
+2024-11-06,UEFA Champions League - League Stage,Club Brugge,Aston Villa,1.0,0.0
+2024-11-06,UEFA Champions League - League Stage,Shakhtar Donetsk,Young Boys,2.0,1.0
+2024-11-06,UEFA Europa League - League Stage,Besiktas,Malmö,2.0,1.0
+2024-11-07,UEFA Europa League - League Stage,Ajax,Maccabi Tel Aviv,5.0,0.0
+2024-11-07,UEFA Europa League - League Stage,AZ,Fenerbahce,3.0,1.0
+2024-11-07,UEFA Europa League - League Stage,Dinamo Kiev,Ferencváros,0.0,4.0
+2024-11-07,UEFA Europa League - League Stage,Lazio,Porto,2.0,1.0
+2024-11-07,UEFA Europa League - League Stage,Manchester United,PAOK,2.0,0.0
+2024-11-07,UEFA Europa League - League Stage,Rigas FS,Anderlecht,1.0,1.0
+2024-11-07,UEFA Europa League - League Stage,Hoffenheim,Lyon,2.0,2.0
+2024-11-07,UEFA Europa League - League Stage,Viktoria Plzen,Real Sociedad,2.0,1.0
+2024-11-07,UEFA Europa League - League Stage,Bodø / Glimt,Qarabag,1.0,2.0
+2024-11-07,UEFA Europa League - League Stage,Eintracht Frankfurt,Slavia Prague,1.0,0.0
+2024-11-07,UEFA Europa League - League Stage,Elfsborg,Sporting Braga,1.0,1.0
+2024-11-07,UEFA Europa League - League Stage,FCSB,Midtjylland,2.0,0.0
+2024-11-07,UEFA Europa League - League Stage,Galatasaray,Tottenham Hotspur,3.0,2.0
+2024-11-07,UEFA Europa League - League Stage,Ludogorets,Athletic Bilbao,1.0,2.0
+2024-11-07,UEFA Europa League - League Stage,Nice,Twente,2.0,2.0
+2024-11-07,UEFA Europa League - League Stage,Olympiakos,Rangers,1.0,1.0
+2024-11-07,UEFA Europa League - League Stage,Union Saint-Gilloise,Roma,1.0,1.0
+2024-11-08,Ligue 1,Marseille,Auxerre,1.0,3.0
+2024-11-08,Bundesliga,Union Berlin,Freiburg,0.0,0.0
+2024-11-09,Ligue 1,Angers,PSG,2.0,4.0
+2024-11-09,Ligue 1,Lens,Nantes,3.0,2.0
+2024-11-09,Ligue 1,Strasbourg,Monaco,1.0,3.0
+2024-11-09,Premier League,Liverpool,Aston Villa,2.0,0.0
+2024-11-09,Premier League,West Ham United,Everton,0.0,0.0
+2024-11-09,Premier League,Wolverhampton Wanderers,Southampton,2.0,0.0
+2024-11-09,Bundesliga,RB Leipzig,Borussia M'gladbach,0.0,0.0
+2024-11-09,Bundesliga,Werder Bremen,Holstein Kiel,2.0,1.0
+2024-11-09,Bundesliga,Mainz,Borussia Dortmund,3.0,1.0
+2024-11-09,Bundesliga,Bochum,Bayer Leverkusen,1.0,1.0
+2024-11-09,Bundesliga,St. Pauli,Bayern Munich,0.0,1.0
+2024-11-10,Ligue 1,Lyon,Saint-Etienne,1.0,0.0
+2024-11-10,Ligue 1,Montpellier,Brest,3.0,1.0
+2024-11-10,Ligue 1,Le Havre,Reims,0.0,3.0
+2024-11-10,Ligue 1,Rennes,Toulouse,0.0,2.0
+2024-11-10,Ligue 1,Nice,Lille,2.0,2.0
+2024-11-10,Premier League,Manchester United,Leicester City,3.0,0.0
+2024-11-10,Premier League,Nottingham Forest,Newcastle United,1.0,3.0
+2024-11-10,Premier League,Tottenham Hotspur,Ipswich Town,1.0,2.0
+2024-11-10,Bundesliga,Heidenheim,Wolfsburg,1.0,3.0
+2024-11-10,Bundesliga,Stuttgart,Eintracht Frankfurt,2.0,3.0
+2024-11-10,Bundesliga,Augsburg,Hoffenheim,0.0,0.0
+2024-11-22,Ligue 1,PSG,Toulouse,3.0,0.0
+2024-11-22,Ligue 1,Monaco,Brest,3.0,2.0
+2024-11-23,Ligue 1,Reims,Lyon,1.0,1.0
+2024-11-23,Ligue 1,Saint-Etienne,Montpellier,1.0,0.0
+2024-11-23,Ligue 1,Lens,Marseille,1.0,3.0
+2024-11-23,Premier League,Manchester City,Tottenham Hotspur,0.0,4.0
+2024-11-23,Premier League,AFC Bournemouth,Brighton & Hove Albion,1.0,2.0
+2024-11-23,Premier League,Arsenal,Nottingham Forest,3.0,0.0
+2024-11-23,Premier League,Aston Villa,Crystal Palace,2.0,2.0
+2024-11-23,Premier League,Everton,Brentford,0.0,0.0
+2024-11-23,Premier League,Fulham,Wolverhampton Wanderers,1.0,4.0
+2024-11-23,Premier League,Leicester City,Chelsea,1.0,2.0
+2024-11-23,La Liga,Girona,Espanyol,4.0,1.0
+2024-11-23,Bundesliga,Bayer Leverkusen,Heidenheim,5.0,2.0
+2024-11-23,Bundesliga,Stuttgart,Bochum,2.0,0.0
+2024-11-24,Ligue 1,Nice,Strasbourg,2.0,1.0
+2024-11-24,Ligue 1,Nantes,Le Havre,0.0,2.0
+2024-11-24,Ligue 1,Auxerre,Angers,1.0,0.0
+2024-11-24,Ligue 1,Lille,Rennes,1.0,0.0
+2024-11-24,Premier League,Ipswich Town,Manchester United,1.0,1.0
+2024-11-24,Premier League,Southampton,Liverpool,2.0,3.0
+2024-11-25,Premier League,Newcastle United,West Ham United,0.0,2.0
+2024-11-26,UEFA Champions League - League Stage,Bayern Munich,PSG,1.0,0.0
+2024-11-26,UEFA Champions League - League Stage,Inter Milan,RB Leipzig,1.0,0.0
+2024-11-26,UEFA Champions League - League Stage,Manchester City,Feyenoord,3.0,3.0
+2024-11-26,UEFA Champions League - League Stage,Sporting Lisbon,Arsenal,1.0,5.0
+2024-11-26,UEFA Champions League - League Stage,Young Boys,Atalanta,1.0,6.0
+2024-11-26,UEFA Champions League - League Stage,Barcelona,Brest,3.0,0.0
+2024-11-26,UEFA Champions League - League Stage,Bayer Leverkusen,Salzburg,5.0,0.0
+2024-11-26,UEFA Champions League - League Stage,Slovan Bratislava,AC Milan,2.0,3.0
+2024-11-26,UEFA Champions League - League Stage,Sparta Prague,Atletico Madrid,0.0,6.0
+2024-11-27,UEFA Champions League - League Stage,Aston Villa,Juventus,0.0,0.0
+2024-11-27,UEFA Champions League - League Stage,Bologna,Lille,1.0,2.0
+2024-11-27,UEFA Champions League - League Stage,Celtic,Club Brugge,1.0,1.0
+2024-11-27,UEFA Champions League - League Stage,Dinamo Zagreb,Borussia Dortmund,0.0,3.0
+2024-11-27,UEFA Champions League - League Stage,Liverpool,Real Madrid,2.0,0.0
+2024-11-27,UEFA Champions League - League Stage,Monaco,Benfica,2.0,3.0
+2024-11-27,UEFA Champions League - League Stage,PSV,Shakhtar Donetsk,3.0,2.0
+2024-11-27,UEFA Champions League - League Stage,Red Star Belgrade,Stuttgart,5.0,1.0
+2024-11-27,UEFA Champions League - League Stage,Sturm Graz,Girona,1.0,0.0
+2024-11-28,UEFA Europa League - League Stage,Nice,Rangers,1.0,4.0
+2024-11-28,UEFA Europa League - League Stage,Real Sociedad,Ajax,2.0,0.0
+2024-11-28,UEFA Europa League - League Stage,Slavia Prague,Fenerbahce,1.0,2.0
+2024-11-28,UEFA Europa League - League Stage,Sporting Braga,Hoffenheim,3.0,0.0
+2024-11-28,UEFA Europa League - League Stage,Tottenham Hotspur,Roma,2.0,2.0
+2024-11-28,UEFA Europa League - League Stage,Midtjylland,Eintracht Frankfurt,1.0,2.0
+2024-11-28,UEFA Europa League - League Stage,Twente,Union Saint-Gilloise,0.0,1.0
+2024-11-28,UEFA Europa League - League Stage,FCSB,Olympiakos,0.0,0.0
+2024-11-28,UEFA Europa League - League Stage,Ferencváros,Malmö,4.0,1.0
+2024-11-28,UEFA Europa League - League Stage,Manchester United,Bodø / Glimt,3.0,2.0
+2024-11-28,UEFA Europa League - League Stage,Athletic Bilbao,Elfsborg,3.0,0.0
+2024-11-28,UEFA Europa League - League Stage,AZ,Galatasaray,1.0,1.0
+2024-11-28,UEFA Europa League - League Stage,Besiktas,Maccabi Tel Aviv,1.0,3.0
+2024-11-28,UEFA Europa League - League Stage,Dinamo Kiev,Viktoria Plzen,1.0,2.0
+2024-11-28,UEFA Europa League - League Stage,Lazio,Ludogorets,0.0,0.0
+2024-11-28,UEFA Europa League - League Stage,Qarabag,Lyon,1.0,4.0
+2024-11-28,UEFA Europa League - League Stage,Rigas FS,PAOK,0.0,2.0
+2024-11-28,UEFA Europa League - League Stage,Anderlecht,Porto,2.0,2.0
+2024-11-29,Ligue 1,Reims,Lens,0.0,2.0
+2024-11-29,Premier League,Brighton & Hove Albion,Southampton,1.0,1.0
+2024-11-30,Ligue 1,PSG,Nantes,1.0,1.0
+2024-11-30,Ligue 1,Brest,Strasbourg,3.0,1.0
+2024-11-30,Ligue 1,Rennes,Saint-Etienne,5.0,0.0
+2024-11-30,Premier League,West Ham United,Arsenal,2.0,5.0
+2024-11-30,Premier League,Brentford,Leicester City,4.0,1.0
+2024-11-30,Premier League,Crystal Palace,Newcastle United,1.0,1.0
+2024-11-30,Premier League,Nottingham Forest,Ipswich Town,1.0,0.0
+2024-11-30,Premier League,Wolverhampton Wanderers,AFC Bournemouth,2.0,4.0
+2024-11-30,La Liga,Espanyol,Celta Vigo,3.0,1.0
+2024-12-01,Ligue 1,Marseille,Monaco,2.0,1.0
+2024-12-01,Ligue 1,Lyon,Nice,4.0,1.0
+2024-12-01,Ligue 1,Le Havre,Angers,0.0,1.0
+2024-12-01,Ligue 1,Toulouse,Auxerre,2.0,0.0
+2024-12-01,Ligue 1,Montpellier,Lille,2.0,2.0
+2024-12-01,Premier League,Liverpool,Manchester City,2.0,0.0
+2024-12-01,Premier League,Chelsea,Aston Villa,3.0,0.0
+2024-12-01,Premier League,Manchester United,Everton,4.0,0.0
+2024-12-01,Premier League,Tottenham Hotspur,Fulham,1.0,1.0
+2024-12-03,La Liga,Mallorca,Barcelona,1.0,5.0
+2024-12-04,Premier League,Arsenal,Manchester United,2.0,0.0
+2024-12-04,Premier League,Aston Villa,Brentford,3.0,1.0
+2024-12-04,Premier League,Everton,Wolverhampton Wanderers,4.0,0.0
+2024-12-04,La Liga,Athletic Bilbao,Real Madrid,2.0,1.0
+2024-12-05,Premier League,AFC Bournemouth,Tottenham Hotspur,1.0,0.0
+2024-12-06,Ligue 1,Auxerre,PSG,0.0,0.0
+2024-12-06,Ligue 1,Lille,Brest,3.0,1.0
+2024-12-06,La Liga,Celta Vigo,Mallorca,2.0,0.0
+2024-12-07,Ligue 1,Angers,Lyon,0.0,3.0
+2024-12-07,Ligue 1,Nice,Le Havre,2.0,1.0
+2024-12-07,Ligue 1,Monaco,Toulouse,2.0,0.0
+2024-12-07,La Liga,Girona,Real Madrid,0.0,3.0
+2024-12-07,La Liga,Valencia,Rayo Vallecano,0.0,1.0
+2024-12-07,La Liga,Real Betis,Barcelona,2.0,2.0
+2024-12-07,La Liga,Las Palmas,Real Valladolid,2.0,1.0
+2024-12-07,Serie A,Roma,Lecce,4.0,1.0
+2024-12-08,Ligue 1,Saint-Etienne,Marseille,0.0,2.0
+2024-12-08,Ligue 1,Strasbourg,Reims,0.0,0.0
+2024-12-08,Ligue 1,Nantes,Rennes,1.0,0.0
+2024-12-08,Ligue 1,Lens,Montpellier,2.0,0.0
+2024-12-08,La Liga,Atletico Madrid,Sevilla,4.0,3.0
+2024-12-08,La Liga,Osasuna,Alaves,2.0,2.0
+2024-12-08,La Liga,Leganes,Real Sociedad,0.0,3.0
+2024-12-08,Serie A,Venezia,Como,2.0,2.0
+2024-12-09,La Liga,Getafe,Espanyol,1.0,0.0
+2024-12-10,UEFA Champions League - League Stage,Bayer Leverkusen,Inter Milan,1.0,0.0
+2024-12-10,UEFA Champions League - League Stage,Atalanta,Real Madrid,2.0,3.0
+2024-12-10,UEFA Champions League - League Stage,Brest,PSV,1.0,0.0
+2024-12-10,UEFA Champions League - League Stage,Club Brugge,Sporting Lisbon,2.0,1.0
+2024-12-10,UEFA Champions League - League Stage,Salzburg,PSG,0.0,3.0
+2024-12-10,UEFA Champions League - League Stage,RB Leipzig,Aston Villa,2.0,3.0
+2024-12-10,UEFA Champions League - League Stage,Shakhtar Donetsk,Bayern Munich,1.0,5.0
+2024-12-10,UEFA Champions League - League Stage,Dinamo Zagreb,Celtic,0.0,0.0
+2024-12-10,UEFA Champions League - League Stage,Girona,Liverpool,0.0,1.0
+2024-12-11,UEFA Champions League - League Stage,Juventus,Manchester City,2.0,0.0
+2024-12-11,UEFA Champions League - League Stage,AC Milan,Red Star Belgrade,2.0,1.0
+2024-12-11,UEFA Champions League - League Stage,Arsenal,Monaco,3.0,0.0
+2024-12-11,UEFA Champions League - League Stage,Benfica,Bologna,0.0,0.0
+2024-12-11,UEFA Champions League - League Stage,Borussia Dortmund,Barcelona,2.0,3.0
+2024-12-11,UEFA Champions League - League Stage,Feyenoord,Sparta Prague,4.0,2.0
+2024-12-11,UEFA Champions League - League Stage,Stuttgart,Young Boys,5.0,1.0
+2024-12-11,UEFA Champions League - League Stage,Atletico Madrid,Slovan Bratislava,3.0,1.0
+2024-12-11,UEFA Champions League - League Stage,Lille,Sturm Graz,3.0,2.0
+2024-12-11,UEFA Europa League - League Stage,Fenerbahce,Athletic Bilbao,0.0,2.0
+2024-12-12,UEFA Europa League - League Stage,Real Sociedad,Dinamo Kiev,3.0,0.0
+2024-12-12,UEFA Europa League - League Stage,Slavia Prague,Anderlecht,1.0,2.0
+2024-12-12,UEFA Europa League - League Stage,Ajax,Lazio,1.0,3.0
+2024-12-12,UEFA Europa League - League Stage,Bodø / Glimt,Besiktas,2.0,1.0
+2024-12-12,UEFA Europa League - League Stage,Elfsborg,Qarabag,1.0,0.0
+2024-12-12,UEFA Europa League - League Stage,Porto,Midtjylland,2.0,0.0
+2024-12-12,UEFA Europa League - League Stage,Lyon,Eintracht Frankfurt,3.0,2.0
+2024-12-12,UEFA Europa League - League Stage,Maccabi Tel Aviv,Rigas FS,2.0,1.0
+2024-12-12,UEFA Europa League - League Stage,Rangers,Tottenham Hotspur,1.0,1.0
+2024-12-12,UEFA Europa League - League Stage,Ludogorets,AZ,2.0,2.0
+2024-12-12,UEFA Europa League - League Stage,Malmö,Galatasaray,2.0,2.0
+2024-12-12,UEFA Europa League - League Stage,Olympiakos,Twente,0.0,0.0
+2024-12-12,UEFA Europa League - League Stage,PAOK,Ferencváros,5.0,0.0
+2024-12-12,UEFA Europa League - League Stage,Roma,Sporting Braga,3.0,0.0
+2024-12-12,UEFA Europa League - League Stage,Hoffenheim,FCSB,0.0,0.0
+2024-12-12,UEFA Europa League - League Stage,Viktoria Plzen,Manchester United,1.0,2.0
+2024-12-12,UEFA Europa League - League Stage,Union Saint-Gilloise,Nice,2.0,1.0
+2024-12-13,Ligue 1,Toulouse,Saint-Etienne,2.0,1.0
+2024-12-13,La Liga,Real Valladolid,Valencia,1.0,0.0
+2024-12-13,Serie A,Empoli,Torino,0.0,1.0
+2024-12-14,Ligue 1,Reims,Monaco,0.0,0.0
+2024-12-14,Ligue 1,Auxerre,Lens,2.0,2.0
+2024-12-14,Ligue 1,Marseille,Lille,1.0,1.0
+2024-12-14,La Liga,Rayo Vallecano,Real Madrid,3.0,3.0
+2024-12-14,La Liga,Sevilla,Celta Vigo,1.0,0.0
+2024-12-14,La Liga,Mallorca,Girona,2.0,1.0
+2024-12-14,La Liga,Espanyol,Osasuna,0.0,0.0
+2024-12-14,Serie A,Juventus,Venezia,2.0,2.0
+2024-12-14,Serie A,Udinese,Napoli,1.0,3.0
+2024-12-14,Serie A,Cagliari,Atalanta,0.0,1.0
+2024-12-15,Ligue 1,PSG,Lyon,3.0,1.0
+2024-12-15,Ligue 1,Rennes,Angers,2.0,0.0
+2024-12-15,Ligue 1,Le Havre,Strasbourg,0.0,3.0
+2024-12-15,Ligue 1,Brest,Nantes,4.0,1.0
+2024-12-15,Ligue 1,Montpellier,Nice,2.0,2.0
+2024-12-15,La Liga,Barcelona,Leganes,0.0,1.0
+2024-12-15,La Liga,Villarreal,Real Betis,1.0,2.0
+2024-12-15,La Liga,Real Sociedad,Las Palmas,0.0,0.0
+2024-12-15,La Liga,Alaves,Athletic Bilbao,1.0,1.0
+2024-12-15,La Liga,Atletico Madrid,Getafe,1.0,0.0
+2024-12-15,Serie A,AC Milan,Genoa,0.0,0.0
+2024-12-15,Serie A,Como,Roma,2.0,0.0
+2024-12-15,Serie A,Bologna,Fiorentina,1.0,0.0
+2024-12-15,Serie A,Parma,Verona,2.0,3.0
+2024-12-15,Serie A,Lecce,Monza,2.0,1.0
+2024-12-16,Serie A,Lazio,Inter,0.0,6.0
+2024-12-18,Ligue 1,Monaco,PSG,2.0,4.0
+2024-12-18,La Liga,Espanyol,Valencia,1.0,1.0
+2024-12-20,La Liga,Girona,Valladolid,3.0,0.0
+2024-12-20,Serie A,Verona,AC Milan,0.0,1.0
+2024-12-21,La Liga,Barcelona,Atl. Madrid,1.0,2.0
+2024-12-21,La Liga,Osasuna,Ath Bilbao,1.0,2.0
+2024-12-21,La Liga,Celta Vigo,Real Sociedad,2.0,0.0
+2024-12-21,La Liga,Getafe,Mallorca,0.0,1.0
+2024-12-21,Serie A,Lecce,Lazio,1.0,2.0
+2024-12-21,Serie A,Genoa,Napoli,1.0,2.0
+2024-12-21,Serie A,Torino,Bologna,0.0,2.0
+2024-12-22,La Liga,Betis,Rayo Vallecano,1.0,1.0
+2024-12-22,La Liga,Leganes,Villarreal,2.0,5.0
+2024-12-22,La Liga,Las Palmas,Espanyol,1.0,0.0
+2024-12-22,La Liga,Real Madrid,Sevilla,4.0,2.0
+2024-12-22,La Liga,Valencia,Alaves,2.0,2.0
+2024-12-22,Bundesliga,Wolfsburg,Dortmund,1.0,3.0
+2024-12-22,Serie A,Monza,Juventus,1.0,2.0
+2024-12-22,Serie A,Atalanta,Empoli,3.0,2.0
+2024-12-22,Serie A,Venezia,Cagliari,2.0,1.0
+2024-12-22,Serie A,AS Roma,Parma,5.0,0.0
+2024-12-23,Serie A,Inter,Como,2.0,0.0
+2024-12-23,Serie A,Fiorentina,Udinese,1.0,2.0
+2024-12-28,Serie A,Lazio,Atalanta,1.0,1.0
+2024-12-28,Serie A,Cagliari,Inter Milan,0.0,3.0
+2024-12-28,Serie A,Empoli,Genoa,1.0,2.0
+2024-12-28,Serie A,Parma,Monza,2.0,1.0
+2024-12-29,Serie A,AC Milan,Roma,1.0,1.0
+2024-12-29,Serie A,Juventus,Fiorentina,2.0,2.0
+2024-12-29,Serie A,Napoli,Venezia,1.0,0.0
+2024-12-29,Serie A,Udinese,Torino,2.0,2.0
+2024-12-30,Serie A,Bologna,Verona,2.0,3.0
+2024-12-30,Serie A,Como,Lecce,2.0,0.0
+2025-01-04,Ligue 1,Lyon,Montpellier,1.0,0.0
+2025-01-04,Ligue 1,Lille,Nantes,1.0,1.0
+2025-01-04,Ligue 1,Saint-Etienne,Reims,3.0,1.0
+2025-01-04,Premier League,Brighton & Hove Albion,Arsenal,1.0,1.0
+2025-01-04,Premier League,Crystal Palace,Chelsea,1.0,1.0
+2025-01-04,Premier League,Manchester City,West Ham United,4.0,1.0
+2025-01-04,Premier League,Southampton,Brentford,0.0,5.0
+2025-01-04,Premier League,Tottenham Hotspur,Newcastle United,1.0,2.0
+2025-01-04,Serie A,Verona,Udinese,0.0,0.0
+2025-01-04,Serie A,Fiorentina,Napoli,0.0,3.0
+2025-01-04,Serie A,Venezia,Empoli,1.0,1.0
+2025-01-05,Ligue 1,Lens,Toulouse,0.0,1.0
+2025-01-05,Ligue 1,Angers,Brest,2.0,0.0
+2025-01-05,Premier League,Liverpool,Manchester United,2.0,2.0
+2025-01-05,Premier League,Fulham,Ipswich Town,2.0,2.0
+2025-01-05,Serie A,Roma,Lazio,2.0,0.0
+2025-01-05,Serie A,Torino,Parma,0.0,0.0
+2025-01-05,Serie A,Lecce,Genoa,0.0,0.0
+2025-01-05,Serie A,Monza,Cagliari,1.0,2.0
+2025-01-06,Premier League,Wolverhampton Wanderers,Nottingham Forest,0.0,3.0
+2025-01-10,La Liga,Rayo Vallecano,Celta Vigo,2.0,1.0
+2025-01-10,Serie A,Lazio,Como,1.0,1.0
+2025-01-11,La Liga,Sevilla,Valencia,1.0,1.0
+2025-01-11,La Liga,Espanyol,Leganes,1.0,1.0
+2025-01-11,La Liga,Real Valladolid,Real Betis,1.0,0.0
+2025-01-11,La Liga,Alaves,Girona,0.0,1.0
+2025-01-11,Serie A,AC Milan,Cagliari,1.0,1.0
+2025-01-11,Serie A,Torino,Juventus,1.0,1.0
+2025-01-11,Serie A,Empoli,Lecce,1.0,3.0
+2025-01-11,Serie A,Udinese,Atalanta,0.0,0.0
+2025-01-12,La Liga,Atletico Madrid,Osasuna,1.0,0.0
+2025-01-12,La Liga,Las Palmas,Getafe,1.0,2.0
+2025-01-12,Serie A,Napoli,Verona,2.0,0.0
+2025-01-12,Serie A,Bologna,Roma,2.0,2.0
+2025-01-12,Serie A,Venezia,Inter Milan,0.0,1.0
+2025-01-12,Serie A,Genoa,Parma,1.0,0.0
+2025-01-13,La Liga,Real Sociedad,Villarreal,1.0,0.0
+2025-01-13,Serie A,Monza,Fiorentina,2.0,1.0
+2025-01-14,Premier League,Nottingham Forest,Liverpool,1.0,1.0
+2025-01-14,Premier League,Brentford,Manchester City,2.0,2.0
+2025-01-14,Premier League,West Ham United,Fulham,3.0,2.0
+2025-01-14,Premier League,Chelsea,AFC Bournemouth,2.0,2.0
+2025-01-14,Serie A,Atalanta,Juventus,1.0,1.0
+2025-01-14,Serie A,Como,AC Milan,1.0,2.0
+2025-01-15,Premier League,Arsenal,Tottenham Hotspur,2.0,1.0
+2025-01-15,Premier League,Everton,Aston Villa,0.0,1.0
+2025-01-15,Premier League,Leicester City,Crystal Palace,0.0,2.0
+2025-01-15,Premier League,Newcastle United,Wolverhampton Wanderers,3.0,0.0
+2025-01-15,Serie A,Inter Milan,Bologna,2.0,2.0
+2025-01-16,Premier League,Manchester United,Southampton,3.0,1.0
+2025-01-16,Premier League,Ipswich Town,Brighton & Hove Albion,0.0,2.0
+2025-01-17,La Liga,Espanyol,Real Valladolid,2.0,1.0
+2025-01-17,Serie A,Roma,Genoa,3.0,1.0
+2025-01-18,Premier League,Arsenal,Aston Villa,2.0,2.0
+2025-01-18,Premier League,Brentford,Liverpool,0.0,2.0
+2025-01-18,Premier League,Leicester City,Fulham,0.0,2.0
+2025-01-18,Premier League,West Ham United,Crystal Palace,0.0,2.0
+2025-01-18,Premier League,Newcastle United,AFC Bournemouth,1.0,4.0
+2025-01-18,La Liga,Getafe,Barcelona,1.0,1.0
+2025-01-18,La Liga,Real Betis,Alaves,1.0,3.0
+2025-01-18,La Liga,Leganes,Atletico Madrid,1.0,0.0
+2025-01-18,La Liga,Girona,Sevilla,1.0,2.0
+2025-01-18,Serie A,Atalanta,Napoli,2.0,3.0
+2025-01-18,Serie A,Juventus,AC Milan,2.0,0.0
+2025-01-18,Serie A,Bologna,Monza,3.0,1.0
+2025-01-19,Premier League,Ipswich Town,Manchester City,0.0,6.0
+2025-01-19,Premier League,Everton,Tottenham Hotspur,3.0,2.0
+2025-01-19,Premier League,Manchester United,Brighton & Hove Albion,1.0,3.0
+2025-01-19,Premier League,Nottingham Forest,Southampton,3.0,2.0
+2025-01-19,La Liga,Valencia,Real Sociedad,1.0,0.0
+2025-01-19,La Liga,Osasuna,Rayo Vallecano,1.0,1.0
+2025-01-19,La Liga,Real Madrid,Las Palmas,4.0,1.0
+2025-01-19,La Liga,Celta Vigo,Athletic Bilbao,1.0,2.0
+2025-01-19,Serie A,Inter Milan,Empoli,3.0,1.0
+2025-01-19,Serie A,Verona,Lazio,0.0,3.0
+2025-01-19,Serie A,Cagliari,Lecce,4.0,1.0
+2025-01-19,Serie A,Parma,Venezia,1.0,1.0
+2025-01-19,Serie A,Fiorentina,Torino,1.0,1.0
+2025-01-20,Premier League,Chelsea,Wolverhampton Wanderers,3.0,1.0
+2025-01-20,La Liga,Villarreal,Mallorca,4.0,0.0
+2025-01-20,Serie A,Como,Udinese,4.0,1.0
+2025-01-21,UEFA Champions League - League Stage,Atletico Madrid,Bayer Leverkusen,2.0,1.0
+2025-01-21,UEFA Champions League - League Stage,Benfica,Barcelona,4.0,5.0
+2025-01-21,UEFA Champions League - League Stage,Bologna,Borussia Dortmund,2.0,1.0
+2025-01-21,UEFA Champions League - League Stage,Club Brugge,Juventus,0.0,0.0
+2025-01-21,UEFA Champions League - League Stage,Red Star Belgrade,PSV,2.0,3.0
+2025-01-21,UEFA Champions League - League Stage,Liverpool,Lille,2.0,1.0
+2025-01-21,UEFA Champions League - League Stage,Slovan Bratislava,Stuttgart,1.0,3.0
+2025-01-21,UEFA Champions League - League Stage,Atalanta,Sturm Graz,5.0,0.0
+2025-01-21,UEFA Champions League - League Stage,Monaco,Aston Villa,1.0,0.0
+2025-01-21,UEFA Europa League - League Stage,Galatasaray,Dinamo Kiev,3.0,3.0
+2025-01-22,UEFA Champions League - League Stage,Real Madrid,Salzburg,5.0,1.0
+2025-01-22,UEFA Champions League - League Stage,Celtic,Young Boys,1.0,0.0
+2025-01-22,UEFA Champions League - League Stage,Feyenoord,Bayern Munich,3.0,0.0
+2025-01-22,UEFA Champions League - League Stage,AC Milan,Girona,1.0,0.0
+2025-01-22,UEFA Champions League - League Stage,PSG,Manchester City,4.0,2.0
+2025-01-22,UEFA Champions League - League Stage,Arsenal,Dinamo Zagreb,3.0,0.0
+2025-01-22,UEFA Champions League - League Stage,Sparta Prague,Inter Milan,0.0,1.0
+2025-01-22,UEFA Champions League - League Stage,RB Leipzig,Sporting Lisbon,2.0,1.0
+2025-01-22,UEFA Champions League - League Stage,Shakhtar Donetsk,Brest,2.0,0.0
+2025-01-22,UEFA Europa League - League Stage,Besiktas,Athletic Bilbao,4.0,1.0
+2025-01-23,UEFA Europa League - League Stage,Eintracht Frankfurt,Ferencváros,2.0,0.0
+2025-01-23,UEFA Europa League - League Stage,Elfsborg,Nice,1.0,0.0
+2025-01-23,UEFA Europa League - League Stage,Lazio,Real Sociedad,3.0,1.0
+2025-01-23,UEFA Europa League - League Stage,Ludogorets,Midtjylland,0.0,2.0
+2025-01-23,UEFA Europa League - League Stage,Manchester United,Rangers,2.0,1.0
+2025-01-23,UEFA Europa League - League Stage,PAOK,Slavia Prague,2.0,0.0
+2025-01-23,UEFA Europa League - League Stage,Rigas FS,Ajax,1.0,0.0
+2025-01-23,UEFA Europa League - League Stage,Union Saint-Gilloise,Sporting Braga,2.0,1.0
+2025-01-23,UEFA Europa League - League Stage,AZ,Roma,1.0,0.0
+2025-01-23,UEFA Europa League - League Stage,Bodø / Glimt,Maccabi Tel Aviv,3.0,1.0
+2025-01-23,UEFA Europa League - League Stage,Porto,Olympiakos,0.0,1.0
+2025-01-23,UEFA Europa League - League Stage,Fenerbahce,Lyon,0.0,0.0
+2025-01-23,UEFA Europa League - League Stage,Malmö,Twente,2.0,3.0
+2025-01-23,UEFA Europa League - League Stage,Qarabag,FCSB,2.0,3.0
+2025-01-23,UEFA Europa League - League Stage,Hoffenheim,Tottenham Hotspur,2.0,3.0
+2025-01-23,UEFA Europa League - League Stage,Viktoria Plzen,Anderlecht,2.0,0.0
+2025-01-24,La Liga,Las Palmas,Osasuna,1.0,1.0
+2025-01-24,Serie A,Torino,Cagliari,2.0,0.0
+2025-01-25,Premier League,Manchester City,Chelsea,3.0,1.0
+2025-01-25,Premier League,Liverpool,Ipswich Town,4.0,1.0
+2025-01-25,Premier League,Southampton,Newcastle United,1.0,3.0
+2025-01-25,Premier League,Wolverhampton Wanderers,Arsenal,0.0,1.0
+2025-01-25,Premier League,AFC Bournemouth,Nottingham Forest,5.0,0.0
+2025-01-25,Premier League,Brighton & Hove Albion,Everton,0.0,1.0
+2025-01-25,La Liga,Real Valladolid,Real Madrid,0.0,3.0
+2025-01-25,La Liga,Sevilla,Espanyol,1.0,1.0
+2025-01-25,La Liga,Atletico Madrid,Villarreal,1.0,1.0
+2025-01-25,La Liga,Mallorca,Real Betis,0.0,1.0
+2025-01-25,Serie A,Empoli,Bologna,1.0,1.0
+2025-01-25,Serie A,Napoli,Juventus,2.0,1.0
+2025-01-25,Serie A,Como,Atalanta,1.0,2.0
+2025-01-26,Premier League,Fulham,Manchester United,0.0,1.0
+2025-01-26,Premier League,Aston Villa,West Ham United,1.0,1.0
+2025-01-26,Premier League,Crystal Palace,Brentford,1.0,2.0
+2025-01-26,Premier League,Tottenham Hotspur,Leicester City,1.0,2.0
+2025-01-26,La Liga,Barcelona,Valencia,7.0,1.0
+2025-01-26,La Liga,Athletic Bilbao,Leganes,0.0,0.0
+2025-01-26,La Liga,Real Sociedad,Getafe,0.0,3.0
+2025-01-26,La Liga,Rayo Vallecano,Girona,2.0,1.0
+2025-01-26,Serie A,Lazio,Fiorentina,1.0,2.0
+2025-01-26,Serie A,Lecce,Inter Milan,0.0,4.0
+2025-01-26,Serie A,Udinese,Roma,1.0,2.0
+2025-01-26,Serie A,AC Milan,Parma,3.0,2.0
+2025-01-27,La Liga,Alaves,Celta Vigo,1.0,1.0
+2025-01-27,Serie A,Genoa,Monza,2.0,0.0
+2025-01-29,UEFA Champions League - League Stage,Girona,Arsenal,1.0,2.0
+2025-01-29,UEFA Champions League - League Stage,Aston Villa,Celtic,4.0,2.0
+2025-01-29,UEFA Champions League - League Stage,Barcelona,Atalanta,2.0,2.0
+2025-01-29,UEFA Champions League - League Stage,Bayer Leverkusen,Sparta Prague,2.0,0.0
+2025-01-29,UEFA Champions League - League Stage,Inter Milan,Monaco,3.0,0.0
+2025-01-29,UEFA Champions League - League Stage,Borussia Dortmund,Shakhtar Donetsk,3.0,1.0
+2025-01-29,UEFA Champions League - League Stage,Brest,Real Madrid,0.0,3.0
+2025-01-29,UEFA Champions League - League Stage,Dinamo Zagreb,AC Milan,2.0,1.0
+2025-01-29,UEFA Champions League - League Stage,Juventus,Benfica,0.0,2.0
+2025-01-29,UEFA Champions League - League Stage,Bayern Munich,Slovan Bratislava,3.0,1.0
+2025-01-29,UEFA Champions League - League Stage,Salzburg,Atletico Madrid,1.0,4.0
+2025-01-29,UEFA Champions League - League Stage,Lille,Feyenoord,6.0,1.0
+2025-01-29,UEFA Champions League - League Stage,Manchester City,Club Brugge,3.0,1.0
+2025-01-29,UEFA Champions League - League Stage,Sporting Lisbon,Bologna,1.0,1.0
+2025-01-29,UEFA Champions League - League Stage,PSV,Liverpool,3.0,2.0
+2025-01-29,UEFA Champions League - League Stage,Stuttgart,PSG,1.0,4.0
+2025-01-29,UEFA Champions League - League Stage,Sturm Graz,RB Leipzig,1.0,0.0
+2025-01-29,UEFA Champions League - League Stage,Young Boys,Red Star Belgrade,0.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Twente,Besiktas,1.0,0.0
+2025-01-30,UEFA Europa League - League Stage,FCSB,Manchester United,0.0,2.0
+2025-01-30,UEFA Europa League - League Stage,Ferencváros,AZ,4.0,3.0
+2025-01-30,UEFA Europa League - League Stage,Lyon,Ludogorets,1.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Maccabi Tel Aviv,Porto,0.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Nice,Bodø / Glimt,1.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Olympiakos,Qarabag,3.0,0.0
+2025-01-30,UEFA Europa League - League Stage,Rangers,Union Saint-Gilloise,2.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Ajax,Galatasaray,2.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Athletic Bilbao,Viktoria Plzen,3.0,1.0
+2025-01-30,UEFA Europa League - League Stage,Real Sociedad,PAOK,2.0,0.0
+2025-01-30,UEFA Europa League - League Stage,Roma,Eintracht Frankfurt,2.0,0.0
+2025-01-30,UEFA Europa League - League Stage,Dinamo Kiev,Rigas FS,1.0,0.0
+2025-01-30,UEFA Europa League - League Stage,Anderlecht,Hoffenheim,3.0,4.0
+2025-01-30,UEFA Europa League - League Stage,Midtjylland,Fenerbahce,2.0,2.0
+2025-01-30,UEFA Europa League - League Stage,Sporting Braga,Lazio,1.0,0.0
+2025-01-30,UEFA Europa League - League Stage,Slavia Prague,Malmö,2.0,2.0
+2025-01-30,UEFA Europa League - League Stage,Tottenham Hotspur,Elfsborg,3.0,0.0
+2025-01-31,La Liga,Leganes,Rayo Vallecano,0.0,1.0
+2025-01-31,Serie A,Parma,Lecce,1.0,3.0
+2025-02-01,Premier League,Wolverhampton Wanderers,Aston Villa,2.0,0.0
+2025-02-01,Premier League,AFC Bournemouth,Liverpool,0.0,2.0
+2025-02-01,Premier League,Everton,Leicester City,4.0,0.0
+2025-02-01,Premier League,Ipswich Town,Southampton,1.0,2.0
+2025-02-01,Premier League,Newcastle United,Fulham,1.0,2.0
+2025-02-01,Premier League,Nottingham Forest,Brighton & Hove Albion,7.0,0.0
+2025-02-01,La Liga,Espanyol,Real Madrid,1.0,0.0
+2025-02-01,La Liga,Atletico Madrid,Mallorca,2.0,0.0
+2025-02-01,La Liga,Villarreal,Real Valladolid,5.0,1.0
+2025-02-01,La Liga,Getafe,Sevilla,0.0,0.0
+2025-02-01,Serie A,Bologna,Como,2.0,0.0
+2025-02-01,Serie A,Atalanta,Torino,1.0,1.0
+2025-02-01,Serie A,Monza,Verona,0.0,1.0
+2025-02-01,Serie A,Udinese,Venezia,3.0,2.0
+2025-02-02,Premier League,Arsenal,Manchester City,5.0,1.0
+2025-02-02,Premier League,Brentford,Tottenham Hotspur,0.0,2.0
+2025-02-02,Premier League,Manchester United,Crystal Palace,0.0,2.0
+2025-02-02,La Liga,Real Betis,Athletic Bilbao,2.0,2.0
+2025-02-02,La Liga,Osasuna,Real Sociedad,2.0,1.0
+2025-02-02,La Liga,Valencia,Celta Vigo,2.0,1.0
+2025-02-02,La Liga,Barcelona,Alaves,1.0,0.0
+2025-02-02,Serie A,Roma,Napoli,1.0,1.0
+2025-02-02,Serie A,AC Milan,Inter Milan,1.0,1.0
+2025-02-02,Serie A,Fiorentina,Genoa,2.0,1.0
+2025-02-02,Serie A,Juventus,Empoli,4.0,1.0
+2025-02-03,Premier League,Chelsea,West Ham United,2.0,1.0
+2025-02-03,La Liga,Girona,Las Palmas,2.0,1.0
+2025-02-03,Serie A,Cagliari,Lazio,1.0,2.0
+2025-02-07,La Liga,Rayo Vallecano,Real Valladolid,1.0,0.0
+2025-02-08,La Liga,Real Madrid,Atletico Madrid,1.0,1.0
+2025-02-08,La Liga,Las Palmas,Villarreal,1.0,2.0
+2025-02-08,La Liga,Athletic Bilbao,Girona,3.0,0.0
+2025-02-08,La Liga,Celta Vigo,Real Betis,3.0,2.0
+2025-02-08,Serie A,Torino,Genoa,1.0,1.0
+2025-02-08,Serie A,Empoli,AC Milan,0.0,2.0
+2025-02-08,Serie A,Verona,Atalanta,0.0,5.0
+2025-02-09,La Liga,Sevilla,Barcelona,1.0,4.0
+2025-02-09,La Liga,Real Sociedad,Espanyol,2.0,1.0
+2025-02-09,La Liga,Valencia,Leganes,2.0,0.0
+2025-02-09,La Liga,Alaves,Getafe,0.0,1.0
+2025-02-09,Serie A,Napoli,Udinese,1.0,1.0
+2025-02-09,Serie A,Lecce,Bologna,0.0,0.0
+2025-02-09,Serie A,Cagliari,Parma,2.0,1.0
+2025-02-09,Serie A,Lazio,Monza,5.0,1.0
+2025-02-09,Serie A,Venezia,Roma,0.0,1.0
+2025-02-10,La Liga,Mallorca,Osasuna,1.0,1.0
+2025-02-10,Serie A,Inter Milan,Fiorentina,2.0,1.0
+2025-02-11,UEFA Champions League - Knockout Round Play-offs,Sporting Lisbon,Borussia Dortmund,0.0,3.0
+2025-02-11,UEFA Champions League - Knockout Round Play-offs,Juventus,PSV,2.0,1.0
+2025-02-11,UEFA Champions League - Knockout Round Play-offs,Manchester City,Real Madrid,2.0,3.0
+2025-02-11,UEFA Champions League - Knockout Round Play-offs,Brest,PSG,0.0,3.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,Porto,Roma,1.0,1.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,AZ,Galatasaray,4.0,1.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,PAOK,FCSB,1.0,2.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,Twente,Bodø / Glimt,2.0,1.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,Ferencváros,Viktoria Plzen,1.0,0.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,Midtjylland,Real Sociedad,1.0,2.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,Union Saint-Gilloise,Ajax,0.0,2.0
+2025-02-13,UEFA Europa League - Knockout Round Play-offs,Fenerbahce,Anderlecht,3.0,0.0
+2025-02-14,Premier League,Brighton & Hove Albion,Chelsea,3.0,0.0
+2025-02-14,La Liga,Girona,Getafe,1.0,2.0
+2025-02-14,Serie A,Bologna,Torino,3.0,2.0
+2025-02-15,Premier League,Crystal Palace,Everton,1.0,2.0
+2025-02-15,Premier League,Aston Villa,Ipswich Town,1.0,1.0
+2025-02-15,Premier League,Fulham,Nottingham Forest,2.0,1.0
+2025-02-15,Premier League,Manchester City,Newcastle United,4.0,0.0
+2025-02-15,Premier League,Southampton,AFC Bournemouth,1.0,3.0
+2025-02-15,Premier League,West Ham United,Brentford,0.0,1.0
+2025-02-15,Premier League,Leicester City,Arsenal,0.0,2.0
+2025-02-15,La Liga,Villarreal,Valencia,1.0,1.0
+2025-02-15,La Liga,Atletico Madrid,Celta Vigo,1.0,1.0
+2025-02-15,La Liga,Osasuna,Real Madrid,1.0,1.0
+2025-02-15,La Liga,Leganes,Alaves,3.0,3.0
+2025-02-15,Serie A,AC Milan,Verona,1.0,0.0
+2025-02-15,Serie A,Lazio,Napoli,2.0,2.0
+2025-02-15,Serie A,Atalanta,Cagliari,0.0,0.0
+2025-02-16,Premier League,Tottenham Hotspur,Manchester United,1.0,0.0
+2025-02-16,Premier League,Liverpool,Wolverhampton Wanderers,2.0,1.0
+2025-02-16,La Liga,Real Betis,Real Sociedad,3.0,0.0
+2025-02-16,La Liga,Mallorca,Las Palmas,3.0,1.0
+2025-02-16,La Liga,Real Valladolid,Sevilla,0.0,4.0
+2025-02-16,La Liga,Espanyol,Athletic Bilbao,1.0,1.0
+2025-02-16,Serie A,Juventus,Inter Milan,1.0,0.0
+2025-02-16,Serie A,Parma,Roma,0.0,1.0
+2025-02-16,Serie A,Monza,Lecce,0.0,0.0
+2025-02-16,Serie A,Udinese,Empoli,3.0,0.0
+2025-02-16,Serie A,Fiorentina,Como,0.0,2.0
+2025-02-17,La Liga,Barcelona,Rayo Vallecano,1.0,0.0
+2025-02-17,Serie A,Genoa,Venezia,2.0,0.0
+2025-02-19,UEFA Champions League - Knockout Round Play-offs,PSG,Brest,7.0,0.0
+2025-02-19,UEFA Champions League - Knockout Round Play-offs,Borussia Dortmund,Sporting Lisbon,0.0,0.0
+2025-02-20,UEFA Europa League - Knockout Round Play-offs,Viktoria Plzen,Ferencváros,3.0,0.0
+2025-02-20,UEFA Europa League - Knockout Round Play-offs,Real Sociedad,Midtjylland,5.0,2.0
+2025-02-20,UEFA Europa League - Knockout Round Play-offs,Anderlecht,Fenerbahce,2.0,2.0
+2025-02-20,UEFA Europa League - Knockout Round Play-offs,Roma,Porto,3.0,2.0
+2025-02-20,UEFA Europa League - Knockout Round Play-offs,Galatasaray,AZ,2.0,2.0
+2025-02-20,UEFA Europa League - Knockout Round Play-offs,FCSB,PAOK,2.0,0.0
+2025-02-21,Premier League,Leicester City,Brentford,0.0,4.0
+2025-02-21,La Liga,Celta Vigo,Osasuna,1.0,0.0
+2025-02-22,Premier League,Aston Villa,Chelsea,2.0,1.0
+2025-02-22,Premier League,AFC Bournemouth,Wolverhampton Wanderers,0.0,1.0
+2025-02-22,Premier League,Fulham,Crystal Palace,0.0,2.0
+2025-02-22,Premier League,Arsenal,West Ham United,0.0,1.0
+2025-02-22,Premier League,Ipswich Town,Tottenham Hotspur,1.0,4.0
+2025-02-22,Premier League,Southampton,Brighton & Hove Albion,0.0,4.0
+2025-02-22,Premier League,Everton,Manchester United,2.0,2.0
+2025-02-22,La Liga,Las Palmas,Barcelona,0.0,2.0
+2025-02-22,La Liga,Valencia,Atletico Madrid,0.0,3.0
+2025-02-22,La Liga,Rayo Vallecano,Villarreal,0.0,1.0
+2025-02-22,La Liga,Alaves,Espanyol,0.0,1.0
+2025-02-22,Bundesliga,Borussia M'gladbach,Augsburg,0.0,3.0
+2025-02-22,Bundesliga,Holstein Kiel,Bayer Leverkusen,0.0,2.0
+2025-02-23,Premier League,Manchester City,Liverpool,0.0,2.0
+2025-02-23,Premier League,Newcastle United,Nottingham Forest,4.0,3.0
+2025-02-23,La Liga,Real Sociedad,Leganes,3.0,0.0
+2025-02-23,La Liga,Getafe,Real Betis,1.0,2.0
+2025-02-23,La Liga,Real Madrid,Girona,2.0,0.0
+2025-02-23,La Liga,Athletic Bilbao,Real Valladolid,7.0,1.0
+2025-02-23,Serie A,Cagliari,Juventus,0.0,1.0
+2025-02-23,Serie A,Empoli,Atalanta,0.0,5.0
+2025-02-23,Serie A,Verona,Fiorentina,1.0,0.0
+2025-02-23,Serie A,Como,Napoli,2.0,1.0
+2025-02-24,La Liga,Sevilla,Mallorca,1.0,1.0
+2025-02-25,Premier League,Chelsea,Southampton,4.0,0.0
+2025-02-25,Premier League,Wolverhampton Wanderers,Fulham,1.0,2.0
+2025-02-25,Premier League,Brighton & Hove Albion,AFC Bournemouth,2.0,1.0
+2025-02-25,Premier League,Crystal Palace,Aston Villa,4.0,1.0
+2025-02-26,Premier League,Liverpool,Newcastle United,2.0,0.0
+2025-02-26,Premier League,Brentford,Everton,1.0,1.0
+2025-02-26,Premier League,Nottingham Forest,Arsenal,0.0,0.0
+2025-02-26,Premier League,Tottenham Hotspur,Manchester City,0.0,1.0
+2025-02-26,Premier League,Manchester United,Ipswich Town,3.0,2.0
+2025-02-27,Premier League,West Ham United,Leicester City,2.0,0.0
+2025-02-28,Bundesliga,Stuttgart,Bayern Munich,1.0,3.0
+2025-03-01,La Liga,Atletico Madrid,Athletic Bilbao,1.0,0.0
+2025-03-01,La Liga,Real Betis,Real Madrid,2.0,1.0
+2025-03-01,La Liga,Rayo Vallecano,Sevilla,1.0,1.0
+2025-03-01,La Liga,Girona,Celta Vigo,2.0,2.0
+2025-03-01,Bundesliga,Eintracht Frankfurt,Bayer Leverkusen,1.0,4.0
+2025-03-01,Bundesliga,Heidenheim,Borussia M'gladbach,0.0,3.0
+2025-03-01,Bundesliga,RB Leipzig,Mainz,1.0,2.0
+2025-03-01,Bundesliga,Werder Bremen,Wolfsburg,1.0,2.0
+2025-03-01,Bundesliga,Bochum,Hoffenheim,0.0,1.0
+2025-03-01,Bundesliga,St. Pauli,Borussia Dortmund,0.0,2.0
+2025-03-02,La Liga,Osasuna,Valencia,3.0,3.0
+2025-03-02,La Liga,Barcelona,Real Sociedad,4.0,0.0
+2025-03-02,Bundesliga,Augsburg,Freiburg,0.0,0.0
+2025-03-02,Bundesliga,Union Berlin,Holstein Kiel,0.0,1.0
+2025-03-04,UEFA Champions League - Round of 16,Borussia Dortmund,Lille,1.0,1.0
+2025-03-04,UEFA Champions League - Round of 16,Real Madrid,Atletico Madrid,2.0,1.0
+2025-03-04,UEFA Champions League - Round of 16,PSV,Arsenal,1.0,7.0
+2025-03-04,UEFA Champions League - Round of 16,Club Brugge,Aston Villa,1.0,3.0
+2025-03-05,UEFA Champions League - Round of 16,Benfica,Barcelona,0.0,1.0
+2025-03-05,UEFA Champions League - Round of 16,PSG,Liverpool,0.0,1.0
+2025-03-05,UEFA Champions League - Round of 16,Bayern Munich,Bayer Leverkusen,3.0,0.0
+2025-03-05,UEFA Champions League - Round of 16,Feyenoord,Inter Milan,0.0,2.0
+2025-03-06,UEFA Europa League - Round of 16,Viktoria Plzen,Lazio,1.0,2.0
+2025-03-06,UEFA Europa League - Round of 16,Bodø / Glimt,Olympiakos,3.0,0.0
+2025-03-06,UEFA Europa League - Round of 16,Ajax,Eintracht Frankfurt,1.0,2.0
+2025-03-06,UEFA Europa League - Round of 16,Roma,Athletic Bilbao,2.0,1.0
+2025-03-06,UEFA Europa League - Round of 16,AZ,Tottenham Hotspur,1.0,0.0
+2025-03-06,UEFA Europa League - Round of 16,Fenerbahce,Rangers,1.0,3.0
+2025-03-06,UEFA Europa League - Round of 16,FCSB,Lyon,1.0,3.0
+2025-03-06,UEFA Europa League - Round of 16,Real Sociedad,Manchester United,1.0,1.0
+2025-03-07,Bundesliga,Borussia M'gladbach,Mainz,1.0,3.0
+2025-03-08,Premier League,Brentford,Aston Villa,0.0,1.0
+2025-03-08,Premier League,Brighton & Hove Albion,Fulham,2.0,1.0
+2025-03-08,Premier League,Crystal Palace,Ipswich Town,1.0,0.0
+2025-03-08,Bundesliga,Freiburg,RB Leipzig,0.0,0.0
+2025-03-08,Bundesliga,Bayer Leverkusen,Werder Bremen,0.0,2.0
+2025-03-08,Bundesliga,Bayern Munich,Bochum,2.0,3.0
+2025-03-08,Bundesliga,Borussia Dortmund,Augsburg,0.0,1.0
+2025-03-08,Bundesliga,Holstein Kiel,Stuttgart,2.0,2.0
+2025-03-08,Bundesliga,Wolfsburg,St. Pauli,1.0,1.0
+2025-03-09,Premier League,Chelsea,Leicester City,1.0,0.0
+2025-03-09,Bundesliga,Hoffenheim,Heidenheim,1.0,1.0
+2025-03-09,Bundesliga,Eintracht Frankfurt,Union Berlin,1.0,2.0
+2025-03-10,La Liga,Espanyol,Girona,1.0,1.0
+2025-03-11,UEFA Champions League - Round of 16,Inter Milan,Feyenoord,2.0,1.0
+2025-03-11,UEFA Champions League - Round of 16,Bayer Leverkusen,Bayern Munich,0.0,2.0
+2025-03-11,UEFA Champions League - Round of 16,Barcelona,Benfica,3.0,1.0
+2025-03-12,UEFA Champions League - Round of 16,Aston Villa,Club Brugge,3.0,0.0
+2025-03-12,UEFA Champions League - Round of 16,Arsenal,PSV,2.0,2.0
+2025-03-12,UEFA Champions League - Round of 16,Lille,Borussia Dortmund,1.0,2.0
+2025-03-13,UEFA Europa League - Round of 16,Tottenham Hotspur,AZ,3.0,1.0
+2025-03-13,UEFA Europa League - Round of 16,Lyon,FCSB,4.0,0.0
+2025-03-13,UEFA Europa League - Round of 16,Manchester United,Real Sociedad,4.0,1.0
+2025-03-13,UEFA Europa League - Round of 16,Olympiakos,Bodø / Glimt,2.0,1.0
+2025-03-13,UEFA Europa League - Round of 16,Lazio,Viktoria Plzen,1.0,1.0
+2025-03-13,UEFA Europa League - Round of 16,Eintracht Frankfurt,Ajax,4.0,1.0
+2025-03-13,UEFA Europa League - Round of 16,Athletic Bilbao,Roma,3.0,1.0
+2025-03-14,Bundesliga,St. Pauli,Hoffenheim,1.0,0.0
+2025-03-15,La Liga,Mallorca,Espanyol,2.0,1.0
+2025-03-15,Bundesliga,RB Leipzig,Borussia Dortmund,2.0,0.0
+2025-03-15,Bundesliga,Werder Bremen,Borussia M'gladbach,2.0,4.0
+2025-03-15,Bundesliga,Mainz,Freiburg,2.0,2.0
+2025-03-15,Bundesliga,Augsburg,Wolfsburg,1.0,0.0
+2025-03-15,Bundesliga,Union Berlin,Bayern Munich,1.0,1.0
+2025-03-16,Bundesliga,Stuttgart,Bayer Leverkusen,3.0,4.0
+2025-03-16,Bundesliga,Heidenheim,Holstein Kiel,3.0,1.0
+2025-03-16,Bundesliga,Bochum,Eintracht Frankfurt,1.0,3.0
+2025-03-28,Bundesliga,Bayer Leverkusen,Bochum,3.0,1.0
+2025-03-29,La Liga,Espanyol,Atletico Madrid,1.0,1.0
+2025-03-29,Bundesliga,Eintracht Frankfurt,Stuttgart,1.0,0.0
+2025-03-29,Bundesliga,Bayern Munich,St. Pauli,3.0,2.0
+2025-03-29,Bundesliga,Hoffenheim,Augsburg,1.0,1.0
+2025-03-29,Bundesliga,Wolfsburg,Heidenheim,0.0,1.0
+2025-03-29,Bundesliga,Borussia M'gladbach,RB Leipzig,1.0,0.0
+2025-03-29,Bundesliga,Holstein Kiel,Werder Bremen,0.0,3.0
+2025-03-30,Bundesliga,Borussia Dortmund,Mainz,3.0,1.0
+2025-03-30,Bundesliga,Freiburg,Union Berlin,1.0,2.0
+2025-04-04,La Liga,Rayo Vallecano,Espanyol,0.0,4.0
+2025-04-04,Bundesliga,Augsburg,Bayern Munich,1.0,3.0
+2025-04-05,Bundesliga,Werder Bremen,Eintracht Frankfurt,2.0,0.0
+2025-04-05,Bundesliga,Freiburg,Borussia Dortmund,1.0,4.0
+2025-04-05,Bundesliga,Mainz,Holstein Kiel,1.0,1.0
+2025-04-05,Bundesliga,Bochum,Stuttgart,0.0,4.0
+2025-04-05,Bundesliga,RB Leipzig,Hoffenheim,3.0,1.0
+2025-04-05,Bundesliga,Heidenheim,Bayer Leverkusen,0.0,1.0
+2025-04-06,Bundesliga,Union Berlin,Wolfsburg,1.0,0.0
+2025-04-06,Bundesliga,St. Pauli,Borussia M'gladbach,1.0,1.0
+2025-04-10,UEFA Europa League - Quarter-finals,Tottenham Hotspur,Eintracht Frankfurt,1.0,1.0
+2025-04-10,UEFA Europa League - Quarter-finals,Rangers,Athletic Bilbao,0.0,0.0
+2025-04-11,Bundesliga,Wolfsburg,RB Leipzig,2.0,3.0
+2025-04-12,Premier League,Nottingham Forest,Everton,0.0,1.0
+2025-04-12,Premier League,Southampton,Aston Villa,0.0,3.0
+2025-04-12,Premier League,Manchester City,Crystal Palace,5.0,2.0
+2025-04-12,La Liga,Celta Vigo,Espanyol,0.0,2.0
+2025-04-12,Bundesliga,Bayern Munich,Borussia Dortmund,2.0,2.0
+2025-04-12,Bundesliga,Bayer Leverkusen,Union Berlin,0.0,0.0
+2025-04-12,Bundesliga,Hoffenheim,Mainz,2.0,0.0
+2025-04-12,Bundesliga,Borussia M'gladbach,Freiburg,1.0,2.0
+2025-04-12,Bundesliga,Bochum,Augsburg,1.0,2.0
+2025-04-12,Bundesliga,Holstein Kiel,St. Pauli,1.0,2.0
+2025-04-13,Premier League,Newcastle United,Manchester United,4.0,1.0
+2025-04-13,Premier League,Liverpool,West Ham United,2.0,1.0
+2025-04-13,Premier League,Wolverhampton Wanderers,Tottenham Hotspur,4.0,2.0
+2025-04-13,Bundesliga,Eintracht Frankfurt,Heidenheim,3.0,0.0
+2025-04-13,Bundesliga,Stuttgart,Werder Bremen,1.0,2.0
+2025-04-17,UEFA Europa League - Quarter-finals,Eintracht Frankfurt,Tottenham Hotspur,0.0,1.0
+2025-04-17,UEFA Europa League - Quarter-finals,Athletic Bilbao,Rangers,2.0,0.0
+2025-04-18,La Liga,Espanyol,Getafe,1.0,0.0
+2025-04-19,Premier League,Aston Villa,Newcastle United,4.0,1.0
+2025-04-19,Premier League,Brentford,Brighton & Hove Albion,4.0,2.0
+2025-04-19,Premier League,Crystal Palace,AFC Bournemouth,0.0,0.0
+2025-04-19,Premier League,Everton,Manchester City,0.0,2.0
+2025-04-19,Premier League,West Ham United,Southampton,1.0,1.0
+2025-04-19,Bundesliga,Union Berlin,Stuttgart,4.0,4.0
+2025-04-19,Bundesliga,RB Leipzig,Holstein Kiel,1.0,1.0
+2025-04-19,Bundesliga,Heidenheim,Bayern Munich,0.0,4.0
+2025-04-19,Bundesliga,Werder Bremen,Bochum,1.0,0.0
+2025-04-19,Bundesliga,Freiburg,Hoffenheim,3.0,2.0
+2025-04-19,Bundesliga,Mainz,Wolfsburg,2.0,2.0
+2025-04-20,Premier League,Leicester City,Liverpool,0.0,1.0
+2025-04-20,Premier League,Fulham,Chelsea,1.0,2.0
+2025-04-20,Premier League,Ipswich Town,Arsenal,0.0,4.0
+2025-04-20,Premier League,Manchester United,Wolverhampton Wanderers,0.0,1.0
+2025-04-20,Bundesliga,St. Pauli,Bayer Leverkusen,1.0,1.0
+2025-04-20,Bundesliga,Borussia Dortmund,Borussia M'gladbach,3.0,2.0
+2025-04-20,Bundesliga,Augsburg,Eintracht Frankfurt,0.0,0.0
+2025-04-21,Premier League,Tottenham Hotspur,Nottingham Forest,1.0,2.0
+2025-04-22,Premier League,Manchester City,Aston Villa,2.0,1.0
+2025-04-22,La Liga,Valencia,Espanyol,1.0,1.0
+2025-04-23,Premier League,Arsenal,Crystal Palace,2.0,2.0
+2025-04-25,Bundesliga,Stuttgart,Heidenheim,0.0,1.0
+2025-04-26,Premier League,Brighton & Hove Albion,West Ham United,3.0,2.0
+2025-04-26,Premier League,Newcastle United,Ipswich Town,3.0,0.0
+2025-04-26,Premier League,Southampton,Fulham,1.0,2.0
+2025-04-26,Premier League,Wolverhampton Wanderers,Leicester City,3.0,0.0
+2025-04-26,Premier League,Chelsea,Everton,1.0,0.0
+2025-04-26,Bundesliga,Eintracht Frankfurt,RB Leipzig,4.0,0.0
+2025-04-26,Bundesliga,Bayer Leverkusen,Augsburg,2.0,0.0
+2025-04-26,Bundesliga,Bayern Munich,Mainz,3.0,0.0
+2025-04-26,Bundesliga,Hoffenheim,Borussia Dortmund,2.0,3.0
+2025-04-26,Bundesliga,Wolfsburg,Freiburg,0.0,1.0
+2025-04-27,Premier League,Liverpool,Tottenham Hotspur,5.0,1.0
+2025-04-27,Premier League,AFC Bournemouth,Manchester United,1.0,1.0
+2025-04-27,La Liga,Villarreal,Espanyol,1.0,0.0
+2025-04-27,Bundesliga,Werder Bremen,St. Pauli,0.0,0.0
+2025-04-29,UEFA Champions League - Semi-finals,Arsenal,PSG,0.0,1.0
+2025-04-30,UEFA Champions League - Semi-finals,Barcelona,Inter Milan,3.0,3.0
+2025-05-01,Premier League,Nottingham Forest,Brentford,0.0,2.0
+2025-05-02,Premier League,Manchester City,Wolverhampton Wanderers,1.0,0.0
+2025-05-03,Ligue 1,Toulouse,Rennes,2.0,1.0
+2025-05-03,Ligue 1,Strasbourg,PSG,2.0,1.0
+2025-05-03,Premier League,Arsenal,AFC Bournemouth,1.0,2.0
+2025-05-03,Premier League,Everton,Ipswich Town,2.0,2.0
+2025-05-03,Premier League,Leicester City,Southampton,2.0,0.0
+2025-05-03,Premier League,Aston Villa,Fulham,1.0,0.0
+2025-05-04,Ligue 1,Auxerre,Le Havre,1.0,2.0
+2025-05-04,Premier League,Chelsea,Liverpool,3.0,1.0
+2025-05-04,Premier League,Brentford,Manchester United,4.0,3.0
+2025-05-04,Premier League,Brighton & Hove Albion,Newcastle United,1.0,1.0
+2025-05-04,Premier League,West Ham United,Tottenham Hotspur,1.0,1.0
+2025-05-04,La Liga,Espanyol,Real Betis,1.0,2.0
+2025-05-05,Premier League,Crystal Palace,Nottingham Forest,1.0,1.0
+2025-05-10,Ligue 1,Montpellier,PSG,1.0,4.0
+2025-05-10,Ligue 1,Toulouse,Lens,1.0,1.0
+2025-05-10,Ligue 1,Brest,Lille,2.0,0.0
+2025-05-10,Ligue 1,Monaco,Lyon,2.0,0.0
+2025-05-10,Ligue 1,Reims,Saint-Etienne,0.0,2.0
+2025-05-10,Ligue 1,Auxerre,Nantes,1.0,1.0
+2025-05-10,Ligue 1,Angers,Strasbourg,2.0,1.0
+2025-05-10,Ligue 1,Le Havre,Marseille,1.0,3.0
+2025-05-10,Ligue 1,Rennes,Nice,2.0,0.0
+2025-05-10,Premier League,AFC Bournemouth,Aston Villa,0.0,1.0
+2025-05-10,Premier League,Fulham,Everton,1.0,3.0
+2025-05-10,Premier League,Ipswich Town,Brentford,0.0,1.0
+2025-05-10,Premier League,Southampton,Manchester City,0.0,0.0
+2025-05-10,Premier League,Wolverhampton Wanderers,Brighton & Hove Albion,0.0,2.0
+2025-05-11,Premier League,Liverpool,Arsenal,2.0,2.0
+2025-05-11,Premier League,Manchester United,West Ham United,0.0,2.0
+2025-05-11,Premier League,Nottingham Forest,Leicester City,2.0,2.0
+2025-05-11,Premier League,Tottenham Hotspur,Crystal Palace,0.0,2.0
+2025-05-11,Premier League,Newcastle United,Chelsea,2.0,0.0
+2025-05-11,La Liga,Leganes,Espanyol,3.0,2.0
+2025-05-15,La Liga,Espanyol,Barcelona,0.0,2.0
+2025-05-16,Premier League,Chelsea,Manchester United,1.0,0.0
+2025-05-16,Premier League,Aston Villa,Tottenham Hotspur,2.0,0.0
+2025-05-17,Ligue 1,Marseille,Rennes,4.0,2.0
+2025-05-17,Ligue 1,Lyon,Angers,2.0,0.0
+2025-05-17,Ligue 1,Nice,Brest,6.0,0.0
+2025-05-17,Ligue 1,Lille,Reims,2.0,1.0
+2025-05-17,Ligue 1,Strasbourg,Le Havre,2.0,3.0
+2025-05-17,Ligue 1,Saint-Etienne,Toulouse,2.0,3.0
+2025-05-17,Ligue 1,Nantes,Montpellier,3.0,0.0
+2025-05-17,Ligue 1,Lens,Monaco,4.0,0.0
+2025-05-17,Ligue 1,PSG,Auxerre,3.0,1.0
+2025-05-18,Premier League,Arsenal,Newcastle United,1.0,0.0
+2025-05-18,Premier League,Brentford,Fulham,2.0,3.0
+2025-05-18,Premier League,Leicester City,Ipswich Town,2.0,0.0
+2025-05-18,Premier League,West Ham United,Nottingham Forest,1.0,2.0
+2025-05-18,Premier League,Everton,Southampton,2.0,0.0
+2025-05-18,La Liga,Osasuna,Espanyol,2.0,0.0
+2025-05-19,Premier League,Brighton & Hove Albion,Liverpool,3.0,2.0
+2025-05-20,Premier League,Crystal Palace,Wolverhampton Wanderers,4.0,2.0
+2025-05-20,Premier League,Manchester City,AFC Bournemouth,3.0,1.0
+2025-05-22,Bundesliga - Relegation Round,Heidenheim,Elversberg,2.0,2.0
+2025-05-24,La Liga,Espanyol,Las Palmas,2.0,0.0
+2025-05-25,Premier League,Newcastle United,Everton,0.0,1.0
+2025-05-25,Premier League,Southampton,Arsenal,1.0,2.0
+2025-05-25,Premier League,Tottenham Hotspur,Brighton & Hove Albion,1.0,4.0
+2025-05-25,Premier League,Nottingham Forest,Chelsea,0.0,1.0
+2025-05-25,Premier League,Wolverhampton Wanderers,Brentford,1.0,1.0
+2025-05-25,Premier League,AFC Bournemouth,Leicester City,2.0,0.0
+2025-05-25,Premier League,Manchester United,Aston Villa,2.0,0.0
+2025-05-26,Bundesliga - Relegation Round,Elversberg,Heidenheim,1.0,2.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Rangers,Panathinaikos,2.0,0.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Rijeka,Ludogorets,0.0,0.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Lech,Breidablik,7.0,1.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Slovan,Zrinjski,4.0,0.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Shkendija,FCSB,1.0,0.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,København,Drita,2.0,0.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Hamrun,Dynamo Kyiv,0.0,3.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Pafos,Maccabi TA,1.0,1.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,Plzeň,Servette,0.0,1.0
+2025-07-22,UEFA Champions League - 2nd Qualifying Round,RFS,Malmö FF,1.0,4.0
+2025-07-23,UEFA Champions League - 2nd Qualifying Round,Shelbourne,Qarabağ,0.0,3.0
+2025-07-23,UEFA Champions League - 2nd Qualifying Round,Brann,Salzburg,1.0,4.0
+2025-07-31,UEFA Europa League - 2nd Qualifying Round,Legia,Ostrava,2.0,1.0
+2025-07-31,UEFA Europa League - 2nd Qualifying Round,Utrecht,Sheriff,4.0,1.0
+2025-07-31,UEFA Europa League - 2nd Qualifying Round,Shakhtar D,Beşiktaş,2.0,0.0
+2025-07-31,UEFA Europa League - 2nd Qualifying Round,AEK Larnaca,Celje,2.0,1.0
+2025-08-05,UEFA Champions League - 3rd Qualifying Round,Rangers,Plzeň,3.0,0.0
+2025-08-05,UEFA Champions League - 3rd Qualifying Round,Shkendija,Qarabağ,0.0,1.0
+2025-08-05,UEFA Champions League - 3rd Qualifying Round,Dynamo Kyiv,Pafos,0.0,1.0
+2025-08-05,UEFA Champions League - 3rd Qualifying Round,Malmö FF,København,0.0,0.0
+2025-08-05,UEFA Europa League - 3rd Qualifying Round,Hamrun,Maccabi TA,1.0,2.0
+2025-08-06,UEFA Champions League - 3rd Qualifying Round,Feyenoord,Fenerbahçe,2.0,1.0
+2025-08-06,UEFA Champions League - 3rd Qualifying Round,Nice,Benfica,0.0,2.0
+2025-08-06,UEFA Champions League - 3rd Qualifying Round,Lech,Crvena zvezda,1.0,3.0
+2025-08-06,UEFA Champions League - 3rd Qualifying Round,Ludogorets,Ferencváros,0.0,0.0
+2025-08-06,UEFA Champions League - 3rd Qualifying Round,Salzburg,Club Brugge,0.0,1.0
+2025-08-06,UEFA Europa League - 3rd Qualifying Round,Rijeka,Shelbourne,1.0,2.0
+2025-08-06,UEFA Europa League - 3rd Qualifying Round,RFS,KuPS,1.0,2.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,Servette,Utrecht,1.0,3.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,FCSB,Drita,3.0,2.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,Zrinjski,Breidablik,1.0,1.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,Panathinaikos,Shakhtar D,0.0,0.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,PAOK,WAC,0.0,0.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,Häcken,Brann,0.0,2.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,AEK Larnaca,Legia,4.0,1.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,CFR,Braga,1.0,2.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,Fredrikstad,Midtjylland,1.0,3.0
+2025-08-07,UEFA Europa League - 3rd Qualifying Round,Red Imps,Noah,1.0,1.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Benfica,Nice,2.0,0.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Crvena zvezda,Lech,1.0,1.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Ferencváros,Ludogorets,3.0,0.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Club Brugge,Salzburg,3.0,2.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Fenerbahçe,Feyenoord,5.0,2.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Plzeň,Rangers,2.0,1.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Pafos,Dynamo Kyiv,2.0,0.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,København,Malmö FF,5.0,0.0
+2025-08-12,UEFA Champions League - 3rd Qualifying Round,Qarabağ,Shkendija,5.0,1.0
+2025-08-12,UEFA Europa League - 3rd Qualifying Round,Shelbourne,Rijeka,1.0,3.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Legia,AEK Larnaca,2.0,1.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Braga,CFR,2.0,0.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Drita,FCSB,1.0,3.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Maccabi TA,Hamrun,3.0,1.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Utrecht,Servette,2.0,1.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Breidablik,Zrinjski,1.0,2.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Brann,Häcken,0.0,1.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,Midtjylland,Fredrikstad,2.0,0.0
+2025-08-14,UEFA Europa League - 3rd Qualifying Round,KuPS,RFS,1.0,0.0
+2025-08-15,Premier League,Liverpool,Bournemouth FC,4.0,2.0
+2025-08-16,Premier League,Wolves,Man City,0.0,4.0
+2025-08-16,Premier League,Tottenham,Burnley,3.0,0.0
+2025-08-16,Premier League,Brighton,Fulham,1.0,1.0
+2025-08-16,Premier League,Sunderland,West Ham,3.0,0.0
+2025-08-16,Premier League,Aston Villa,Newcastle,0.0,0.0
+2025-08-17,Premier League,Man Utd,Arsenal FC,0.0,1.0
+2025-08-17,Premier League,Nottm Forest,Brentford,3.0,1.0
+2025-08-17,Premier League,Chelsea,Crystal Palace,0.0,0.0
+2025-08-18,Premier League,Leeds,Everton,1.0,0.0
+2025-08-20,UEFA Champions League - Play-offs,Bodø/Glimt,Sturm,5.0,0.0
+2025-08-21,UEFA Europa League - Play-offs,Aberdeen,FCSB,2.0,2.0
+2025-08-21,UEFA Europa League - Play-offs,Rijeka,PAOK,1.0,0.0
+2025-08-21,UEFA Europa League - Play-offs,Lech,Genk,1.0,5.0
+2025-08-21,UEFA Europa League - Play-offs,Maccabi TA,Dynamo Kyiv,3.0,1.0
+2025-08-21,UEFA Europa League - Play-offs,Slovan,Young Boys,0.0,1.0
+2025-08-21,UEFA Europa League - Play-offs,Panathinaikos,Samsunspor,2.0,1.0
+2025-08-21,UEFA Europa League - Play-offs,Shkendija,Ludogorets,2.0,1.0
+2025-08-22,Premier League,West Ham,Chelsea,1.0,5.0
+2025-08-22,La Liga,Betis,Alaves,1.0,0.0
+2025-08-22,Bundesliga,Bayern München,Leipzig,6.0,0.0
+2025-08-23,Premier League,Arsenal FC,Leeds,5.0,0.0
+2025-08-23,Premier League,Burnley,Sunderland,2.0,0.0
+2025-08-23,Premier League,Brentford,Aston Villa,1.0,0.0
+2025-08-23,Premier League,Bournemouth FC,Wolves,1.0,0.0
+2025-08-23,Premier League,Man City,Tottenham,0.0,2.0
+2025-08-23,La Liga,Levante,Barcelona,2.0,3.0
+2025-08-23,La Liga,Atl. Madrid,Elche,1.0,1.0
+2025-08-23,La Liga,Mallorca,Celta Vigo,1.0,1.0
+2025-08-23,Bundesliga,St. Pauli,Dortmund,3.0,3.0
+2025-08-23,Bundesliga,Leverkusen,Hoffenheim,1.0,2.0
+2025-08-23,Bundesliga,Freiburg,Augsburg,1.0,3.0
+2025-08-23,Bundesliga,Heidenheim,Wolfsburg,1.0,3.0
+2025-08-23,Bundesliga,Frankfurt,Bremen,4.0,1.0
+2025-08-23,Bundesliga,Union Berlin,Stuttgart,2.0,1.0
+2025-08-24,Ligue 1,Le Havre,Lens,1.0,2.0
+2025-08-24,Premier League,Fulham,Man Utd,1.0,1.0
+2025-08-24,Premier League,Fulham,Manchester Utd,1.0,1.0
+2025-08-24,Premier League,Everton,Brighton,2.0,0.0
+2025-08-24,Premier League,Crystal Palace,Nottm Forest,1.0,1.0
+2025-08-24,Bundesliga,M'gladbach,Hamburg,0.0,0.0
+2025-08-24,Bundesliga,B. Monchengladbach,Hamburger SV,0.0,0.0
+2025-08-24,Bundesliga,Mainz 05,Köln,0.0,1.0
+2025-08-24,Bundesliga,Mainz,FC Koln,0.0,1.0
+2025-08-25,Premier League,Newcastle,Liverpool,2.0,3.0
+2025-08-25,La Liga,Sevilla,Getafe,1.0,2.0
+2025-08-25,La Liga,Ath Bilbao,Rayo Vallecano,1.0,0.0
+2025-08-26,UEFA Champions League - Play-offs,Sturm,Bodø/Glimt,2.0,1.0
+2025-08-27,La Liga - Laliga,Celta Vigo,Betis,1.0,1.0
+2025-08-27,UEFA Champions League - Play-offs,Benfica,Fenerbahçe,1.0,0.0
+2025-08-28,UEFA Europa League - Final,Braga,Lincoln Red Imps,5.0,1.0
+2025-08-28,UEFA Europa League - Final,FCSB,Aberdeen,3.0,0.0
+2025-08-28,UEFA Europa League - Final,Genk,Lech Poznan,1.0,2.0
+2025-08-28,UEFA Europa League - Final,PAOK,Rijeka,5.0,0.0
+2025-08-28,UEFA Europa League - Final,Sigma Olomouc,Malmo FF,0.0,2.0
+2025-08-29,Ligue 1,Lens,Brest,3.0,1.0
+2025-08-29,La Liga,Valencia,Getafe,3.0,0.0
+2025-08-29,La Liga,Elche,Levante,2.0,0.0
+2025-08-29,Bundesliga,Hamburger SV,St. Pauli,0.0,2.0
+2025-08-29,Bundesliga,Hamburg,St. Pauli,0.0,2.0
+2025-08-30,Ligue 1,Toulouse,PSG,3.0,6.0
+2025-08-30,Ligue 1,Nantes,Auxerre,1.0,0.0
+2025-08-30,Ligue 1,Lorient,Lille,1.0,7.0
+2025-08-30,La Liga,Real Madrid,Mallorca,2.0,1.0
+2025-08-30,La Liga,Girona,Sevilla,0.0,2.0
+2025-08-30,La Liga,R. Oviedo,Real Sociedad,1.0,0.0
+2025-08-30,La Liga,Alaves,Atl. Madrid,1.0,1.0
+2025-08-30,Bundesliga,Augsburg,Bayern Munich,2.0,3.0
+2025-08-30,Bundesliga,Werder Bremen,Bayer Leverkusen,3.0,3.0
+2025-08-30,Bundesliga,RB Leipzig,Heidenheim,2.0,0.0
+2025-08-30,Bundesliga,Hoffenheim,Eintracht Frankfurt,1.0,3.0
+2025-08-30,Bundesliga,Stuttgart,B. Monchengladbach,1.0,0.0
+2025-08-31,Ligue 1,Lyon,Marseille,1.0,0.0
+2025-08-31,Ligue 1,Le Havre,Nice,3.0,1.0
+2025-08-31,Ligue 1,Monaco,Strasbourg,3.0,2.0
+2025-08-31,Ligue 1,Angers,Rennes,1.0,1.0
+2025-08-31,Premier League,Aston Villa,Crystal Palace,0.0,3.0
+2025-08-31,Premier League,Liverpool,Arsenal,1.0,0.0
+2025-08-31,Premier League,Nottingham,West Ham,0.0,3.0
+2025-08-31,Bundesliga,FC Koln,Freiburg,4.0,1.0
+2025-08-31,Bundesliga,Köln,Freiburg,4.0,1.0
+2025-08-31,Bundesliga,Dortmund,Union Berlin,3.0,0.0
+2025-08-31,Bundesliga,Wolfsburg,Mainz,1.0,1.0
+2025-09-12,La Liga,Sevilla,Elche,2.0,2.0
+2025-09-12,Bundesliga,Leverkusen,Frankfurt,3.0,1.0
+2025-09-12,Bundesliga,Bayer Leverkusen,Eintracht Frankfurt,3.0,1.0
+2025-09-13,La Liga,Atl. Madrid,Villarreal,2.0,0.0
+2025-09-13,La Liga,Real Sociedad,Real Madrid,1.0,2.0
+2025-09-13,La Liga,Getafe,R. Oviedo,2.0,0.0
+2025-09-13,Bundesliga,Bayern Munich,Hamburger SV,5.0,0.0
+2025-09-13,Bundesliga,Freiburg,Stuttgart,3.0,1.0
+2025-09-13,Bundesliga,Union Berlin,Hoffenheim,2.0,4.0
+2025-09-13,Bundesliga,Mainz,RB Leipzig,0.0,1.0
+2025-09-13,Bundesliga,Wolfsburg,FC Koln,3.0,3.0
+2025-09-13,Bundesliga,Heidenheim,Dortmund,0.0,2.0
+2025-09-14,La Liga,Osasuna,Rayo Vallecano,2.0,0.0
+2025-09-14,La Liga,Levante,Betis,2.0,2.0
+2025-09-14,La Liga,Celta Vigo,Girona,1.0,1.0
+2025-09-14,Bundesliga,B. Monchengladbach,Werder Bremen,0.0,4.0
+2025-09-14,Bundesliga,St. Pauli,Augsburg,2.0,1.0
+2025-09-15,La Liga,Espanyol,Mallorca,3.0,2.0
+2025-09-19,La Liga,Betis,Real Sociedad,3.0,1.0
+2025-09-19,Bundesliga,Stuttgart,St. Pauli,2.0,0.0
+2025-09-20,Premier League,Fulham,Brentford,3.0,1.0
+2025-09-20,Premier League,West Ham,Crystal Palace,1.0,2.0
+2025-09-20,Premier League,Burnley,Nottingham,1.0,1.0
+2025-09-20,Premier League,Liverpool,Everton,2.0,1.0
+2025-09-20,La Liga,Valencia,Ath Bilbao,2.0,0.0
+2025-09-20,La Liga,Villarreal,Osasuna,2.0,1.0
+2025-09-20,La Liga,Alaves,Sevilla,1.0,2.0
+2025-09-20,La Liga,Real Madrid,Espanyol,2.0,0.0
+2025-09-20,La Liga,Girona,Levante,0.0,4.0
+2025-09-21,Premier League,Arsenal,Manchester City,1.0,1.0
+2025-09-21,Premier League,Bournemouth,Newcastle,0.0,0.0
+2025-09-21,Premier League,Sunderland,Aston Villa,1.0,1.0
+2025-09-21,La Liga,Barcelona,Getafe,3.0,0.0
+2025-09-21,La Liga,Elche,R. Oviedo,1.0,0.0
+2025-09-21,La Liga,Mallorca,Atl. Madrid,1.0,1.0
+2025-09-21,La Liga,Rayo Vallecano,Celta Vigo,1.0,1.0
+2025-09-21,Bundesliga,Dortmund,Wolfsburg,1.0,0.0
+2025-09-21,Bundesliga,Bayer Leverkusen,B. Monchengladbach,1.0,1.0
+2025-09-21,Bundesliga,Eintracht Frankfurt,Union Berlin,3.0,4.0
+2025-09-23,La Liga,Sevilla,Villarreal,1.0,2.0
+2025-09-23,La Liga,Ath Bilbao,Girona,1.0,1.0
+2025-09-23,La Liga,Espanyol,Valencia,2.0,2.0
+2025-09-24,La Liga,Real Sociedad,Mallorca,1.0,0.0
+2025-09-24,La Liga,Getafe,Alaves,1.0,1.0
+2025-09-24,UEFA Europa League - League Phase,Freiburg,Basel,2.0,1.0
+2025-09-24,UEFA Europa League - League Phase,Crvena zvezda,Celtic,1.0,1.0
+2025-09-24,UEFA Europa League - League Phase,Malmo FF,Ludogorets,1.0,2.0
+2025-09-24,UEFA Europa League - League Phase,D. Zagreb,Fenerbahce,3.0,1.0
+2025-09-24,UEFA Europa League - League Phase,Betis,Nottingham,2.0,2.0
+2025-09-24,UEFA Europa League - League Phase,Nice,AS Roma,1.0,2.0
+2025-09-24,UEFA Europa League - League Phase,Braga,Feyenoord,1.0,0.0
+2025-09-24,UEFA Europa League - League Phase,Midtjylland,Sturm Graz,2.0,0.0
+2025-09-24,UEFA Europa League - League Phase,PAOK,Maccabi Tel Aviv,0.0,0.0
+2025-09-25,La Liga,R. Oviedo,Barcelona,1.0,3.0
+2025-09-25,La Liga,Osasuna,Elche,1.0,1.0
+2025-09-25,UEFA Europa League - League Phase,Salzburg,FC Porto,0.0,1.0
+2025-09-25,UEFA Europa League - League Phase,Aston Villa,Bologna,1.0,0.0
+2025-09-25,UEFA Europa League - League Phase,Young Boys,Panathinaikos,1.0,4.0
+2025-09-25,UEFA Europa League - League Phase,Ferencvaros,Plzen,1.0,1.0
+2025-09-25,UEFA Europa League - League Phase,Rangers,Genk,0.0,1.0
+2025-09-25,UEFA Europa League - League Phase,Stuttgart,Celta Vigo,2.0,1.0
+2025-09-25,UEFA Europa League - League Phase,Utrecht,Lyon,0.0,1.0
+2025-09-25,UEFA Europa League - League Phase,G.A. Eagles,FCSB,0.0,1.0
+2025-09-25,UEFA Europa League - League Phase,Lille,Brann,2.0,1.0
+2025-09-27,Premier League,Tottenham,Wolves,1.0,1.0
+2025-09-27,Premier League,Nottingham,Sunderland,0.0,1.0
+2025-09-27,Premier League,Manchester City,Burnley,5.0,1.0
+2025-09-27,Premier League,Leeds,Bournemouth,2.0,2.0
+2025-09-27,Premier League,Crystal Palace,Liverpool,2.0,1.0
+2025-09-27,Premier League,Chelsea,Brighton,1.0,3.0
+2025-09-27,Premier League,Brentford,Manchester Utd,3.0,1.0
+2025-09-27,Serie A,Como,Cremonese,1.0,1.0
+2025-09-28,Premier League,Newcastle,Arsenal,1.0,2.0
+2025-09-28,Premier League,Aston Villa,Fulham,3.0,1.0
+2025-09-28,Bundesliga,Union Berlin,Hamburger SV,0.0,0.0
+2025-09-28,Bundesliga,FC Koln,Stuttgart,1.0,2.0
+2025-09-28,Bundesliga,Freiburg,Hoffenheim,1.0,1.0
+2025-09-29,Premier League,Everton,West Ham,1.0,1.0
+2025-10-02,UEFA Europa League - League Phase,FC Porto,Crvena zvezda,2.0,1.0
+2025-10-02,UEFA Europa League - League Phase,Maccabi Tel Aviv,D. Zagreb,1.0,3.0
+2025-10-02,UEFA Europa League - League Phase,Nottingham,Midtjylland,2.0,3.0
+2025-10-02,UEFA Europa League - League Phase,Sturm Graz,Rangers,2.0,1.0
+2025-10-02,UEFA Europa League - League Phase,Celta Vigo,PAOK,3.0,1.0
+2025-10-02,UEFA Europa League - League Phase,Basel,Stuttgart,2.0,0.0
+2025-10-02,UEFA Europa League - League Phase,Genk,Ferencvaros,0.0,1.0
+2025-10-02,UEFA Europa League - League Phase,Lyon,Salzburg,2.0,0.0
+2025-10-02,UEFA Europa League - League Phase,Brann,Utrecht,1.0,0.0
+2025-10-02,UEFA Europa League - League Phase,Plzen,Malmo FF,3.0,0.0
+2025-10-02,UEFA Europa League - League Phase,FCSB,Young Boys,0.0,2.0
+2025-10-02,UEFA Europa League - League Phase,AS Roma,Lille,0.0,1.0
+2025-10-02,UEFA Europa League - League Phase,Celtic,Braga,0.0,2.0
+2025-10-02,UEFA Europa League - League Phase,Panathinaikos,G.A. Eagles,1.0,2.0
+2025-10-02,UEFA Europa League - League Phase,Ludogorets,Betis,0.0,2.0
+2025-10-02,UEFA Europa League - League Phase,Bologna,Freiburg,1.0,1.0
+2025-10-02,UEFA Europa League - League Phase,Fenerbahce,Nice,2.0,1.0
+2025-10-03,Premier League,Bournemouth,Fulham,3.0,1.0
+2025-10-04,Ligue 1,Auxerre,Lens,1.0,2.0
+2025-10-04,Premier League,Arsenal,West Ham,2.0,0.0
+2025-10-04,Premier League,Leeds,Tottenham,1.0,2.0
+2025-10-04,Serie A,Atalanta,Como,1.0,1.0
+2025-10-04,Serie A,Inter,Cremonese,4.0,1.0
+2025-10-04,Serie A,Parma,Lecce,0.0,1.0
+2025-10-04,Serie A,Lazio,Torino,3.0,3.0
+2025-10-05,Premier League,Brentford,Manchester City,0.0,1.0
+2025-10-05,Premier League,Wolves,Brighton,1.0,1.0
+2025-10-05,Premier League,Aston Villa,Burnley,2.0,1.0
+2025-10-05,Premier League,Everton,Crystal Palace,2.0,1.0
+2025-10-05,Serie A,Juventus,AC Milan,0.0,0.0
+2025-10-05,Serie A,Fiorentina,AS Roma,1.0,2.0
+2025-10-18,Serie A,AS Roma,Inter,0.0,1.0
+2025-10-18,Serie A,Torino,Napoli,1.0,0.0
+2025-10-18,Serie A,Lecce,Sassuolo,0.0,0.0
+2025-10-18,Serie A,Pisa,Verona,0.0,0.0
+2025-10-19,Serie A,AC Milan,Fiorentina,2.0,1.0
+2025-10-19,Serie A,Atalanta,Lazio,0.0,0.0
+2025-10-19,Serie A,Genoa,Parma,0.0,0.0
+2025-10-19,Serie A,Cagliari,Bologna,0.0,2.0
+2025-10-19,Serie A,Como,Juventus,2.0,0.0
+2025-10-20,Serie A,Cremonese,Udinese,1.0,1.0
+2025-10-22,UEFA Champions League - League Phase,Monaco,Tottenham,0.0,0.0
+2025-10-22,UEFA Champions League - League Phase,Real Madrid,Juventus,1.0,0.0
+2025-10-22,UEFA Champions League - League Phase,Eintracht Frankfurt,Liverpool,1.0,5.0
+2025-10-22,UEFA Champions League - League Phase,Chelsea,Ajax,5.0,1.0
+2025-10-22,UEFA Champions League - League Phase,Atalanta,Slavia Prague,0.0,0.0
+2025-10-22,UEFA Champions League - League Phase,Sporting CP,Marseille,2.0,1.0
+2025-10-22,UEFA Champions League - League Phase,Bayern Munich,Club Brugge KV,4.0,0.0
+2025-10-22,UEFA Champions League - League Phase,Galatasaray,Bodo/Glimt,3.0,1.0
+2025-10-22,UEFA Champions League - League Phase,Ath Bilbao,Qarabag,3.0,1.0
+2025-10-23,UEFA Europa League - League Phase,Feyenoord,Panathinaikos,3.0,1.0
+2025-10-23,UEFA Europa League - League Phase,Celta Vigo,Nice,2.0,1.0
+2025-10-23,UEFA Europa League - League Phase,Young Boys,Ludogorets,3.0,2.0
+2025-10-23,UEFA Europa League - League Phase,Celtic,Sturm Graz,2.0,1.0
+2025-10-23,UEFA Europa League - League Phase,AS Roma,Plzen,1.0,2.0
+2025-10-23,UEFA Europa League - League Phase,Nottingham,FC Porto,2.0,0.0
+2025-10-23,UEFA Europa League - League Phase,Lille,PAOK,3.0,4.0
+2025-10-23,UEFA Europa League - League Phase,Maccabi Tel Aviv,Midtjylland,0.0,3.0
+2025-10-23,UEFA Europa League - League Phase,Malmo FF,Din. Zagreb,1.0,1.0
+2025-10-23,UEFA Europa League - League Phase,Braga,Crvena zvezda,2.0,0.0
+2025-10-23,UEFA Europa League - League Phase,FCSB,Bologna,1.0,2.0
+2025-10-23,UEFA Europa League - League Phase,Fenerbahce,Stuttgart,1.0,0.0
+2025-10-23,UEFA Europa League - League Phase,Brann,Rangers,3.0,0.0
+2025-10-23,UEFA Europa League - League Phase,G.A. Eagles,Aston Villa,2.0,1.0
+2025-10-23,UEFA Europa League - League Phase,Genk,Betis,0.0,0.0
+2025-10-23,UEFA Europa League - League Phase,Salzburg,Ferencvaros,2.0,3.0
+2025-10-23,UEFA Europa League - League Phase,Lyon,Basel,2.0,0.0
+2025-10-24,La Liga,Real Sociedad,Sevilla,2.0,1.0
+2025-10-24,Serie A,AC Milan,Pisa,2.0,2.0
+2025-10-25,Premier League,Chelsea,Sunderland,1.0,2.0
+2025-10-25,La Liga,Espanyol,Elche,1.0,0.0
+2025-10-25,La Liga,Girona,Oviedo,3.0,3.0
+2025-10-25,Bundesliga,Eintracht Frankfurt,St. Pauli,2.0,0.0
+2025-10-25,Serie A,Cremonese,Atalanta,1.0,1.0
+2025-10-25,Serie A,Napoli,Inter,3.0,1.0
+2025-10-25,Serie A,Parma,Como,0.0,0.0
+2025-10-25,Serie A,Udinese,Lecce,3.0,2.0
+2025-10-26,Premier League,Arsenal,Crystal Palace,1.0,0.0
+2025-10-26,La Liga,Real Madrid,Barcelona,2.0,1.0
+2025-10-26,La Liga,Mallorca,Levante,1.0,1.0
+2025-10-26,Bundesliga,Stuttgart,Mainz,2.0,1.0
+2025-10-26,Serie A,Lazio,Juventus,1.0,0.0
+2025-10-26,Serie A,Fiorentina,Bologna,2.0,2.0
+2025-10-26,Serie A,Sassuolo,AS Roma,0.0,1.0
+2025-10-26,Serie A,Verona,Cagliari,2.0,2.0
+2025-10-26,Serie A,Torino,Genoa,2.0,1.0
+2025-10-27,La Liga,Betis,Atl. Madrid,0.0,2.0
+2025-10-28,Serie A,Atalanta,AC Milan,1.0,1.0
+2025-10-28,Serie A,Lecce,Napoli,0.0,1.0
+2025-10-29,Serie A,Genoa,Cremonese,0.0,2.0
+2025-10-29,Serie A,Bologna,Torino,0.0,0.0
+2025-10-29,Serie A,Inter,Fiorentina,3.0,0.0
+2025-10-29,Serie A,AS Roma,Parma,2.0,1.0
+2025-10-29,Serie A,Juventus,Udinese,3.0,1.0
+2025-10-29,Serie A,Como,Verona,3.0,1.0
+2025-10-30,Serie A,Cagliari,Sassuolo,1.0,2.0
+2025-10-31,Bundesliga,Augsburg,Dortmund,0.0,1.0
+2025-11-01,Premier League,Liverpool,Aston Villa,2.0,0.0
+2025-11-01,Premier League,Tottenham,Chelsea,0.0,1.0
+2025-11-01,Premier League,Burnley,Arsenal,0.0,2.0
+2025-11-01,Premier League,Fulham,Wolves,3.0,0.0
+2025-11-01,Premier League,Crystal Palace,Brentford,2.0,0.0
+2025-11-01,Premier League,Brighton,Leeds,3.0,0.0
+2025-11-01,Premier League,Nottingham,Manchester Utd,2.0,2.0
+2025-11-01,Bundesliga,Bayern Munich,Bayer Leverkusen,3.0,0.0
+2025-11-01,Bundesliga,Mainz,Werder Bremen,1.0,1.0
+2025-11-01,Bundesliga,Union Berlin,Freiburg,0.0,0.0
+2025-11-01,Bundesliga,RB Leipzig,Stuttgart,3.0,1.0
+2025-11-01,Bundesliga,Heidenheim,Eintracht Frankfurt,1.0,1.0
+2025-11-01,Bundesliga,St. Pauli,B. Monchengladbach,0.0,4.0
+2025-11-01,Serie A,Napoli,Como,0.0,0.0
+2025-11-01,Serie A,Udinese,Atalanta,1.0,0.0
+2025-11-02,Premier League,Manchester City,Bournemouth,3.0,1.0
+2025-11-02,Premier League,West Ham,Newcastle,3.0,1.0
+2025-11-02,Bundesliga,Wolfsburg,Hoffenheim,2.0,3.0
+2025-11-02,Bundesliga,FC Koln,Hamburger SV,4.0,1.0
+2025-11-02,Serie A,AC Milan,AS Roma,1.0,0.0
+2025-11-02,Serie A,Parma,Bologna,1.0,3.0
+2025-11-02,Serie A,Fiorentina,Lecce,0.0,1.0
+2025-11-02,Serie A,Torino,Pisa,2.0,2.0
+2025-11-02,Serie A,Verona,Inter,1.0,2.0
+2025-11-03,Premier League,Sunderland,Everton,1.0,1.0
+2025-11-03,Serie A,Lazio,Cagliari,2.0,0.0
+2025-11-04,UEFA Champions League - League Phase,PSG,Bayern Munich,1.0,2.0
+2025-11-04,UEFA Champions League - League Phase,Tottenham,FC Copenhagen,4.0,0.0
+2025-11-04,UEFA Champions League - League Phase,Liverpool,Real Madrid,1.0,0.0
+2025-11-04,UEFA Champions League - League Phase,Olympiacos Piraeus,PSV,1.0,1.0
+2025-11-04,UEFA Champions League - League Phase,Atl. Madrid,Royale Union SG,3.0,1.0
+2025-11-04,UEFA Champions League - League Phase,Juventus,Sporting CP,1.0,1.0
+2025-11-04,UEFA Champions League - League Phase,Bodo/Glimt,Monaco,0.0,1.0
+2025-11-04,UEFA Champions League - League Phase,Napoli,Eintracht Frankfurt,0.0,0.0
+2025-11-04,UEFA Champions League - League Phase,Slavia Prague,Arsenal,0.0,3.0
+2025-11-05,UEFA Champions League - League Phase,Manchester City,Dortmund,4.0,1.0
+2025-11-05,UEFA Champions League - League Phase,Club Brugge KV,Barcelona,3.0,3.0
+2025-11-05,UEFA Champions League - League Phase,Ajax,Galatasaray,0.0,3.0
+2025-11-05,UEFA Champions League - League Phase,Newcastle,Ath Bilbao,2.0,0.0
+2025-11-05,UEFA Champions League - League Phase,Benfica,Bayer Leverkusen,0.0,1.0
+2025-11-05,UEFA Champions League - League Phase,Inter,Kairat Almaty,2.0,1.0
+2025-11-05,UEFA Champions League - League Phase,Marseille,Atalanta,0.0,1.0
+2025-11-05,UEFA Champions League - League Phase,Qarabag,Chelsea,2.0,2.0
+2025-11-05,UEFA Champions League - League Phase,Pafos,Villarreal,1.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Braga,Genk,3.0,4.0
+2025-11-06,UEFA Europa League - League Phase,Betis,Lyon,2.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Stuttgart,Feyenoord,2.0,0.0
+2025-11-06,UEFA Europa League - League Phase,PAOK,Young Boys,4.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Aston Villa,Maccabi Tel Aviv,2.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Rangers,AS Roma,0.0,2.0
+2025-11-06,UEFA Europa League - League Phase,Plzen,Fenerbahce,0.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Ferencvaros,Ludogorets,3.0,1.0
+2025-11-06,UEFA Europa League - League Phase,Bologna,Brann,0.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Nice,Freiburg,1.0,3.0
+2025-11-06,UEFA Europa League - League Phase,Sturm Graz,Nottingham,0.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Salzburg,G.A. Eagles,2.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Utrecht,FC Porto,1.0,1.0
+2025-11-06,UEFA Europa League - League Phase,Din. Zagreb,Celta Vigo,0.0,3.0
+2025-11-06,UEFA Europa League - League Phase,Crvena zvezda,Lille,1.0,0.0
+2025-11-06,UEFA Europa League - League Phase,Basel,FCSB,3.0,1.0
+2025-11-06,UEFA Europa League - League Phase,Malmo FF,Panathinaikos,0.0,1.0
+2025-11-07,Bundesliga,Werder Bremen,Wolfsburg,2.0,1.0
+2025-11-08,Premier League,Chelsea,Wolves,3.0,0.0
+2025-11-08,Premier League,Sunderland,Arsenal,2.0,2.0
+2025-11-08,Premier League,Everton,Fulham,2.0,0.0
+2025-11-08,Premier League,West Ham,Burnley,3.0,2.0
+2025-11-08,Premier League,Tottenham,Manchester Utd,2.0,2.0
+2025-11-08,Bundesliga,B. Monchengladbach,FC Koln,3.0,1.0
+2025-11-08,Bundesliga,Union Berlin,Bayern Munich,2.0,2.0
+2025-11-08,Bundesliga,Hoffenheim,RB Leipzig,3.0,1.0
+2025-11-08,Bundesliga,Bayer Leverkusen,Heidenheim,6.0,0.0
+2025-11-08,Bundesliga,Hamburger SV,Dortmund,1.0,1.0
+2025-11-08,Serie A,Juventus,Torino,0.0,0.0
+2025-11-09,Premier League,Manchester City,Liverpool,3.0,0.0
+2025-11-09,Premier League,Brentford,Newcastle,3.0,1.0
+2025-11-09,Premier League,Crystal Palace,Brighton,0.0,0.0
+2025-11-09,Premier League,Aston Villa,Bournemouth,4.0,0.0
+2025-11-09,Bundesliga,Eintracht Frankfurt,Mainz,1.0,0.0
+2025-11-09,Bundesliga,Stuttgart,Augsburg,3.0,2.0
+2025-11-09,Bundesliga,Freiburg,St. Pauli,2.0,1.0
+2025-11-21,Bundesliga,Mainz,Hoffenheim,1.0,1.0
+2025-11-22,Bundesliga,FC Koln,Eintracht Frankfurt,3.0,4.0
+2025-11-22,Bundesliga,Wolfsburg,Bayer Leverkusen,1.0,3.0
+2025-11-22,Bundesliga,Bayern Munich,Freiburg,6.0,2.0
+2025-11-22,Bundesliga,Dortmund,Stuttgart,3.0,3.0
+2025-11-22,Bundesliga,Heidenheim,B. Monchengladbach,0.0,3.0
+2025-11-22,Bundesliga,Augsburg,Hamburger SV,1.0,0.0
+2025-11-23,Bundesliga,St. Pauli,Union Berlin,0.0,1.0
+2025-11-23,Bundesliga,RB Leipzig,Werder Bremen,2.0,0.0
+2025-11-25,UEFA Champions League - League Phase,Manchester City,Bayer Leverkusen,0.0,2.0
+2025-11-25,UEFA Champions League - League Phase,Marseille,Newcastle,2.0,1.0
+2025-11-25,UEFA Champions League - League Phase,Chelsea,Barcelona,3.0,0.0
+2025-11-25,UEFA Champions League - League Phase,Napoli,Qarabag,2.0,0.0
+2025-11-25,UEFA Champions League - League Phase,Dortmund,Villarreal,4.0,0.0
+2025-11-25,UEFA Champions League - League Phase,Slavia Prague,Ath Bilbao,0.0,0.0
+2025-11-25,UEFA Champions League - League Phase,Bodo/Glimt,Juventus,2.0,3.0
+2025-11-25,UEFA Champions League - League Phase,Ajax,Benfica,0.0,2.0
+2025-11-25,UEFA Champions League - League Phase,Galatasaray,Royale Union SG,0.0,1.0
+2025-11-26,UEFA Champions League - League Phase,Olympiacos Piraeus,Real Madrid,3.0,4.0
+2025-11-26,UEFA Champions League - League Phase,Atl. Madrid,Inter,2.0,1.0
+2025-11-26,UEFA Champions League - League Phase,PSG,Tottenham,5.0,3.0
+2025-11-26,UEFA Champions League - League Phase,Sporting CP,Club Brugge KV,3.0,0.0
+2025-11-26,UEFA Champions League - League Phase,Arsenal,Bayern Munich,3.0,1.0
+2025-11-26,UEFA Champions League - League Phase,Eintracht Frankfurt,Atalanta,0.0,3.0
+2025-11-26,UEFA Champions League - League Phase,Liverpool,PSV,1.0,4.0
+2025-11-26,UEFA Champions League - League Phase,FC Copenhagen,Kairat Almaty,3.0,2.0
+2025-11-26,UEFA Champions League - League Phase,Pafos,Monaco,2.0,2.0
+2025-11-27,UEFA Europa League - League Phase,Crvena zvezda,FCSB,1.0,0.0
+2025-11-27,UEFA Europa League - League Phase,Betis,Utrecht,2.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Nottingham,Malmo FF,3.0,0.0
+2025-11-27,UEFA Europa League - League Phase,Genk,Basel,2.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Panathinaikos,Sturm Graz,2.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Maccabi Tel Aviv,Lyon,0.0,6.0
+2025-11-27,UEFA Europa League - League Phase,Bologna,Salzburg,4.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Rangers,Braga,1.0,1.0
+2025-11-27,UEFA Europa League - League Phase,G.A. Eagles,Stuttgart,0.0,4.0
+2025-11-27,UEFA Europa League - League Phase,FC Porto,Nice,3.0,0.0
+2025-11-27,UEFA Europa League - League Phase,Aston Villa,Young Boys,2.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Feyenoord,Celtic,1.0,3.0
+2025-11-27,UEFA Europa League - League Phase,PAOK,Brann,1.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Ludogorets,Celta Vigo,3.0,2.0
+2025-11-27,UEFA Europa League - League Phase,Fenerbahce,Ferencvaros,1.0,1.0
+2025-11-27,UEFA Europa League - League Phase,AS Roma,Midtjylland,2.0,1.0
+2025-11-27,UEFA Europa League - League Phase,Lille,Din. Zagreb,4.0,0.0
+2025-11-27,UEFA Europa League - League Phase,Plzen,Freiburg,0.0,0.0
+2025-11-28,Bundesliga,B. Monchengladbach,RB Leipzig,0.0,0.0
+2025-11-29,Bundesliga,Union Berlin,Heidenheim,1.0,2.0
+2025-11-29,Bundesliga,Hoffenheim,Augsburg,3.0,0.0
+2025-11-29,Bundesliga,Bayern Munich,St. Pauli,3.0,1.0
+2025-11-29,Bundesliga,Werder Bremen,FC Koln,1.0,1.0
+2025-11-30,Bundesliga,Freiburg,Mainz,4.0,0.0
+2025-11-30,Bundesliga,Eintracht Frankfurt,Wolfsburg,1.0,1.0
+2025-11-30,Bundesliga,Hamburger SV,Stuttgart,2.0,1.0
+2025-12-02,La Liga,Barcelona,Atl. Madrid,3.0,1.0
+2025-12-03,La Liga,Ath Bilbao,Real Madrid,0.0,3.0
+2025-12-05,Bundesliga,Mainz,B. Monchengladbach,0.0,1.0
+2025-12-06,Bundesliga,RB Leipzig,Eintracht Frankfurt,6.0,0.0
+2025-12-06,Bundesliga,Stuttgart,Bayern Munich,0.0,5.0
+2025-12-06,Bundesliga,Heidenheim,Freiburg,2.0,1.0
+2025-12-06,Bundesliga,FC Koln,St. Pauli,1.0,1.0
+2025-12-06,Bundesliga,Augsburg,Bayer Leverkusen,2.0,0.0
+2025-12-06,Bundesliga,Wolfsburg,Union Berlin,3.0,1.0
+2025-12-07,Bundesliga,Dortmund,Hoffenheim,2.0,0.0
+2025-12-07,Bundesliga,Hamburger SV,Werder Bremen,3.0,2.0
+2025-12-09,UEFA Champions League - League Phase,Tottenham,Slavia Prague,3.0,0.0
+2025-12-09,UEFA Champions League - League Phase,PSV,Atl. Madrid,2.0,3.0
+2025-12-09,UEFA Champions League - League Phase,Barcelona,Eintracht Frankfurt,2.0,1.0
+2025-12-09,UEFA Champions League - League Phase,Inter,Liverpool,0.0,1.0
+2025-12-09,UEFA Champions League - League Phase,Atalanta,Chelsea,2.0,1.0
+2025-12-09,UEFA Champions League - League Phase,Royale Union SG,Marseille,2.0,3.0
+2025-12-09,UEFA Champions League - League Phase,Monaco,Galatasaray,1.0,0.0
+2025-12-09,UEFA Champions League - League Phase,Bayern Munich,Sporting CP,3.0,1.0
+2025-12-09,UEFA Champions League - League Phase,Kairat Almaty,Olympiacos Piraeus,0.0,1.0
+2025-12-10,UEFA Champions League - League Phase,Real Madrid,Manchester City,1.0,2.0
+2025-12-10,UEFA Champions League - League Phase,Ath Bilbao,PSG,0.0,0.0
+2025-12-10,UEFA Champions League - League Phase,Club Brugge KV,Arsenal,0.0,3.0
+2025-12-10,UEFA Champions League - League Phase,Bayer Leverkusen,Newcastle,2.0,2.0
+2025-12-10,UEFA Champions League - League Phase,Juventus,Pafos,2.0,0.0
+2025-12-10,UEFA Champions League - League Phase,Dortmund,Bodo/Glimt,2.0,2.0
+2025-12-10,UEFA Champions League - League Phase,Benfica,Napoli,2.0,0.0
+2025-12-10,UEFA Champions League - League Phase,Qarabag,Ajax,2.0,4.0
+2025-12-10,UEFA Champions League - League Phase,Villarreal,FC Copenhagen,2.0,3.0
+2025-12-11,UEFA Europa League - League Phase,Brann,Fenerbahce,0.0,4.0
+2025-12-11,UEFA Europa League - League Phase,Lyon,G.A. Eagles,2.0,1.0
+2025-12-11,UEFA Europa League - League Phase,FCSB,Feyenoord,4.0,3.0
+2025-12-11,UEFA Europa League - League Phase,Celtic,AS Roma,0.0,3.0
+2025-12-11,UEFA Europa League - League Phase,Celta Vigo,Bologna,1.0,2.0
+2025-12-11,UEFA Europa League - League Phase,Basel,Aston Villa,1.0,2.0
+2025-12-11,UEFA Europa League - League Phase,Freiburg,Salzburg,1.0,0.0
+2025-12-11,UEFA Europa League - League Phase,Panathinaikos,Plzen,0.0,0.0
+2025-12-11,UEFA Europa League - League Phase,FC Porto,Malmo FF,2.0,1.0
+2025-12-11,UEFA Europa League - League Phase,Utrecht,Nottingham,1.0,2.0
+2025-12-11,UEFA Europa League - League Phase,Ferencvaros,Rangers,2.0,1.0
+2025-12-11,UEFA Europa League - League Phase,Sturm Graz,Crvena zvezda,0.0,1.0
+2025-12-11,UEFA Europa League - League Phase,Ludogorets,PAOK,3.0,3.0
+2025-12-11,UEFA Europa League - League Phase,Midtjylland,Genk,1.0,0.0
+2025-12-11,UEFA Europa League - League Phase,Stuttgart,Maccabi Tel Aviv,4.0,1.0
+2025-12-11,UEFA Europa League - League Phase,Din. Zagreb,Betis,1.0,3.0
+2025-12-11,UEFA Europa League - League Phase,Young Boys,Lille,1.0,0.0
+2025-12-11,UEFA Europa League - League Phase,Nice,Braga,0.0,1.0
+2025-12-12,Bundesliga,Union Berlin,RB Leipzig,3.0,1.0
+2025-12-13,La Liga,Getafe,Espanyol,0.0,1.0
+2025-12-13,Bundesliga,Bayer Leverkusen,FC Koln,2.0,0.0
+2025-12-13,Bundesliga,Hoffenheim,Hamburger SV,4.0,1.0
+2025-12-13,Bundesliga,Eintracht Frankfurt,Augsburg,1.0,0.0
+2025-12-13,Bundesliga,B. Monchengladbach,Wolfsburg,1.0,3.0
+2025-12-13,Bundesliga,St. Pauli,Heidenheim,2.0,1.0
+2025-12-14,Premier League,West Ham,Aston Villa,2.0,3.0
+2025-12-14,Premier League,Sunderland,Newcastle,1.0,0.0
+2025-12-14,La Liga,Alaves,Real Madrid,1.0,2.0
+2025-12-14,La Liga,Celta Vigo,Ath Bilbao,2.0,0.0
+2025-12-14,Bundesliga,Werder Bremen,Stuttgart,0.0,4.0
+2025-12-14,Bundesliga,Bayern Munich,Mainz,2.0,2.0
+2025-12-14,Bundesliga,Freiburg,Dortmund,1.0,1.0
+2025-12-19,La Liga,Valencia,Mallorca,1.0,1.0
+2025-12-19,Bundesliga,Dortmund,B. Monchengladbach,2.0,0.0
+2025-12-20,Premier League,Everton,Arsenal,0.0,1.0
+2025-12-20,Premier League,Leeds,Crystal Palace,4.0,1.0
+2025-12-20,Premier League,Tottenham,Liverpool,1.0,2.0
+2025-12-20,Premier League,Manchester City,West Ham,3.0,0.0
+2025-12-20,Premier League,Bournemouth,Burnley,1.0,1.0
+2025-12-20,Premier League,Wolves,Brentford,0.0,2.0
+2025-12-20,Premier League,Brighton,Sunderland,0.0,0.0
+2025-12-20,Premier League,Newcastle,Chelsea,2.0,2.0
+2025-12-20,La Liga,Real Madrid,Sevilla,2.0,0.0
+2025-12-20,La Liga,Osasuna,Alaves,3.0,0.0
+2025-12-20,La Liga,Levante,Real Sociedad,1.0,1.0
+2025-12-20,La Liga,Oviedo,Celta Vigo,0.0,0.0
+2025-12-20,Bundesliga,RB Leipzig,Bayer Leverkusen,1.0,3.0
+2025-12-20,Bundesliga,Hamburger SV,Eintracht Frankfurt,1.0,1.0
+2025-12-20,Bundesliga,Stuttgart,Hoffenheim,0.0,0.0
+2025-12-20,Bundesliga,Augsburg,Werder Bremen,0.0,0.0
+2025-12-20,Bundesliga,Wolfsburg,Freiburg,3.0,4.0
+2025-12-20,Bundesliga,FC Koln,Union Berlin,0.0,1.0
+2025-12-21,Premier League,Aston Villa,Manchester Utd,2.0,1.0
+2025-12-21,La Liga,Betis,Getafe,4.0,0.0
+2025-12-21,La Liga,Elche,Rayo Vallecano,4.0,0.0
+2025-12-21,La Liga,Villarreal,Barcelona,0.0,2.0
+2025-12-21,La Liga,Girona,Atl. Madrid,0.0,3.0
+2025-12-21,Bundesliga,Heidenheim,Bayern Munich,0.0,4.0
+2025-12-21,Bundesliga,Mainz,St. Pauli,0.0,0.0
+2025-12-22,Premier League,Fulham,Nottingham,1.0,0.0
+2025-12-22,La Liga,Ath Bilbao,Espanyol,1.0,2.0
+2025-12-26,Premier League,Manchester Utd,Newcastle,1.0,0.0
+2025-12-27,Premier League,Chelsea,Aston Villa,1.0,2.0
+2025-12-27,Premier League,Burnley,Everton,0.0,0.0
+2025-12-27,Premier League,West Ham,Fulham,0.0,1.0
+2025-12-27,Premier League,Brentford,Bournemouth,4.0,1.0
+2025-12-27,Premier League,Liverpool,Wolves,2.0,1.0
+2025-12-27,Premier League,Arsenal,Brighton,2.0,1.0
+2025-12-27,Premier League,Nottingham,Manchester City,1.0,2.0
+2025-12-28,Premier League,Crystal Palace,Tottenham,0.0,1.0
+2025-12-28,Premier League,Sunderland,Leeds,1.0,1.0
+2025-12-30,Premier League,Burnley,Newcastle,1.0,3.0
+2025-12-30,Premier League,Nottingham,Everton,0.0,2.0
+2025-12-30,Premier League,West Ham,Brighton,2.0,2.0
+2026-01-01,Premier League,Sunderland,Manchester City,0.0,0.0
+2026-01-01,Premier League,Crystal Palace,Fulham,1.0,1.0
+2026-01-01,Premier League,Liverpool,Leeds,0.0,0.0
+2026-01-02,La Liga,Rayo Vallecano,Getafe,1.0,1.0
+2026-01-03,Premier League,Brighton,Burnley,2.0,0.0
+2026-01-03,Premier League,Aston Villa,Nottingham,3.0,1.0
+2026-01-03,La Liga,Espanyol,Barcelona,0.0,2.0
+2026-01-03,La Liga,Elche,Villarreal,1.0,3.0
+2026-01-03,La Liga,Osasuna,Ath Bilbao,1.0,1.0
+2026-01-03,La Liga,Celta Vigo,Valencia,4.0,1.0
+2026-01-04,Premier League,Manchester City,Chelsea,1.0,1.0
+2026-01-04,Premier League,Newcastle,Crystal Palace,2.0,0.0
+2026-01-04,Premier League,Tottenham,Sunderland,1.0,1.0
+2026-01-04,La Liga,Real Sociedad,Atl. Madrid,1.0,1.0
+2026-01-04,La Liga,Alaves,Oviedo,1.0,1.0
+2026-01-04,La Liga,Mallorca,Girona,1.0,2.0
+2026-01-04,La Liga,Real Madrid,Betis,5.0,1.0
+2026-01-04,La Liga,Sevilla,Levante,0.0,3.0
+2026-01-06,Premier League,West Ham,Nottingham,1.0,2.0
+2026-01-07,Premier League,Newcastle,Leeds,4.0,3.0
+2026-01-07,Premier League,Burnley,Manchester Utd,2.0,2.0
+2026-01-07,Premier League,Everton,Wolves,1.0,1.0
+2026-01-07,Premier League,Bournemouth,Tottenham,3.0,2.0
+2026-01-07,Premier League,Brentford,Sunderland,3.0,0.0
+2026-01-07,Premier League,Crystal Palace,Aston Villa,0.0,0.0
+2026-01-07,Premier League,Fulham,Chelsea,2.0,1.0
+2026-01-07,Premier League,Manchester City,Brighton,1.0,1.0
+2026-01-08,Premier League,Arsenal,Liverpool,0.0,0.0
+2026-01-09,La Liga,Getafe,Real Sociedad,1.0,2.0
+2026-01-10,La Liga,Valencia,Elche,1.0,1.0
+2026-01-10,La Liga,Girona,Osasuna,1.0,0.0
+2026-01-10,La Liga,Villarreal,Alaves,3.0,1.0
+2026-01-10,La Liga,Oviedo,Betis,1.0,1.0
+2026-01-11,La Liga,Levante,Espanyol,1.0,1.0
+2026-01-11,La Liga,Rayo Vallecano,Mallorca,2.0,1.0
+2026-01-11,Bundesliga,B. Monchengladbach,Augsburg,4.0,0.0
+2026-01-12,La Liga,Sevilla,Celta Vigo,0.0,1.0
+2026-01-13,Bundesliga,Dortmund,Werder Bremen,3.0,0.0
+2026-01-13,Bundesliga,Mainz,Heidenheim,2.0,1.0
+2026-01-13,Bundesliga,Stuttgart,Eintracht Frankfurt,3.0,2.0
+2026-01-14,Bundesliga,FC Koln,Bayern Munich,1.0,3.0
+2026-01-14,Bundesliga,Hoffenheim,B. Monchengladbach,5.0,1.0
+2026-01-14,Bundesliga,RB Leipzig,Freiburg,2.0,0.0
+2026-01-14,Bundesliga,Wolfsburg,St. Pauli,2.0,1.0
+2026-01-15,Bundesliga,Augsburg,Union Berlin,1.0,1.0
+2026-01-16,La Liga,Espanyol,Girona,0.0,2.0
+2026-01-17,Premier League,Sunderland,Crystal Palace,2.0,1.0
+2026-01-17,Premier League,Leeds,Fulham,1.0,0.0
+2026-01-17,Premier League,Manchester Utd,Manchester City,2.0,0.0
+2026-01-17,La Liga,Betis,Villarreal,2.0,0.0
+2026-01-17,La Liga,Osasuna,Oviedo,3.0,2.0
+2026-01-17,La Liga,Mallorca,Ath Bilbao,3.0,2.0
+2026-01-17,La Liga,Real Madrid,Levante,2.0,0.0
+2026-01-17,Bundesliga,RB Leipzig,Bayern Munich,1.0,5.0
+2026-01-17,Bundesliga,FC Koln,Mainz,2.0,1.0
+2026-01-18,Premier League,Wolves,Newcastle,0.0,0.0
+2026-01-18,La Liga,Real Sociedad,Barcelona,2.0,1.0
+2026-01-18,La Liga,Celta Vigo,Rayo Vallecano,3.0,0.0
+2026-01-18,La Liga,Atl. Madrid,Alaves,1.0,0.0
+2026-01-18,La Liga,Getafe,Valencia,0.0,1.0
+2026-01-18,Bundesliga,Stuttgart,Union Berlin,1.0,1.0
+2026-01-19,La Liga,Elche,Sevilla,2.0,2.0
+2026-01-20,UEFA Champions League - League Phase,Real Madrid,Monaco,6.0,1.0
+2026-01-20,UEFA Champions League - League Phase,Sporting CP,PSG,2.0,1.0
+2026-01-20,UEFA Champions League - League Phase,FC Copenhagen,Napoli,1.0,1.0
+2026-01-20,UEFA Champions League - League Phase,Villarreal,Ajax,1.0,2.0
+2026-01-20,UEFA Champions League - League Phase,Olympiacos Piraeus,Bayer Leverkusen,2.0,0.0
+2026-01-20,UEFA Champions League - League Phase,Tottenham,Dortmund,2.0,0.0
+2026-01-20,UEFA Champions League - League Phase,Inter,Arsenal,1.0,3.0
+2026-01-20,UEFA Champions League - League Phase,Bodo/Glimt,Manchester City,3.0,1.0
+2026-01-20,UEFA Champions League - League Phase,Kairat Almaty,Club Brugge KV,1.0,4.0
+2026-01-21,UEFA Champions League - League Phase,Newcastle,PSV,3.0,0.0
+2026-01-21,UEFA Champions League - League Phase,Bayern Munich,Royale Union SG,2.0,0.0
+2026-01-21,UEFA Champions League - League Phase,Marseille,Liverpool,0.0,3.0
+2026-01-21,UEFA Champions League - League Phase,Slavia Prague,Barcelona,2.0,4.0
+2026-01-21,UEFA Champions League - League Phase,Atalanta,Ath Bilbao,2.0,3.0
+2026-01-21,UEFA Champions League - League Phase,Juventus,Benfica,2.0,0.0
+2026-01-21,UEFA Champions League - League Phase,Chelsea,Pafos,1.0,0.0
+2026-01-21,UEFA Champions League - League Phase,Qarabag,Eintracht Frankfurt,3.0,2.0
+2026-01-21,UEFA Champions League - League Phase,Galatasaray,Atl. Madrid,1.0,1.0
+2026-01-22,UEFA Europa League - League Phase,Malmo FF,Crvena zvezda,0.0,1.0
+2026-01-23,Bundesliga,St. Pauli,Hamburger SV,0.0,0.0
+2026-01-23,Serie A,Inter,Pisa,6.0,2.0
+2026-01-24,Bundesliga,Union Berlin,Dortmund,0.0,3.0
+2026-01-24,Bundesliga,Eintracht Frankfurt,Hoffenheim,1.0,3.0
+2026-01-24,Bundesliga,Bayern Munich,Augsburg,1.0,2.0
+2026-01-24,Bundesliga,Heidenheim,RB Leipzig,0.0,3.0
+2026-01-24,Bundesliga,Mainz,Wolfsburg,3.0,1.0
+2026-01-24,Bundesliga,Bayer Leverkusen,Werder Bremen,1.0,0.0
+2026-01-24,Serie A,Como,Torino,6.0,0.0
+2026-01-25,Bundesliga,Freiburg,FC Koln,2.0,1.0
+2026-01-25,Bundesliga,B. Monchengladbach,Stuttgart,0.0,3.0
+2026-01-25,Serie A,Sassuolo,Cremonese,1.0,0.0
+2026-01-26,Serie A,Verona,Udinese,1.0,3.0
+2026-01-28,UEFA Champions League - League Phase,Bayer Leverkusen,Villarreal,3.0,0.0
+2026-01-28,UEFA Champions League - League Phase,Ath Bilbao,Sporting CP,2.0,3.0
+2026-01-28,UEFA Champions League - League Phase,Ajax,Olympiacos Piraeus,1.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Royale Union SG,Atalanta,1.0,0.0
+2026-01-28,UEFA Champions League - League Phase,Arsenal,Kairat Almaty,3.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Liverpool,Qarabag,6.0,0.0
+2026-01-28,UEFA Champions League - League Phase,Barcelona,FC Copenhagen,4.0,1.0
+2026-01-28,UEFA Champions League - League Phase,Benfica,Real Madrid,4.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Club Brugge KV,Marseille,3.0,0.0
+2026-01-28,UEFA Champions League - League Phase,PSG,Newcastle,1.0,1.0
+2026-01-28,UEFA Champions League - League Phase,Eintracht Frankfurt,Tottenham,0.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Pafos,Slavia Prague,4.0,1.0
+2026-01-28,UEFA Champions League - League Phase,Atl. Madrid,Bodo/Glimt,1.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Manchester City,Galatasaray,2.0,0.0
+2026-01-28,UEFA Champions League - League Phase,Napoli,Chelsea,2.0,3.0
+2026-01-28,UEFA Champions League - League Phase,PSV,Bayern Munich,1.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Dortmund,Inter,0.0,2.0
+2026-01-28,UEFA Champions League - League Phase,Monaco,Juventus,0.0,0.0
+2026-01-29,UEFA Europa League - League Phase,Aston Villa,Salzburg,3.0,2.0
+2026-01-29,UEFA Europa League - League Phase,G.A. Eagles,Braga,0.0,0.0
+2026-01-30,Bundesliga,FC Koln,Wolfsburg,1.0,0.0
+2026-01-30,Serie A,Lazio,Genoa,3.0,2.0
+2026-01-31,Bundesliga,Hamburger SV,Bayern Munich,2.0,2.0
+2026-01-31,Bundesliga,Werder Bremen,B. Monchengladbach,1.0,1.0
+2026-01-31,Bundesliga,Hoffenheim,Union Berlin,3.0,1.0
+2026-01-31,Bundesliga,Augsburg,St. Pauli,2.0,1.0
+2026-01-31,Bundesliga,RB Leipzig,Mainz,1.0,2.0
+2026-01-31,Bundesliga,Eintracht Frankfurt,Bayer Leverkusen,1.0,3.0
+2026-01-31,Serie A,Cagliari,Verona,4.0,0.0
+2026-01-31,Serie A,Napoli,Fiorentina,2.0,1.0
+2026-01-31,Serie A,Pisa,Sassuolo,1.0,3.0
+2026-02-01,Bundesliga,Dortmund,Heidenheim,3.0,2.0
+2026-02-01,Bundesliga,Stuttgart,Freiburg,1.0,0.0
+2026-02-01,Serie A,Parma,Juventus,1.0,4.0
+2026-02-01,Serie A,Cremonese,Inter,0.0,2.0
+2026-02-01,Serie A,Como,Atalanta,0.0,0.0
+2026-02-01,Serie A,Torino,Lecce,1.0,0.0
+2026-02-02,Serie A,Udinese,AS Roma,1.0,0.0
+2026-02-03,Serie A,Bologna,AC Milan,0.0,3.0
+2026-02-06,Bundesliga,Union Berlin,Eintracht Frankfurt,1.0,1.0
+2026-02-06,Serie A,Verona,Pisa,0.0,0.0
+2026-02-07,Bundesliga,B. Monchengladbach,Bayer Leverkusen,1.0,1.0
+2026-02-07,Bundesliga,St. Pauli,Stuttgart,2.0,1.0
+2026-02-07,Bundesliga,Heidenheim,Hamburger SV,0.0,2.0
+2026-02-07,Bundesliga,Wolfsburg,Dortmund,1.0,2.0
+2026-02-07,Bundesliga,Freiburg,Werder Bremen,1.0,0.0
+2026-02-07,Bundesliga,Mainz,Augsburg,2.0,0.0
+2026-02-07,Serie A,Fiorentina,Torino,2.0,2.0
+2026-02-07,Serie A,Genoa,Napoli,2.0,3.0
+2026-02-08,Bundesliga,Bayern Munich,Hoffenheim,5.0,1.0
+2026-02-08,Bundesliga,FC Koln,RB Leipzig,1.0,2.0
+2026-02-08,Serie A,Juventus,Lazio,2.0,2.0
+2026-02-08,Serie A,Sassuolo,Inter,0.0,5.0
+2026-02-08,Serie A,Lecce,Udinese,2.0,1.0
+2026-02-08,Serie A,Bologna,Parma,0.0,1.0
+2026-02-09,Serie A,AS Roma,Cagliari,2.0,0.0
+2026-02-09,Serie A,Atalanta,Cremonese,2.0,1.0
+2026-02-10,Premier League,West Ham,Manchester Utd,1.0,1.0
+2026-02-10,Premier League,Tottenham,Newcastle,1.0,2.0
+2026-02-11,Premier League,Sunderland,Liverpool,0.0,1.0
+2026-02-11,Premier League,Manchester City,Fulham,3.0,0.0
+2026-02-13,Bundesliga,Dortmund,Mainz,4.0,0.0
+2026-02-13,Serie A,Pisa,AC Milan,1.0,2.0
+2026-02-14,Bundesliga,Stuttgart,FC Koln,3.0,1.0
+2026-02-14,Bundesliga,Hoffenheim,Freiburg,3.0,0.0
+2026-02-14,Bundesliga,Bayer Leverkusen,St. Pauli,4.0,0.0
+2026-02-14,Bundesliga,Werder Bremen,Bayern Munich,0.0,3.0
+2026-02-14,Bundesliga,Hamburger SV,Union Berlin,3.0,2.0
+2026-02-14,Bundesliga,Eintracht Frankfurt,B. Monchengladbach,3.0,0.0
+2026-02-14,Serie A,Inter,Juventus,3.0,2.0
+2026-02-14,Serie A,Lazio,Atalanta,0.0,2.0
+2026-02-14,Serie A,Como,Fiorentina,1.0,2.0
+2026-02-15,Bundesliga,RB Leipzig,Wolfsburg,2.0,2.0
+2026-02-15,Bundesliga,Augsburg,Heidenheim,1.0,0.0
+2026-02-15,Serie A,Napoli,AS Roma,2.0,2.0
+2026-02-15,Serie A,Torino,Bologna,1.0,2.0
+2026-02-15,Serie A,Parma,Verona,2.0,1.0
+2026-02-15,Serie A,Cremonese,Genoa,0.0,0.0
+2026-02-15,Serie A,Udinese,Sassuolo,1.0,2.0
+2026-02-16,Serie A,Cagliari,Lecce,0.0,2.0
+2026-02-18,Serie A,AC Milan,Como,1.0,1.0
+2026-02-19,UEFA Europa League - 1/16-finals,Celtic,Stuttgart,1.0,4.0
+2026-02-19,UEFA Europa League - 1/16-finals,Lille,Crvena zvezda,0.0,1.0
+2026-02-19,UEFA Europa League - 1/16-finals,Ludogorets,Ferencvaros,2.0,1.0
+2026-02-19,UEFA Europa League - 1/16-finals,Panathinaikos,Plzen,2.0,2.0
+2026-02-20,Bundesliga,Mainz,Hamburger SV,1.0,1.0
+2026-02-21,Premier League,Brentford,Brighton,0.0,2.0
+2026-02-21,Bundesliga,RB Leipzig,Dortmund,2.0,2.0
+2026-02-21,Bundesliga,Bayern Munich,Eintracht Frankfurt,3.0,2.0
+2026-02-21,Bundesliga,FC Koln,Hoffenheim,2.0,2.0
+2026-02-21,Bundesliga,Wolfsburg,Augsburg,2.0,3.0
+2026-02-21,Bundesliga,Union Berlin,Bayer Leverkusen,1.0,0.0
+2026-02-21,Serie A,Cagliari,Lazio,0.0,0.0
+2026-02-21,Serie A,Juventus,Como,0.0,2.0
+2026-02-22,Bundesliga,Heidenheim,Stuttgart,3.0,3.0
+2026-02-22,Bundesliga,St. Pauli,Werder Bremen,2.0,1.0
+2026-02-22,Bundesliga,Freiburg,B. Monchengladbach,2.0,1.0
+2026-02-22,Serie A,AS Roma,Cremonese,3.0,0.0
+2026-02-22,Serie A,AC Milan,Parma,0.0,1.0
+2026-02-22,Serie A,Genoa,Torino,3.0,0.0
+2026-02-23,Premier League,Everton,Manchester Utd,0.0,1.0
+2026-02-26,UEFA Europa League - 1/16-finals,Bologna,Brann,1.0,0.0
+2026-02-26,UEFA Europa League - 1/16-finals,Stuttgart,Celtic,0.0,1.0
+2026-02-26,UEFA Europa League - 1/16-finals,Ferencvaros,Ludogorets,2.0,0.0
+2026-02-27,Bundesliga,Augsburg,FC Koln,2.0,0.0
+2026-02-28,Premier League,Leeds,Manchester City,0.0,1.0
+2026-02-28,Premier League,Newcastle,Everton,2.0,3.0
+2026-02-28,Bundesliga,Werder Bremen,Heidenheim,2.0,0.0
+2026-02-28,Bundesliga,Hoffenheim,St. Pauli,0.0,1.0
+2026-02-28,Bundesliga,Bayer Leverkusen,Mainz,1.0,1.0
+2026-02-28,Bundesliga,B. Monchengladbach,Union Berlin,1.0,0.0
+2026-03-01,Premier League,Arsenal,Chelsea,2.0,1.0
+2026-03-01,Premier League,Manchester Utd,Crystal Palace,2.0,1.0
+2026-03-01,Premier League,Brighton,Nottingham,2.0,1.0
+2026-03-01,Bundesliga,Hamburger SV,RB Leipzig,1.0,2.0
+2026-03-01,Bundesliga,Stuttgart,Wolfsburg,4.0,0.0
+2026-03-03,Premier League,Bournemouth,Brentford,0.0,0.0
+2026-03-04,Premier League,Aston Villa,Chelsea,1.0,4.0
+2026-03-04,Premier League,Manchester City,Nottingham,2.0,2.0
+2026-03-04,Bundesliga,Hamburger SV,Bayer Leverkusen,0.0,1.0
+2026-03-05,Premier League,Tottenham,Crystal Palace,1.0,3.0
+2026-03-07,Bundesliga,Heidenheim,Hoffenheim,2.0,4.0
+2026-03-07,Bundesliga,Freiburg,Bayer Leverkusen,3.0,3.0
+2026-03-07,Serie A,Juventus,Pisa,4.0,0.0
+2026-03-07,Serie A,Atalanta,Udinese,2.0,2.0
+2026-03-08,Ligue 1,Brest,Le Havre,2.0,0.0
+2026-03-08,Bundesliga,St. Pauli,Eintracht Frankfurt,0.0,0.0
+2026-03-08,Serie A,AC Milan,Inter,1.0,0.0
+2026-03-08,Serie A,Bologna,Verona,1.0,2.0
+2026-03-08,Serie A,Fiorentina,Parma,0.0,0.0
+2026-03-08,Serie A,Lecce,Cremonese,2.0,1.0
+2026-03-10,UEFA Champions League - 1/8-finals,Atalanta,Bayern Munich,1.0,6.0
+2026-03-10,UEFA Champions League - 1/8-finals,Atl. Madrid,Tottenham,5.0,2.0
+2026-03-10,UEFA Champions League - 1/8-finals,Newcastle,Barcelona,1.0,1.0
+2026-03-10,UEFA Champions League - 1/8-finals,Galatasaray,Liverpool,1.0,0.0
+2026-03-11,UEFA Champions League - 1/8-finals,Bodo/Glimt,Sporting CP,3.0,0.0
+2026-03-11,UEFA Champions League - 1/8-finals,PSG,Chelsea,5.0,2.0
+2026-03-11,UEFA Champions League - 1/8-finals,Real Madrid,Manchester City,3.0,0.0
+2026-03-11,UEFA Champions League - 1/8-finals,Bayer Leverkusen,Arsenal,1.0,1.0
+2026-03-12,UEFA Europa League - 1/8-finals,Celta Vigo,Lyon,1.0,1.0
+2026-03-12,UEFA Europa League - 1/8-finals,Ferencvaros,Braga,2.0,0.0
+2026-03-12,UEFA Europa League - 1/8-finals,Genk,Freiburg,1.0,0.0
+2026-03-12,UEFA Europa League - 1/8-finals,Nottingham,Midtjylland,0.0,1.0
+2026-03-12,UEFA Europa League - 1/8-finals,Lille,Aston Villa,0.0,1.0
+2026-03-12,UEFA Europa League - 1/8-finals,Bologna,AS Roma,1.0,1.0
+2026-03-12,UEFA Europa League - 1/8-finals,Panathinaikos,Betis,1.0,0.0
+2026-03-12,UEFA Europa League - 1/8-finals,Stuttgart,FC Porto,1.0,2.0
+2026-03-13,Ligue 1,Marseille,Auxerre,1.0,0.0
+2026-03-13,Serie A,Torino,Parma,4.0,1.0
+2026-03-14,Ligue 1,Monaco,Brest,2.0,0.0
+2026-03-14,Ligue 1,Angers,Nice,0.0,2.0
+2026-03-14,Ligue 1,Lorient,Lens,2.0,1.0
+2026-03-14,La Liga,Girona,Ath Bilbao,3.0,0.0
+2026-03-14,Serie A,Udinese,Juventus,0.0,1.0
+2026-03-14,Serie A,Napoli,Lecce,2.0,1.0
+2026-03-14,Serie A,Inter,Atalanta,1.0,1.0
+2026-03-15,Ligue 1,Rennes,Lille,1.0,2.0
+2026-03-15,Ligue 1,Le Havre,Lyon,0.0,0.0
+2026-03-15,Ligue 1,Metz,Toulouse,3.0,4.0
+2026-03-15,Ligue 1,Strasbourg,Paris FC,0.0,0.0
+2026-03-15,La Liga,Barcelona,Sevilla,5.0,2.0
+2026-03-15,La Liga,Mallorca,Espanyol,2.0,1.0
+2026-03-15,Serie A,Lazio,AC Milan,1.0,0.0
+2026-03-15,Serie A,Como,AS Roma,2.0,1.0
+2026-03-15,Serie A,Pisa,Cagliari,3.0,1.0
+2026-03-15,Serie A,Sassuolo,Bologna,0.0,1.0
+2026-03-15,Serie A,Verona,Genoa,0.0,2.0
+2026-03-16,Serie A,Cremonese,Fiorentina,1.0,4.0
+2026-03-17,UEFA Champions League - 1/8-finals,Arsenal,Bayer Leverkusen,2.0,0.0
+2026-03-17,UEFA Champions League - 1/8-finals,Chelsea,PSG,0.0,3.0
+2026-03-17,UEFA Champions League - 1/8-finals,Manchester City,Real Madrid,1.0,2.0
+2026-03-18,UEFA Champions League - 1/8-finals,Bayern Munich,Atalanta,4.0,1.0
+2026-03-18,UEFA Champions League - 1/8-finals,Liverpool,Galatasaray,4.0,0.0
+2026-03-18,UEFA Champions League - 1/8-finals,Tottenham,Atl. Madrid,3.0,2.0
+2026-03-18,UEFA Champions League - 1/8-finals,Barcelona,Newcastle,7.0,2.0
+2026-03-18,UEFA Europa League - 1/8-finals,Braga,Ferencvaros,4.0,0.0
+2026-03-19,UEFA Europa League - 1/8-finals,Betis,Panathinaikos,4.0,0.0
+2026-03-19,UEFA Europa League - 1/8-finals,FC Porto,Stuttgart,2.0,0.0
+2026-03-19,UEFA Europa League - 1/8-finals,Aston Villa,Lille,2.0,0.0
+2026-03-19,UEFA Europa League - 1/8-finals,Freiburg,Genk,5.0,1.0
+2026-03-19,UEFA Europa League - 1/8-finals,Lyon,Celta Vigo,0.0,2.0
+2026-03-20,Ligue 1,Lens,Angers,5.0,1.0
+2026-03-20,La Liga,Villarreal,Real Sociedad,3.0,1.0
+2026-03-20,Serie A,Genoa,Udinese,0.0,2.0
+2026-03-20,Serie A,Cagliari,Napoli,0.0,1.0
+2026-03-21,Ligue 1,Nice,PSG,0.0,4.0
+2026-03-21,Ligue 1,Auxerre,Brest,3.0,0.0
+2026-03-21,Ligue 1,Toulouse,Lorient,1.0,0.0
+2026-03-21,La Liga,Sevilla,Valencia,0.0,2.0
+2026-03-21,La Liga,Levante,Oviedo,4.0,2.0
+2026-03-21,La Liga,Osasuna,Girona,1.0,0.0
+2026-03-21,La Liga,Espanyol,Getafe,1.0,2.0
+2026-03-21,La Liga,Elche,Mallorca,2.0,1.0
+2026-03-21,Bundesliga,Bayern Munich,Union Berlin,4.0,0.0
+2026-03-21,Bundesliga,FC Koln,B. Monchengladbach,3.0,3.0
+2026-03-21,Bundesliga,Wolfsburg,Werder Bremen,0.0,1.0
+2026-03-21,Serie A,Juventus,Sassuolo,1.0,1.0
+2026-03-21,Serie A,AC Milan,Torino,3.0,2.0
+2026-03-21,Serie A,Parma,Cremonese,0.0,2.0
+2026-03-22,Ligue 1,Nantes,Strasbourg,2.0,3.0
+2026-03-22,Ligue 1,Paris FC,Le Havre,3.0,2.0
+2026-03-22,Ligue 1,Marseille,Lille,1.0,2.0
+2026-03-22,Ligue 1,Rennes,Metz,0.0,0.0
+2026-03-22,Ligue 1,Lyon,Monaco,1.0,2.0
+2026-03-22,La Liga,Real Madrid,Atl. Madrid,3.0,2.0
+2026-03-22,La Liga,Ath Bilbao,Betis,2.0,1.0
+2026-03-22,La Liga,Celta Vigo,Alaves,3.0,4.0
+2026-03-22,La Liga,Barcelona,Rayo Vallecano,1.0,0.0
+2026-03-22,Bundesliga,Augsburg,Stuttgart,2.0,5.0
+2026-03-22,Serie A,Fiorentina,Inter,1.0,1.0
+2026-03-22,Serie A,AS Roma,Lecce,1.0,0.0
+2026-03-22,Serie A,Atalanta,Verona,1.0,0.0
+2026-03-22,Serie A,Bologna,Lazio,0.0,2.0
+2026-03-22,Serie A,Como,Pisa,5.0,0.0
+2026-04-03,Ligue 1,PSG,Toulouse,3.0,1.0
+2026-04-04,Ligue 1,Lille,Lens,3.0,0.0
+2026-04-04,Ligue 1,Brest,Rennes,3.0,4.0
+2026-04-04,Ligue 1,Strasbourg,Nice,3.0,1.0
+2026-04-04,Bundesliga,Stuttgart,Dortmund,0.0,2.0
+2026-04-04,Bundesliga,Hamburger SV,Augsburg,1.0,1.0
+2026-04-04,Bundesliga,Werder Bremen,RB Leipzig,1.0,2.0
+2026-04-04,Bundesliga,Hoffenheim,Mainz,1.0,2.0
+2026-04-04,Bundesliga,Bayer Leverkusen,Wolfsburg,6.0,3.0
+2026-04-04,Serie A,Lazio,Parma,1.0,1.0
+2026-04-04,Serie A,Verona,Fiorentina,0.0,1.0
+2026-04-04,Serie A,Sassuolo,Cagliari,2.0,1.0
+2026-04-05,Ligue 1,Monaco,Marseille,2.0,1.0
+2026-04-05,Ligue 1,Le Havre,Auxerre,1.0,1.0
+2026-04-05,Ligue 1,Lorient,Paris FC,1.0,1.0
+2026-04-05,Ligue 1,Metz,Nantes,0.0,0.0
+2026-04-05,Ligue 1,Angers,Lyon,0.0,0.0
+2026-04-05,Bundesliga,Union Berlin,St. Pauli,1.0,1.0
+2026-04-05,Serie A,Inter,AS Roma,5.0,2.0
+2026-04-05,Serie A,Cremonese,Bologna,1.0,2.0
+2026-04-06,Serie A,Lecce,Atalanta,0.0,3.0
+2026-04-06,Serie A,Udinese,Como,0.0,0.0
+2026-04-07,UEFA Champions League - Quarter-finals,Sporting CP,Arsenal,0.0,1.0
+2026-04-07,UEFA Champions League - Quarter-finals,Real Madrid,Bayern Munich,1.0,2.0
+2026-04-08,UEFA Champions League - Quarter-finals,Barcelona,Atl. Madrid,0.0,2.0
+2026-04-08,UEFA Europa League - Quarter-finals,Braga,Betis,1.0,1.0
+2026-04-09,UEFA Europa League - Quarter-finals,Freiburg,Celta Vigo,3.0,0.0
+2026-04-09,UEFA Europa League - Quarter-finals,Bologna,Aston Villa,1.0,3.0
+2026-04-09,UEFA Europa League - Quarter-finals,FC Porto,Nottingham,1.0,1.0
+2026-04-10,Ligue 1,Marseille,Metz,3.0,1.0
+2026-04-10,Ligue 1,Paris FC,Monaco,4.0,1.0
+2026-04-10,Bundesliga,Augsburg,Hoffenheim,2.0,2.0
+2026-04-11,Ligue 1,Rennes,Angers,2.0,1.0
+2026-04-11,Ligue 1,Auxerre,Nantes,0.0,0.0
+2026-04-11,La Liga,Barcelona,Espanyol,4.0,1.0
+2026-04-11,La Liga,Elche,Valencia,1.0,0.0
+2026-04-11,La Liga,Real Sociedad,Alaves,3.0,3.0
+2026-04-11,Bundesliga,St. Pauli,Bayern Munich,0.0,5.0
+2026-04-11,Bundesliga,Heidenheim,Union Berlin,3.0,1.0
+2026-04-11,Bundesliga,Dortmund,Bayer Leverkusen,0.0,1.0
+2026-04-11,Bundesliga,RB Leipzig,B. Monchengladbach,1.0,0.0
+2026-04-11,Bundesliga,Wolfsburg,Eintracht Frankfurt,1.0,2.0
+2026-04-12,Ligue 1,Lyon,Lorient,2.0,0.0
+2026-04-12,Ligue 1,Nice,Le Havre,1.0,1.0
+2026-04-12,Ligue 1,Toulouse,Lille,0.0,4.0
+2026-04-12,La Liga,Mallorca,Rayo Vallecano,3.0,0.0
+2026-04-12,Bundesliga,Mainz,Freiburg,0.0,1.0
+2026-04-12,Bundesliga,Stuttgart,Hamburger SV,4.0,0.0
+2026-04-12,Bundesliga,FC Koln,Werder Bremen,3.0,1.0
+2026-04-14,UEFA Champions League - Quarter-finals,Atl. Madrid,Barcelona,1.0,2.0
+2026-04-14,UEFA Champions League - Quarter-finals,Liverpool,PSG,0.0,2.0
+2026-04-15,UEFA Champions League - Quarter-finals,Arsenal,Sporting CP,0.0,0.0
+2026-04-16,UEFA Europa League - Quarter-finals,Aston Villa,Bologna,4.0,0.0
+2026-04-16,UEFA Europa League - Quarter-finals,Betis,Braga,2.0,4.0
+2026-04-16,UEFA Europa League - Quarter-finals,Nottingham,FC Porto,1.0,0.0
+2026-04-16,UEFA Europa League - Quarter-finals,Celta Vigo,Freiburg,1.0,3.0
+2026-04-17,Ligue 1,Lens,Toulouse,3.0,2.0
+2026-04-17,Bundesliga,St. Pauli,FC Koln,1.0,1.0
+2026-04-18,Ligue 1,Lille,Nice,0.0,0.0
+2026-04-18,Ligue 1,Angers,Le Havre,1.0,1.0
+2026-04-18,Ligue 1,Lorient,Marseille,2.0,0.0
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,1.0,3.0
+2026-04-18,Bundesliga,Bayer Leverkusen,Augsburg,1.0,2.0
+2026-04-18,Bundesliga,Werder Bremen,Hamburger SV,3.0,1.0
+2026-04-18,Bundesliga,Hoffenheim,Dortmund,2.0,1.0
+2026-04-18,Bundesliga,Union Berlin,Wolfsburg,1.0,2.0
+2026-04-19,Ligue 1,PSG,Lyon,1.0,2.0
+2026-04-19,Ligue 1,Strasbourg,Rennes,0.0,3.0
+2026-04-19,Ligue 1,Metz,Paris FC,1.0,3.0
+2026-04-19,Ligue 1,Nantes,Brest,1.0,1.0
+2026-04-19,Ligue 1,Monaco,Auxerre,2.0,2.0
+2026-04-19,Bundesliga,B. Monchengladbach,Mainz,1.0,1.0
+2026-04-19,Bundesliga,Bayern Munich,Stuttgart,4.0,2.0
+2026-04-19,Bundesliga,Freiburg,Heidenheim,2.0,1.0
+2026-04-21,La Liga,Real Madrid,Alaves,2.0,1.0
+2026-04-21,La Liga,Girona,Betis,2.0,3.0
+2026-04-21,La Liga,Ath Bilbao,Osasuna,1.0,0.0
+2026-04-21,La Liga,Mallorca,Valencia,1.0,1.0
+2026-04-22,Ligue 1,PSG,Nantes,3.0,0.0
+2026-04-22,La Liga,Barcelona,Celta Vigo,1.0,0.0
+2026-04-22,La Liga,Real Sociedad,Getafe,0.0,1.0
+2026-04-22,La Liga,Elche,Atl. Madrid,3.0,2.0
+2026-04-23,La Liga,Oviedo,Villarreal,1.0,1.0
+2026-04-23,La Liga,Rayo Vallecano,Espanyol,1.0,0.0
+2026-04-23,La Liga,Levante,Sevilla,2.0,0.0
+2026-04-24,Ligue 1,Brest,Lens,3.0,3.0
+2026-04-24,La Liga,Betis,Real Madrid,1.0,1.0
+2026-04-24,Bundesliga,RB Leipzig,Union Berlin,3.0,1.0
+2026-04-25,Ligue 1,Toulouse,Monaco,2.0,2.0
+2026-04-25,Ligue 1,Angers,PSG,0.0,3.0
+2026-04-25,Ligue 1,Lyon,Auxerre,3.0,2.0
+2026-04-25,La Liga,Atl. Madrid,Ath Bilbao,3.0,2.0
+2026-04-25,La Liga,Valencia,Girona,2.0,1.0
+2026-04-25,La Liga,Getafe,Barcelona,0.0,2.0
+2026-04-25,La Liga,Alaves,Mallorca,2.0,1.0
+2026-04-25,Bundesliga,Hamburger SV,Hoffenheim,1.0,2.0
+2026-04-25,Bundesliga,Wolfsburg,B. Monchengladbach,0.0,0.0
+2026-04-25,Bundesliga,Heidenheim,St. Pauli,2.0,0.0
+2026-04-25,Bundesliga,Augsburg,Eintracht Frankfurt,1.0,1.0
+2026-04-25,Bundesliga,FC Koln,Bayer Leverkusen,1.0,2.0
+2026-04-25,Bundesliga,Mainz,Bayern Munich,3.0,4.0
+2026-04-26,Ligue 1,Marseille,Nice,1.0,1.0
+2026-04-26,Ligue 1,Rennes,Nantes,2.0,1.0
+2026-04-26,Ligue 1,Le Havre,Metz,4.0,4.0
+2026-04-26,Ligue 1,Paris FC,Lille,0.0,1.0
+2026-04-26,Ligue 1,Lorient,Strasbourg,2.0,3.0
+2026-04-26,La Liga,Villarreal,Celta Vigo,2.0,1.0
+2026-04-26,La Liga,Osasuna,Sevilla,2.0,1.0
+2026-04-26,La Liga,Oviedo,Elche,1.0,2.0
+2026-04-26,La Liga,Rayo Vallecano,Real Sociedad,3.0,3.0
+2026-04-26,Bundesliga,Dortmund,Freiburg,4.0,0.0
+2026-04-26,Bundesliga,Stuttgart,Werder Bremen,1.0,1.0
+2026-04-27,La Liga,Espanyol,Levante,0.0,0.0
+2026-04-28,UEFA Champions League - Semi-finals,PSG,Bayern Munich,5.0,4.0
+2026-04-29,UEFA Champions League - Semi-finals,Atl. Madrid,Arsenal,1.0,1.0
+2026-04-30,UEFA Europa League - Semi-finals,Braga,Freiburg,2.0,1.0
+2026-04-30,UEFA Europa League - Semi-finals,Nottingham,Aston Villa,1.0,0.0
+2026-05-01,La Liga,Girona,Mallorca,0.0,1.0
+2026-05-02,Ligue 1,Nice,Lens,1.0,1.0
+2026-05-02,Ligue 1,Metz,Monaco,1.0,2.0
+2026-05-02,Ligue 1,PSG,Lorient,2.0,2.0
+2026-05-02,Ligue 1,Nantes,Marseille,3.0,0.0
+2026-05-02,La Liga,Osasuna,Barcelona,1.0,2.0
+2026-05-02,La Liga,Alaves,Ath Bilbao,2.0,4.0
+2026-05-02,La Liga,Valencia,Atl. Madrid,0.0,2.0
+2026-05-02,La Liga,Villarreal,Levante,5.0,1.0
+2026-05-03,Ligue 1,Lyon,Rennes,4.0,2.0
+2026-05-03,Ligue 1,Auxerre,Angers,3.0,1.0
+2026-05-03,Ligue 1,Strasbourg,Toulouse,1.0,2.0
+2026-05-03,Ligue 1,Paris FC,Brest,4.0,0.0
+2026-05-03,Ligue 1,Lille,Le Havre,1.0,1.0
+2026-05-03,La Liga,Espanyol,Real Madrid,0.0,2.0
+2026-05-03,La Liga,Betis,Oviedo,3.0,0.0
+2026-05-03,La Liga,Getafe,Rayo Vallecano,0.0,2.0
+2026-05-03,La Liga,Celta Vigo,Elche,3.0,1.0
+2026-05-03,Bundesliga,B. Monchengladbach,Dortmund,1.0,0.0
+2026-05-04,La Liga,Sevilla,Real Sociedad,1.0,0.0
+2026-05-05,UEFA Champions League - Semi-finals,Arsenal,Atl. Madrid,1.0,0.0
+2026-05-06,UEFA Champions League - Semi-finals,Bayern Munich,PSG,1.0,1.0
+2026-05-07,UEFA Europa League - Semi-finals,Aston Villa,Nottingham,4.0,0.0
+2026-05-07,UEFA Europa League - Semi-finals,Freiburg,Braga,3.0,1.0
+2026-05-08,Ligue 1,Lens,Nantes,1.0,0.0
+2026-05-08,La Liga,Levante,Osasuna,3.0,2.0
+2026-05-09,La Liga,Real Sociedad,Betis,2.0,2.0
+2026-05-09,La Liga,Atl. Madrid,Celta Vigo,0.0,1.0
+2026-05-09,La Liga,Sevilla,Espanyol,2.0,1.0
+2026-05-09,La Liga,Elche,Alaves,1.0,1.0
+2026-05-10,Ligue 1,Monaco,Lille,0.0,1.0
+2026-05-10,Ligue 1,Toulouse,Lyon,2.0,1.0
+2026-05-10,Ligue 1,Metz,Lorient,0.0,4.0
+2026-05-10,Ligue 1,Rennes,Paris FC,2.0,1.0
+2026-05-10,Ligue 1,Auxerre,Nice,2.0,1.0
+2026-05-10,Ligue 1,Le Havre,Marseille,0.0,1.0
+2026-05-10,Ligue 1,Angers,Strasbourg,1.0,1.0
+2026-05-10,Ligue 1,PSG,Brest,1.0,0.0
+2026-05-10,La Liga,Barcelona,Real Madrid,2.0,0.0
+2026-05-10,La Liga,Oviedo,Getafe,0.0,0.0
+2026-05-10,La Liga,Ath Bilbao,Valencia,0.0,1.0
+2026-05-10,La Liga,Mallorca,Villarreal,1.0,1.0
+2026-05-11,La Liga,Rayo Vallecano,Girona,1.0,1.0
+2026-05-12,Ligue 1 - Quarter-finals,Red Star,Rodez,2.0,3.0
+2026-05-12,La Liga,Osasuna,Atl. Madrid,1.0,2.0
+2026-05-12,La Liga,Betis,Elche,2.0,1.0
+2026-05-12,La Liga,Celta Vigo,Levante,2.0,3.0
+2026-05-13,Ligue 1,Lens,PSG,0.0,2.0
+2026-05-13,Ligue 1,Brest,Strasbourg,1.0,2.0
+2026-05-13,La Liga,Getafe,Mallorca,3.0,1.0
+2026-05-13,La Liga,Alaves,Barcelona,1.0,0.0
+2026-05-13,La Liga,Espanyol,Ath Bilbao,2.0,0.0
+2026-05-13,La Liga,Villarreal,Sevilla,2.0,3.0
+2026-05-14,La Liga,Real Madrid,Oviedo,2.0,0.0
+2026-05-14,La Liga,Girona,Real Sociedad,1.0,1.0
+2026-05-14,La Liga,Valencia,Rayo Vallecano,1.0,1.0
+2026-05-17,Ligue 1,Brest,Angers,1.0,1.0
+2026-05-17,Ligue 1,Lyon,Lens,0.0,4.0
+2026-05-17,Ligue 1,Nice,Metz,0.0,0.0
+2026-05-17,Ligue 1,Lorient,Le Havre,0.0,2.0
+2026-05-17,Ligue 1,Lille,Auxerre,0.0,2.0
+2026-05-17,Ligue 1,Strasbourg,Monaco,5.0,4.0
+2026-05-17,Ligue 1,Paris FC,PSG,2.0,1.0
+2026-05-17,Ligue 1,Marseille,Rennes,3.0,1.0
+2026-05-17,La Liga,Barcelona,Betis,3.0,1.0
+2026-05-17,La Liga,Elche,Getafe,1.0,0.0
+2026-05-17,La Liga,Levante,Mallorca,2.0,0.0
+2026-05-17,La Liga,Osasuna,Espanyol,1.0,2.0
+2026-05-17,La Liga,Sevilla,Real Madrid,0.0,1.0
+2026-05-17,La Liga,Real Sociedad,Valencia,3.0,4.0
+2026-05-17,La Liga,Rayo Vallecano,Villarreal,2.0,0.0
+2026-05-17,La Liga,Atl. Madrid,Girona,1.0,0.0
+2026-05-17,La Liga,Oviedo,Alaves,0.0,1.0
+2026-05-17,La Liga,Ath Bilbao,Celta Vigo,1.0,1.0
+2026-05-20,UEFA Europa League - Final,Freiburg,Aston Villa,0.0,3.0
+2026-05-21,Bundesliga - Relegation,Wolfsburg,Paderborn,0.0,0.0
+2026-05-23,La Liga,Mallorca,Oviedo,3.0,0.0
+2026-05-23,La Liga,Espanyol,Real Sociedad,1.0,1.0
+2026-05-23,La Liga,Alaves,Rayo Vallecano,1.0,2.0
+2026-05-23,La Liga,Real Madrid,Ath Bilbao,4.0,2.0
+2026-05-23,La Liga,Girona,Elche,1.0,1.0
+2026-05-23,La Liga,Valencia,Barcelona,3.0,1.0
+2026-05-23,La Liga,Betis,Levante,2.0,1.0
+2026-05-23,La Liga,Celta Vigo,Sevilla,1.0,0.0
+2026-05-23,La Liga,Getafe,Osasuna,1.0,0.0
+2026-05-24,La Liga,Villarreal,Atl. Madrid,5.0,1.0
+2026-05-26,Ligue 1 - Play Offs,St Etienne,Nice,0.0,0.0
+2026-05-29,Ligue 1 - Final,Nice,St Etienne,4.0,1.0
+2026-07-07,UEFA Champions League - Qualifying,Vikingur Reykjavik,Gyor,1.0,0.0
+2026-07-07,UEFA Champions League - Qualifying,Klaksvik,Bissen,2.0,1.0
+2026-07-07,UEFA Champions League - Qualifying,Borac Banja Luka,Levski Sofia,1.0,1.0
+2026-07-07,UEFA Champions League - Qualifying,Tre Fiori,Larne,0.0,1.0
+2026-07-07,UEFA Champions League - Qualifying,Floriana,Shamrock Rovers,2.0,0.0
+2026-07-07,UEFA Champions League - Qualifying,Vardar,KuPS,0.0,2.0
+2026-07-07,UEFA Champions League - Qualifying,Ararat-Armenia,Riga FC,2.0,0.0
+2026-07-07,UEFA Champions League - Qualifying,Kauno Zalgiris,Drita,1.0,1.0
+2026-07-07,UEFA Champions League - Qualifying,Lincoln Red Imps,Inter Escaldes,3.0,1.0
+2026-07-07,UEFA Champions League - Qualifying,Sabah Baku,TNS,2.0,0.0
+2026-07-08,UEFA Champions League - Qualifying,ML Vitebsk,Univ. Craiova,1.0,4.0
+2026-07-08,UEFA Champions League - Qualifying,Petrocub,Egnatia,1.0,1.0
+2026-07-08,UEFA Champions League - Qualifying,Flora,Iberia 1999,2.0,3.0
+2026-07-08,UEFA Champions League - Qualifying,Kairat Almaty,Sutjeska,2.0,1.0
+2026-07-09,UEFA Europa League - Qualifying,CSKA Sofia,Derry City,3.0,2.0
+2026-07-09,UEFA Europa League - Qualifying,Hajduk Split,Zilina,2.0,0.0
+2026-07-09,UEFA Europa League - Qualifying,Vojvodina,Ferencvaros,1.0,2.0
+2026-07-09,UEFA Europa League - Qualifying,Dyn. Kyiv,U. Cluj,0.0,0.0
+2026-07-09,UEFA Europa League - Qualifying,Sheriff Tiraspol,Aluminij,0.0,0.0
+2026-07-09,UEFA Europa League - Qualifying,Qarabag,Vestri,3.0,0.0
+2026-07-14,UEFA Champions League - Qualifying,Shamrock Rovers,Floriana,5.0,1.0
+2026-07-14,UEFA Champions League - Qualifying,Larne,Tre Fiori,2.0,1.0
+2026-07-14,UEFA Champions League - Qualifying,Drita,Kauno Zalgiris,2.0,3.0
+2026-07-14,UEFA Champions League - Qualifying,Levski Sofia,Borac Banja Luka,4.0,0.0
+2026-07-14,UEFA Champions League - Qualifying,TNS,Sabah Baku,1.0,2.0
+2026-07-14,UEFA Champions League - Qualifying,Gyor,Vikingur Reykjavik,2.0,2.0
+2026-07-14,UEFA Champions League - Qualifying,Riga FC,Ararat-Armenia,3.0,2.0
+2026-07-14,UEFA Champions League - Qualifying,Iberia 1999,Flora,2.0,2.0
+2026-07-14,UEFA Champions League - Qualifying,Inter Escaldes,Lincoln Red Imps,1.0,1.0
+2026-07-15,UEFA Champions League - Qualifying,Egnatia,Petrocub,6.0,1.0
+2026-07-15,UEFA Champions League - Qualifying,Sutjeska,Kairat Almaty,0.0,2.0
+2026-07-15,UEFA Champions League - Qualifying,Bissen,Klaksvik,1.0,2.0
+2026-07-15,UEFA Champions League - Qualifying,Univ. Craiova,ML Vitebsk,1.0,0.0
+2026-07-16,UEFA Europa League - Qualifying,Derry City,CSKA Sofia,1.0,2.0
+2026-07-21,UEFA Champions League - Qualifying,Klaksvik,Kauno Zalgiris,0.0,0.0
+2026-07-21,UEFA Champions League - Qualifying,Sturm Graz,Hearts,4.0,0.0
+2026-07-21,UEFA Champions League - Qualifying,Fenerbahce,Gornik Zabrze,1.0,0.0
+2026-07-21,UEFA Champions League - Qualifying,Thun,Din. Zagreb,1.0,1.0
+2026-07-21,UEFA Champions League - Qualifying,Aarhus,Lech Poznan,1.0,4.0
+2026-07-22,UEFA Champions League - Qualifying,Egnatia,Celje,3.0,3.0
+2026-07-22,UEFA Champions League - Qualifying,Levski Sofia,Univ. Craiova,1.0,0.0
+2026-07-22,UEFA Champions League - Qualifying,Omonia,Kairat Almaty,1.0,0.0
+2026-07-23,UEFA Europa League - Qualifying,Hajduk Split,Pafos,2.0,0.0
+2026-07-23,UEFA Europa League - Qualifying,Twente,Ferencvaros,1.0,2.0
+2026-07-23,UEFA Europa League - Qualifying,Sheriff Tiraspol,Maccabi Tel Aviv,0.0,5.0
+2026-07-23,UEFA Europa League - Qualifying,Dyn. Kyiv,PAOK,2.0,3.0
+2026-07-23,UEFA Europa League - Qualifying,Qarabag,CSKA Sofia,0.0,0.0
+2026-07-28,UEFA Champions League - Qualifying,Hearts,Sturm Graz,0.0,2.0
+2026-07-29,UEFA Champions League - Qualifying,Gornik Zabrze,Fenerbahce,1.0,1.0
+2026-07-29,UEFA Champions League - Qualifying,Univ. Craiova,Levski Sofia,2.0,2.0
+2026-07-30,UEFA Europa League - Qualifying,PAOK,Dyn. Kyiv,2.0,0.0
+2026-07-30,UEFA Europa League - Qualifying,Maccabi Tel Aviv,Sheriff Tiraspol,1.0,0.0
+2026-08-04,UEFA Champions League - Qualifying,Olympiacos Piraeus,Nijmegen,0.0,0.0
+2026-08-04,UEFA Champions League - Qualifying,Royale Union SG,Bodo/Glimt,3.0,3.0
+2026-08-04,UEFA Champions League - Qualifying,Sparta Prague,Lyon,2.0,1.0
+2026-08-04,UEFA Champions League - Qualifying,Din. Zagreb,Kauno Zalgiris,5.0,0.0
+2026-08-04,UEFA Champions League - Qualifying,Levski Sofia,Kairat Almaty,1.0,0.0
+2026-08-04,UEFA Champions League - Qualifying,H. Beer Sheva,Crvena zvezda,1.0,0.0
+2026-08-04,UEFA Champions League - Qualifying,Mjallby,Slovan Bratislava,1.0,2.0
+2026-08-04,UEFA Europa League - Qualifying,Larne,Iberia 1999,0.0,0.0
+2026-08-05,UEFA Champions League - Qualifying,Fenerbahce,Sturm Graz,2.0,0.0
+2026-08-05,UEFA Champions League - Qualifying,Aarhus,Sabah Baku,2.0,1.0
+2026-08-06,UEFA Europa League - Qualifying,Thun,Vikingur Reykjavik,3.0,0.0
+2026-08-06,UEFA Europa League - Qualifying,Lincoln Red Imps,Omonia,1.0,1.0
+2026-08-06,UEFA Europa League - Qualifying,Lech Poznan,Klaksvik,1.0,0.0
+2026-08-06,UEFA Europa League - Qualifying,Jagiellonia,Rangers,2.0,1.0
+2026-08-06,UEFA Europa League - Qualifying,KuPS,Univ. Craiova,1.0,1.0
+2026-08-11,UEFA Champions League - Qualifying,Lyon,Sparta Prague,3.0,0.0
+2026-08-11,UEFA Champions League - Qualifying,Sturm Graz,Fenerbahce,0.0,1.0
+2026-08-11,UEFA Champions League - Qualifying,Slovan Bratislava,Mjallby,2.0,0.0
+2026-08-11,UEFA Champions League - Qualifying,Crvena zvezda,H. Beer Sheva,0.0,2.0
+2026-08-11,UEFA Champions League - Qualifying,Kauno Zalgiris,Din. Zagreb,1.0,2.0
+2026-08-11,UEFA Champions League - Qualifying,Sabah Baku,Aarhus,4.0,0.0
+2026-08-11,UEFA Champions League - Qualifying,Kairat Almaty,Levski Sofia,0.0,1.0
+2026-08-13,UEFA Europa League - Qualifying,Hearts,Benfica,1.0,1.0
+2026-08-13,UEFA Europa League - Qualifying,Rangers,Jagiellonia,1.0,1.0
+2026-08-13,UEFA Europa League - Qualifying,Anderlecht,PAOK,3.0,2.0
+2026-08-13,UEFA Europa League - Qualifying,CSKA Sofia,Maccabi Tel Aviv,1.0,3.0
+2026-08-13,UEFA Europa League - Qualifying,Vikingur Reykjavik,Thun,3.0,2.0
+2026-08-13,UEFA Europa League - Qualifying,Omonia,Lincoln Red Imps,1.0,0.0
+2026-08-13,UEFA Europa League - Qualifying,Univ. Craiova,KuPS,2.0,1.0
+2026-08-13,UEFA Europa League - Qualifying,Gornik Zabrze,Ferencvaros,1.0,1.0
+2026-08-14,UEFA Europa League - Qualifying,Klaksvik,Lech Poznan,0.0,5.0
+2026-08-15,La Liga,Sevilla,Rayo Vallecano,2.0,1.0
+2026-08-15,La Liga,Alaves,Getafe,3.0,0.0
+2026-08-16,La Liga,Espanyol,Levante,3.0,0.0
+2026-08-16,La Liga,Racing Santander,Villarreal,2.0,2.0
+2026-08-17,La Liga,Dep. A Coruna,Elche,1.0,1.0
+2026-08-18,UEFA Champions League - Qualifying,Din. Zagreb,Viking,2.0,2.0
+2026-08-18,UEFA Champions League - Qualifying,Levski Sofia,AEK Athens,0.0,0.0
+2026-08-18,UEFA Champions League - Qualifying,Fenerbahce,Lyon,1.0,1.0
+2026-08-19,La Liga,Atl. Madrid,Malaga,2.0,0.0
+2026-08-19,UEFA Champions League - Qualifying,H. Beer Sheva,Sabah Baku,2.0,1.0
+2026-08-19,UEFA Champions League - Qualifying,Nijmegen,Bodo/Glimt,1.0,3.0
+2026-08-19,UEFA Champions League - Qualifying,Slovan Bratislava,Celje,1.0,1.0
+2026-08-20,La Liga,Rayo Vallecano,Alaves,1.0,1.0
+2026-08-20,UEFA Europa League - Qualifying,Benfica,Aarhus,3.0,1.0
+2026-08-20,UEFA Europa League - Qualifying,Crvena zvezda,Plzen,3.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,St. Truiden,Omonia,1.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,OFI Crete,CSKA Sofia,3.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,Besiktas,Kauno Zalgiris,3.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,Trabzonspor,Ferencvaros,0.0,1.0
+2026-08-20,UEFA Europa League - Qualifying,Univ. Craiova,Ararat-Armenia,1.0,1.0
+2026-08-20,UEFA Europa League - Qualifying,Egnatia,Lillestrom,0.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,Lech Poznan,Thun,7.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,Jagiellonia,Iberia 1999,4.0,0.0
+2026-08-20,UEFA Europa League - Qualifying,Kairat Almaty,Anderlecht,0.0,3.0
+2026-08-21,La Liga,Betis,Real Sociedad,1.0,0.0
+2026-08-22,Ligue 1,Le Mans,Brest,2.0,2.0
+2026-08-22,Ligue 1,Nice,Lorient,0.0,0.0
+2026-08-22,Ligue 1,Toulouse,Lyon,0.0,2.0
+2026-08-22,Ligue 1,Troyes,Paris FC,0.0,0.0
+2026-08-22,La Liga,Espanyol,Real Madrid,1.0,2.0
+2026-08-22,La Liga,Valencia,Celta Vigo,0.0,0.0
+2026-08-22,La Liga,Ath Bilbao,Sevilla,1.0,3.0
+2026-08-22,Serie A,Genoa,Napoli,0.0,2.0
+2026-08-22,Serie A,Parma,Cagliari,0.0,1.0
+2026-08-22,Serie A,Inter,Monza,4.0,1.0
+2026-08-22,Serie A,Udinese,Como,1.0,1.0
+2026-08-23,Ligue 1,Rennes,PSG,2.0,2.0
+2026-08-23,Ligue 1,Le Havre,Monaco,0.0,1.0
+2026-08-23,Ligue 1,Angers,Lille,0.0,2.0
+2026-08-23,La Liga,Elche,Barcelona,0.0,5.0
+2026-08-23,La Liga,Getafe,Racing Santander,1.0,0.0
+2026-08-23,La Liga,Atl. Madrid,Villarreal,2.0,2.0
+2026-08-23,Serie A,Atalanta,Sassuolo,2.0,1.0
+2026-08-23,Serie A,Torino,AC Milan,1.0,2.0
+2026-08-23,Serie A,Frosinone,Juventus,0.0,1.0
+2026-08-23,Serie A,Venezia,Lecce,0.0,2.0
+2026-08-24,La Liga,Malaga,Dep. A Coruna,1.0,1.0
+2026-08-24,La Liga,Osasuna,Levante,0.0,0.0
+2026-08-24,Serie A,AS Roma,Fiorentina,4.0,0.0
+2026-08-24,Serie A,Bologna,Lazio,0.0,1.0
+2026-08-25,La Liga,Valencia,Betis,0.0,1.0
+2026-08-25,UEFA Champions League - Qualifying,Bodo/Glimt,Nijmegen,3.0,0.0
+2026-08-26,La Liga,Real Madrid,Real Sociedad,4.0,1.0
+2026-08-26,UEFA Champions League - Qualifying,AEK Athens,Levski Sofia,4.0,0.0
+2026-08-26,UEFA Champions League - Qualifying,Viking,Din. Zagreb,3.0,1.0
+2026-08-26,UEFA Champions League - Qualifying,Lyon,Fenerbahce,1.0,2.0
+2026-08-27,La Liga,Barcelona,Ath Bilbao,2.0,0.0
+2026-08-27,La Liga,Celta Vigo,Osasuna,1.0,2.0
+2026-08-27,UEFA Europa League - Qualifying,Ferencvaros,Trabzonspor,4.0,0.0
+2026-08-27,UEFA Europa League - Qualifying,Anderlecht,Kairat Almaty,3.0,0.0
+2026-08-27,UEFA Europa League - Qualifying,Aarhus,Benfica,1.0,3.0
+2026-08-27,UEFA Europa League - Qualifying,CSKA Sofia,OFI Crete,0.0,2.0
+2026-08-27,UEFA Europa League - Qualifying,Thun,Lech Poznan,2.0,2.0
+2026-08-27,UEFA Europa League - Qualifying,Salzburg,Mjallby,3.0,0.0
+2026-08-27,UEFA Europa League - Qualifying,Kauno Zalgiris,Besiktas,1.0,0.0
+2026-08-27,UEFA Europa League - Qualifying,Omonia,St. Truiden,4.0,2.0
+2026-08-27,UEFA Europa League - Qualifying,Ararat-Armenia,Univ. Craiova,1.0,0.0
+2026-08-27,UEFA Europa League - Qualifying,Iberia 1999,Jagiellonia,1.0,2.0
+2026-08-28,Ligue 1,Lille,PSG,2.0,2.0
+2026-08-28,La Liga,Alaves,Villarreal,1.0,0.0
+2026-08-28,La Liga,Racing Santander,Elche,3.0,2.0
+2026-08-28,Bundesliga,Bayern Munich,Stuttgart,5.0,1.0
+2026-08-28,Serie A,AC Milan,Venezia,2.0,0.0
+2026-08-29,Ligue 1,Auxerre,Angers,1.0,3.0
+2026-08-29,Ligue 1,Brest,Toulouse,2.0,2.0
+2026-08-29,Ligue 1,Lorient,Troyes,1.0,2.0
+2026-08-29,Ligue 1,Lyon,Le Havre,1.0,1.0
+2026-08-29,Ligue 1,Strasbourg,Lens,2.0,1.0
+2026-08-29,La Liga,Sevilla,Atl. Madrid,1.0,3.0
+2026-08-29,La Liga,Real Sociedad,Espanyol,2.0,1.0
+2026-08-29,La Liga,Levante,Betis,5.0,2.0
+2026-08-29,Bundesliga,Elversberg,Bayer Leverkusen,3.0,2.0
+2026-08-29,Bundesliga,RB Leipzig,B. Monchengladbach,3.0,0.0
+2026-08-29,Serie A,Juventus,Parma,2.0,0.0
+2026-08-29,Serie A,Fiorentina,Frosinone,0.0,3.0
+2026-08-29,Serie A,Monza,Udinese,2.0,3.0
+2026-08-29,Serie A,Sassuolo,Torino,2.0,1.0
+2026-08-30,Ligue 1,Monaco,Marseille,2.0,0.0
+2026-08-30,Ligue 1,Rennes,Le Mans,3.0,2.0
+2026-08-30,Ligue 1,Paris FC,Nice,3.0,0.0
+2026-08-30,La Liga,Celta Vigo,Ath Bilbao,0.0,2.0
+2026-08-30,La Liga,Dep. A Coruna,Valencia,3.0,1.0
+2026-08-30,La Liga,Real Madrid,Malaga,4.0,0.0
+2026-08-30,Serie A,Cagliari,Inter,0.0,1.0
+2026-08-30,Serie A,Lazio,Genoa,1.0,0.0
+2026-08-30,Serie A,Napoli,Como,1.0,2.0
+2026-08-31,La Liga,Barcelona,Rayo Vallecano,5.0,2.0
+2026-08-31,La Liga,Osasuna,Getafe,1.0,0.0
+2026-08-31,Serie A,Atalanta,Bologna,1.0,0.0
+2026-08-31,Serie A,Lecce,AS Roma,0.0,4.0
+2026-09-03,Ligue 1,Toulouse,Lille,0.0,1.0
+2026-09-03,La Liga,Real Sociedad,Celta Vigo,0.0,0.0
+2026-09-04,Ligue 1,PSG,Monaco,1.0,2.0
+2026-09-04,Ligue 1,Lyon,Auxerre,3.0,1.0
+2026-09-04,La Liga,Betis,Real Madrid,1.0,0.0
+2026-09-04,Serie A,Genoa,Como,1.0,4.0
+2026-09-05,Ligue 1,Le Havre,Brest,1.0,2.0
+2026-09-05,Ligue 1,Nice,Le Mans,1.0,1.0
+2026-09-05,Ligue 1,Lens,Lorient,0.0,1.0
+2026-09-05,La Liga,Villarreal,Dep. A Coruna,2.0,3.0
+2026-09-05,La Liga,Rayo Vallecano,Racing Santander,3.0,2.0
+2026-09-05,La Liga,Ath Bilbao,Atl. Madrid,3.0,0.0
+2026-09-05,Serie A,AS Roma,Atalanta,2.0,1.0
+2026-09-05,Serie A,Inter,Napoli,3.0,2.0
+2026-09-05,Serie A,Fiorentina,Torino,1.0,2.0
+2026-09-06,Ligue 1,Marseille,Paris FC,2.0,3.0
+2026-09-06,Ligue 1,Angers,Rennes,1.0,2.0
+2026-09-06,Ligue 1,Troyes,Strasbourg,2.0,6.0
+2026-09-06,La Liga,Espanyol,Sevilla,1.0,1.0
+2026-09-06,La Liga,Alaves,Osasuna,5.0,2.0
+2026-09-06,La Liga,Malaga,Levante,0.0,0.0
+2026-09-06,La Liga,Valencia,Barcelona,0.0,5.0
+2026-09-06,Serie A,Juventus,AC Milan,1.0,1.0
+2026-09-06,Serie A,Bologna,Sassuolo,2.0,2.0
+2026-09-06,Serie A,Frosinone,Venezia,3.0,2.0
+2026-09-06,Serie A,Parma,Monza,1.0,1.0
+2026-09-07,La Liga,Elche,Real Sociedad,2.0,3.0
+2026-09-07,La Liga,Getafe,Celta Vigo,1.0,1.0
+2026-09-07,Serie A,Udinese,Lazio,1.0,2.0
+2026-09-07,Serie A,Cagliari,Lecce,1.0,0.0
+2026-09-08,UEFA Champions League - League Phase,Dortmund,Villarreal,3.0,2.0
+2026-09-08,UEFA Champions League - League Phase,FC Porto,Manchester City,0.0,2.0
+2026-09-08,UEFA Champions League - League Phase,Lille,Betis,2.0,3.0
+2026-09-08,UEFA Champions League - League Phase,Real Madrid,Inter,2.0,1.0
+2026-09-08,UEFA Champions League - League Phase,AEK Athens,LASK,1.0,0.0
+2026-09-08,UEFA Champions League - League Phase,Club Brugge KV,Aston Villa,2.0,3.0
+2026-09-09,UEFA Champions League - League Phase,Liverpool,Atl. Madrid,2.0,1.0
+2026-09-09,UEFA Champions League - League Phase,Napoli,Arsenal,0.0,1.0
+2026-09-09,UEFA Champions League - League Phase,PSG,Slovan Bratislava,6.0,1.0
+2026-09-09,UEFA Champions League - League Phase,Sporting CP,Galatasaray,3.0,1.0
+2026-09-09,UEFA Champions League - League Phase,Stuttgart,Viking,3.0,1.0
+2026-09-09,UEFA Champions League - League Phase,Barcelona,Feyenoord,5.0,1.0
+2026-09-10,UEFA Champions League - League Phase,Manchester Utd,Sabah Baku,4.0,0.0
+2026-09-10,UEFA Champions League - League Phase,Slavia Prague,Lens,2.0,3.0
+2026-09-10,UEFA Champions League - League Phase,Bayern Munich,Bodo/Glimt,5.0,0.0
+2026-09-10,UEFA Champions League - League Phase,Como,RB Leipzig,4.0,1.0
+2026-09-10,UEFA Champions League - League Phase,PSV,Shakhtar Donetsk,1.0,1.0
+2026-09-10,UEFA Champions League - League Phase,Fenerbahce,AS Roma,1.0,1.0
+2026-09-11,Ligue 1,Rennes,Marseille,1.0,0.0
+2026-09-11,La Liga,Sevilla,Valencia,1.0,0.0
+2026-09-11,Serie A,Venezia,Fiorentina,2.0,4.0
+2026-09-12,Ligue 1,Auxerre,Nice,1.0,0.0
+2026-09-12,Ligue 1,Le Havre,Angers,0.0,0.0
+2026-09-12,Ligue 1,Paris FC,Lyon,0.0,0.0
+2026-09-12,Ligue 1,Lorient,Toulouse,2.0,2.0
+2026-09-12,Ligue 1,Strasbourg,Monaco,1.0,1.0
+2026-09-12,La Liga,Real Madrid,Rayo Vallecano,4.0,1.0
+2026-09-12,La Liga,Ath Bilbao,Elche,1.0,1.0
+2026-09-12,La Liga,Osasuna,Espanyol,0.0,2.0
+2026-09-12,La Liga,Racing Santander,Alaves,2.0,1.0
+2026-09-12,Serie A,Atalanta,Cagliari,1.0,2.0
+2026-09-12,Serie A,Lazio,AC Milan,2.0,2.0
+2026-09-12,Serie A,Genoa,Frosinone,1.0,1.0
+2026-09-13,Ligue 1,Brest,PSG,0.0,1.0
+2026-09-13,Ligue 1,Le Mans,Lens,2.0,2.0
+2026-09-13,Ligue 1,Lille,Troyes,2.0,0.0
+2026-09-13,La Liga,Real Sociedad,Atl. Madrid,0.0,3.0
+2026-09-13,La Liga,Getafe,Dep. A Coruna,1.0,1.0
+2026-09-13,La Liga,Levante,Barcelona,2.0,4.0
+2026-09-13,La Liga,Celta Vigo,Malaga,1.0,1.0
+2026-09-13,Serie A,Sassuolo,Juventus,3.0,2.0
+2026-09-13,Serie A,Napoli,Bologna,1.0,0.0
+2026-09-13,Serie A,Lecce,Monza,3.0,2.0
+2026-09-14,La Liga,Villarreal,Betis,1.0,2.0
+2026-09-14,Serie A,Inter,Udinese,5.0,3.0
+2026-09-14,Serie A,Torino,AS Roma,0.0,2.0
+2026-09-14,Serie A,Como,Parma,2.0,1.0
+2026-09-15,La Liga,Elche,Real Madrid,2.0,3.0
+2026-09-15,La Liga,Alaves,Valencia,0.0,1.0
+2026-09-15,La Liga,Rayo Vallecano,Espanyol,2.0,1.0
+2026-09-16,La Liga,Barcelona,Racing Santander,7.0,2.0
+2026-09-16,La Liga,Dep. A Coruna,Sevilla,0.0,1.0
+2026-09-16,La Liga,Atl. Madrid,Osasuna,4.0,0.0
+2026-09-16,UEFA Europa League - League Phase,AC Milan,Benfica,0.0,2.0
+2026-09-16,UEFA Europa League - League Phase,Anderlecht,Lyon,1.0,2.0
+2026-09-16,UEFA Europa League - League Phase,Bayer Leverkusen,Celje,2.0,0.0
+2026-09-16,UEFA Europa League - League Phase,H. Beer Sheva,Din. Zagreb,0.0,0.0
+2026-09-16,UEFA Europa League - League Phase,Olympiacos Piraeus,Jagiellonia,2.0,1.0
+2026-09-16,UEFA Europa League - League Phase,Sturm Graz,Rennes,0.0,0.0
+2026-09-16,UEFA Europa League - League Phase,Sunderland,AZ Alkmaar,1.0,0.0
+2026-09-16,UEFA Europa League - League Phase,Ararat-Armenia,Sparta Prague,1.0,4.0
+2026-09-16,UEFA Europa League - League Phase,Omonia,Celta Vigo,1.0,0.0
+2026-09-17,La Liga,Malaga,Villarreal,1.0,3.0
+2026-09-17,La Liga,Betis,Getafe,1.0,0.0
+2026-09-17,UEFA Europa League - League Phase,Crystal Palace,Lech Poznan,4.0,0.0
+2026-09-17,UEFA Europa League - League Phase,Juventus,Nijmegen,5.0,0.0
+2026-09-17,UEFA Europa League - League Phase,Lillestrom,Torreense,1.0,2.0
+2026-09-17,UEFA Europa League - League Phase,Plzen,Royale Union SG,0.0,3.0
+2026-09-17,UEFA Europa League - League Phase,Real Sociedad,Bournemouth,1.0,2.0
+2026-09-17,UEFA Europa League - League Phase,Besiktas,Marseille,4.0,1.0
+2026-09-17,UEFA Europa League - League Phase,Celtic,Ferencvaros,1.0,3.0
+2026-09-17,UEFA Europa League - League Phase,Levski Sofia,Salzburg,0.0,1.0
+2026-09-17,UEFA Europa League - League Phase,OFI Crete,Hoffenheim,2.0,0.0
+2026-09-18,Ligue 1,Monaco,Lens,2.0,1.0
+2026-09-18,Serie A,Monza,Sassuolo,2.0,1.0
+2026-09-19,Ligue 1,Angers,Troyes,2.0,0.0
+2026-09-19,Ligue 1,Le Mans,Lorient,2.0,1.0
+2026-09-19,Ligue 1,Lyon,Rennes,4.0,0.0
+2026-09-19,La Liga,Celta Vigo,Racing Santander,5.0,0.0
+2026-09-19,La Liga,Ath Bilbao,Alaves,0.0,0.0
+2026-09-19,Serie A,Venezia,Lazio,0.0,2.0
+2026-09-19,Serie A,AS Roma,Inter,2.0,2.0
+2026-09-19,Serie A,Udinese,Cagliari,0.0,1.0
+2026-09-19,Serie A,Bologna,Torino,1.0,1.0
+2026-09-20,Ligue 1,Nice,Lille,2.0,1.0
+2026-09-20,Ligue 1,Auxerre,Brest,2.0,1.0
+2026-09-20,La Liga,Atl. Madrid,Real Madrid,2.0,1.0
+2026-09-20,Serie A,AC Milan,Lecce,3.0,0.0
+2026-09-20,Serie A,Juventus,Atalanta,2.0,0.0
+2026-09-20,Serie A,Frosinone,Como,2.0,0.0
+2026-09-20,Serie A,Parma,Genoa,2.0,1.0
+2026-09-20,Serie A,Fiorentina,Napoli,1.0,1.0
+2026-10-09,Ligue 1,Lens,Lyon,2.0,1.0
+2026-10-10,Ligue 1,Lorient,Paris FC,1.0,0.0
+2026-10-10,Ligue 1,Monaco,Toulouse,2.0,2.0
+2026-10-10,Ligue 1,PSG,Le Mans,3.0,1.0
+2026-10-10,Ligue 1,Lille,Le Havre,1.0,0.0
+2026-10-10,Premier League,Manchester Utd,Tottenham,1.0,1.0
+2026-10-10,Premier League,Ipswich,Fulham,2.0,1.0
+2026-10-10,Premier League,Sunderland,Brighton,0.0,2.0
+2026-10-10,Serie A,Napoli,Frosinone,3.0,0.0
+2026-10-10,Serie A,Inter,Parma,3.0,0.0
+2026-10-10,Serie A,Genoa,Fiorentina,2.0,1.0
+2026-10-11,Ligue 1,Troyes,Marseille,0.0,2.0
+2026-10-11,Ligue 1,Rennes,Auxerre,4.0,1.0
+2026-10-11,Ligue 1,Nice,Strasbourg,2.0,1.0
+2026-10-11,Premier League,Liverpool,Manchester City,0.0,3.0
+2026-10-11,Premier League,Crystal Palace,Nottingham,3.0,1.0
+2026-10-11,Premier League,Hull,Everton,2.0,2.0
+2026-10-11,Serie A,Cagliari,Juventus,1.0,1.0
+2026-10-11,Serie A,Sassuolo,AC Milan,1.0,1.0
+2026-10-11,Serie A,Lazio,Monza,3.0,1.0
+2026-10-11,Serie A,Lecce,Bologna,1.0,2.0
+2026-10-11,Serie A,Como,AS Roma,0.0,0.0
+2026-10-12,Serie A,Torino,Udinese,2.0,1.0
+2026-10-12,Serie A,Atalanta,Venezia,3.0,1.0
+2026-10-13,UEFA Champions League - League Phase,Arsenal,Lille,3.0,0.0
+2026-10-13,UEFA Champions League - League Phase,Atl. Madrid,Manchester Utd,2.0,0.0
+2026-10-13,UEFA Champions League - League Phase,Galatasaray,Barcelona,1.0,4.0
+2026-10-13,UEFA Champions League - League Phase,Inter,Club Brugge KV,3.0,4.0
+2026-10-13,UEFA Champions League - League Phase,RB Leipzig,PSV,1.0,0.0
+2026-10-13,UEFA Champions League - League Phase,Viking,Bayern Munich,3.0,3.0
+2026-10-13,UEFA Champions League - League Phase,Villarreal,Napoli,3.0,1.0
+2026-10-13,UEFA Champions League - League Phase,Lens,Sporting CP,0.0,2.0
+2026-10-13,UEFA Champions League - League Phase,Sabah Baku,Slavia Prague,2.0,0.0
+2026-10-14,UEFA Champions League - League Phase,AS Roma,Real Madrid,3.0,4.0
+2026-10-14,UEFA Champions League - League Phase,Aston Villa,Fenerbahce,6.0,0.0
+2026-10-14,UEFA Champions League - League Phase,Betis,FC Porto,3.0,2.0
+2026-10-14,UEFA Champions League - League Phase,Bodo/Glimt,Dortmund,1.0,0.0
+2026-10-14,UEFA Champions League - League Phase,Manchester City,PSG,2.0,4.0
+2026-10-14,UEFA Champions League - League Phase,Shakhtar Donetsk,AEK Athens,3.0,1.0
+2026-10-14,UEFA Champions League - League Phase,Slovan Bratislava,Stuttgart,0.0,3.0
+2026-10-14,UEFA Champions League - League Phase,Feyenoord,Como,3.0,2.0
+2026-10-14,UEFA Champions League - League Phase,LASK,Liverpool,3.0,6.0
+2026-10-15,UEFA Europa League - League Phase,Jagiellonia,Ararat-Armenia,3.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Marseille,Olympiacos Piraeus,0.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Nijmegen,Levski Sofia,1.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Rennes,OFI Crete,2.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Benfica,Celtic,4.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Bournemouth,Sturm Graz,3.0,0.0
+2026-10-15,UEFA Europa League - League Phase,Celta Vigo,Juventus,1.0,2.0
+2026-10-15,UEFA Europa League - League Phase,Din. Zagreb,Anderlecht,1.0,0.0
+2026-10-15,UEFA Europa League - League Phase,Ferencvaros,Plzen,2.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Hoffenheim,Besiktas,2.0,3.0
+2026-10-15,UEFA Europa League - League Phase,Sparta Prague,Lillestrom,1.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Torreense,Sunderland,1.0,2.0
+2026-10-15,UEFA Europa League - League Phase,AZ Alkmaar,H. Beer Sheva,2.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Celje,Omonia,0.0,3.0
+2026-10-15,UEFA Europa League - League Phase,Lech Poznan,Bayer Leverkusen,0.0,4.0
+2026-10-15,UEFA Europa League - League Phase,Lyon,Crystal Palace,3.0,2.0
+2026-10-15,UEFA Europa League - League Phase,Royale Union SG,Real Sociedad,1.0,1.0
+2026-10-15,UEFA Europa League - League Phase,Salzburg,AC Milan,0.0,4.0
+2026-10-16,Ligue 1,Le Mans,Toulouse,0.0,3.0
+2026-10-16,Serie A,Frosinone,Sassuolo,4.0,2.0
+2026-10-17,Ligue 1,Lille,Brest,1.0,1.0
+2026-10-17,Ligue 1,Troyes,Lens,1.0,3.0
+2026-10-17,Ligue 1,Strasbourg,PSG,1.0,3.0
+2026-10-17,Premier League,Newcastle,Aston Villa,0.0,1.0
+2026-10-17,Premier League,Brentford,Liverpool,1.0,2.0
+2026-10-17,Premier League,Fulham,Hull,1.0,0.0
+2026-10-17,Premier League,Manchester City,Ipswich,3.0,2.0
+2026-10-17,Premier League,Everton,Chelsea,0.0,2.0
+2026-10-17,Bundesliga,Elversberg,Augsburg,4.0,3.0
+2026-10-17,Bundesliga,Hamburger SV,Stuttgart,1.0,0.0
+2026-10-17,Bundesliga,Schalke,Mainz,0.0,1.0
+2026-10-17,Bundesliga,Union Berlin,Dortmund,0.0,0.0
+2026-10-17,Bundesliga,Werder Bremen,Paderborn,2.0,2.0
+2026-10-17,Serie A,AS Roma,Genoa,2.0,0.0
+2026-10-17,Serie A,Bologna,Inter,1.0,3.0
+2026-10-17,Serie A,Venezia,Napoli,1.0,0.0
+2026-10-18,Ligue 1,Lyon,Nice,2.0,1.0
+2026-10-18,Ligue 1,Le Havre,Auxerre,1.0,3.0
+2026-10-18,Ligue 1,Lorient,Monaco,1.0,0.0
+2026-10-18,Ligue 1,Paris FC,Rennes,4.0,3.0
+2026-10-18,Ligue 1,Angers,Marseille,2.0,5.0
+2026-10-18,Premier League,Nottingham,Arsenal,0.0,1.0
+2026-10-18,Premier League,Bournemouth,Sunderland,2.0,0.0
+2026-10-18,Premier League,Brighton,Crystal Palace,5.0,0.0
+2026-10-18,Premier League,Leeds,Manchester Utd,1.0,1.0
+2026-10-18,Serie A,Juventus,Lazio,0.0,3.0
+2026-10-18,Serie A,AC Milan,Atalanta,3.0,2.0
+2026-10-18,Serie A,Fiorentina,Como,1.0,3.0
+2026-10-18,Serie A,Udinese,Lecce,0.0,3.0
+2026-10-19,Premier League,Tottenham,Coventry,3.0,1.0
+2026-10-19,Serie A,Parma,Torino,0.0,3.0
+2026-10-19,Serie A,Monza,Cagliari,4.0,0.0
+2026-10-20,UEFA Champions League - League Phase,AS Roma,Slovan Bratislava,4.0,0.0
+2026-10-20,UEFA Champions League - League Phase,FC Porto,PSV,0.0,1.0
+2026-10-20,UEFA Champions League - League Phase,Liverpool,Villarreal,4.0,3.0
+2026-10-20,UEFA Champions League - League Phase,Manchester City,AEK Athens,5.0,1.0
+2026-10-20,UEFA Champions League - League Phase,Napoli,Bodo/Glimt,4.0,3.0
+2026-10-20,UEFA Champions League - League Phase,PSG,Barcelona,4.0,2.0
+2026-10-20,UEFA Champions League - League Phase,Stuttgart,Atl. Madrid,1.0,1.0
+2026-10-20,UEFA Champions League - League Phase,Fenerbahce,Slavia Prague,2.0,2.0
+2026-10-20,UEFA Champions League - League Phase,Sabah Baku,Dortmund,1.0,2.0
+2026-10-21,La Liga,Levante,Ath Bilbao,3.0,1.0
+2026-10-21,UEFA Champions League - League Phase,Aston Villa,Viking,3.0,1.0
+2026-10-21,UEFA Champions League - League Phase,Bayern Munich,Arsenal,2.0,2.0
+2026-10-21,UEFA Champions League - League Phase,Betis,Feyenoord,1.0,0.0
+2026-10-21,UEFA Champions League - League Phase,Club Brugge KV,Lens,3.0,0.0
+2026-10-21,UEFA Champions League - League Phase,Inter,Shakhtar Donetsk,1.0,0.0
+2026-10-21,UEFA Champions League - League Phase,Real Madrid,RB Leipzig,4.0,1.0
+2026-10-21,UEFA Champions League - League Phase,Sporting CP,LASK,2.0,3.0
+2026-10-21,UEFA Champions League - League Phase,Como,Manchester Utd,4.0,1.0
+2026-10-21,UEFA Champions League - League Phase,Lille,Galatasaray,2.0,4.0
+2026-10-22,UEFA Europa League - League Phase,Besiktas,Crystal Palace,2.0,2.0
+2026-10-22,UEFA Europa League - League Phase,Bournemouth,AC Milan,3.0,0.0
+2026-10-22,UEFA Europa League - League Phase,Celje,Salzburg,2.0,2.0
+2026-10-22,UEFA Europa League - League Phase,Celtic,Celta Vigo,1.0,2.0
+2026-10-22,UEFA Europa League - League Phase,Hoffenheim,Lyon,3.0,0.0
+2026-10-22,UEFA Europa League - League Phase,Jagiellonia,Anderlecht,0.0,3.0
+2026-10-22,UEFA Europa League - League Phase,Lillestrom,Real Sociedad,0.0,6.0
+2026-10-22,UEFA Europa League - League Phase,Olympiacos Piraeus,Sparta Prague,1.0,0.0
+2026-10-22,UEFA Europa League - League Phase,Omonia,Benfica,1.0,4.0
+2026-10-22,UEFA Europa League - League Phase,Plzen,Levski Sofia,1.0,2.0
+2026-10-22,UEFA Europa League - League Phase,Ararat-Armenia,AZ Alkmaar,0.0,4.0
+2026-10-22,UEFA Europa League - League Phase,Din. Zagreb,Nijmegen,2.0,4.0
+2026-10-22,UEFA Europa League - League Phase,Ferencvaros,Torreense,4.0,1.0
+2026-10-22,UEFA Europa League - League Phase,Juventus,Rennes,2.0,2.0
+2026-10-22,UEFA Europa League - League Phase,Lech Poznan,Sunderland,1.0,1.0
+2026-10-22,UEFA Europa League - League Phase,OFI Crete,Bayer Leverkusen,0.0,2.0
+2026-10-22,UEFA Europa League - League Phase,Royale Union SG,H. Beer Sheva,4.0,0.0
+2026-10-22,UEFA Europa League - League Phase,Sturm Graz,Marseille,1.0,0.0
+2026-10-23,Ligue 1,Brest,Nice,1.0,2.0
+2026-10-23,Premier League,Ipswich,Nottingham,1.0,1.0
+2026-10-23,Bundesliga,Stuttgart,B. Monchengladbach,2.0,3.0
+2026-10-23,Serie A,Torino,Monza,3.0,2.0
+2026-10-24,Ligue 1,Lens,Paris FC,2.0,1.0
+2026-10-24,Premier League,Chelsea,Tottenham,0.0,2.0
+2026-10-24,Premier League,Arsenal,Everton,2.0,0.0
+2026-10-24,Premier League,Coventry,Fulham,0.0,1.0
+2026-10-24,Premier League,Aston Villa,Manchester City,2.0,1.0
+2026-10-24,Bundesliga,Dortmund,Eintracht Frankfurt,1.0,0.0
+2026-10-24,Bundesliga,Augsburg,Union Berlin,1.0,1.0
+2026-10-24,Bundesliga,FC Koln,Schalke,0.0,0.0
+2026-10-24,Bundesliga,Mainz,Werder Bremen,2.0,3.0
+2026-10-24,Bundesliga,Paderborn,Hamburger SV,1.0,0.0
+2026-10-24,Bundesliga,RB Leipzig,Elversberg,4.0,0.0
+2026-10-24,Serie A,Lazio,Parma,2.0,1.0
+2026-10-24,Serie A,Napoli,AS Roma,3.0,3.0
+2026-10-24,Serie A,Cagliari,Bologna,0.0,2.0
+2026-10-24,Serie A,Como,Sassuolo,2.0,0.0
+2026-10-25,Ligue 1,Toulouse,Troyes,0.0,0.0
+2026-10-25,Ligue 1,Angers,Lorient,0.0,0.0
+2026-10-25,Ligue 1,Auxerre,Le Mans,1.0,1.0
+2026-10-25,Ligue 1,Marseille,Le Havre,4.0,3.0
+2026-10-25,Ligue 1,Rennes,Strasbourg,3.0,0.0
+2026-10-25,Ligue 1,Monaco,Lille,1.0,1.0
+2026-10-25,Premier League,Sunderland,Leeds,0.0,0.0
+2026-10-25,Premier League,Crystal Palace,Newcastle,0.0,2.0
+2026-10-25,Premier League,Hull,Brentford,1.0,1.0
+2026-10-25,Premier League,Liverpool,Brighton,2.0,0.0
+2026-10-25,Premier League,Manchester Utd,Bournemouth,0.0,3.0
+2026-10-25,Bundesliga,Freiburg,Bayern Munich,1.0,3.0
+2026-10-25,Bundesliga,Hoffenheim,Bayer Leverkusen,3.0,0.0
+2026-10-25,Serie A,Udinese,AC Milan,0.0,2.0
+2026-10-25,Serie A,Lecce,Juventus,0.0,2.0
+2026-10-25,Serie A,Atalanta,Frosinone,4.0,4.0
+2026-10-25,Serie A,Genoa,Venezia,1.0,0.0
+2026-10-25,Serie A,Inter,Fiorentina,2.0,1.0
+2026-10-26,Ligue 1,PSG,Lyon,2.0,0.0
+2026-10-27,Serie A,Torino,Como,1.0,3.0
+2026-10-27,Serie A,AS Roma,Cagliari,4.0,2.0
+2026-10-27,Serie A,Sassuolo,Lazio,2.0,6.0
+2026-10-28,Serie A,Monza,Napoli,1.0,4.0
+2026-10-28,Serie A,Genoa,Juventus,2.0,0.0
+2026-10-28,Serie A,Parma,Udinese,0.0,0.0
+2026-10-28,Serie A,Venezia,Inter,0.0,2.0
+2026-10-28,Serie A,AC Milan,Bologna,2.0,4.0
+2026-10-29,Serie A,Fiorentina,Atalanta,2.0,2.0
+2026-10-29,Serie A,Frosinone,Lecce,5.0,1.0
+2026-10-30,Ligue 1,Lille,Lens,1.0,0.0
+2026-10-30,Ligue 1,Le Havre,PSG,1.0,5.0
+2026-10-30,Ligue 1,Nice,Rennes,5.0,2.0
+2026-10-30,La Liga,Villarreal,Espanyol,0.0,1.0
+2026-10-30,Bundesliga,Elversberg,Mainz,4.0,1.0
+2026-10-31,Ligue 1,Troyes,Le Mans,2.0,0.0
+2026-10-31,Premier League,Aston Villa,Fulham,1.0,1.0
+2026-10-31,Premier League,Tottenham,Crystal Palace,2.0,0.0
+2026-10-31,Premier League,Bournemouth,Leeds,2.0,0.0
+2026-10-31,Premier League,Brentford,Nottingham,2.0,0.0
+2026-10-31,Premier League,Coventry,Sunderland,3.0,1.0
+2026-10-31,Premier League,Hull,Ipswich,2.0,2.0
+2026-10-31,Premier League,Manchester City,Brighton,0.0,1.0
+2026-10-31,Premier League,Chelsea,Manchester Utd,2.0,0.0
+2026-10-31,La Liga,Betis,Malaga,2.0,1.0
+2026-10-31,La Liga,Rayo Vallecano,Celta Vigo,3.0,0.0
+2026-10-31,La Liga,Levante,Atl. Madrid,0.0,2.0
+2026-10-31,Bundesliga,Bayern Munich,Dortmund,2.0,2.0
+2026-10-31,Bundesliga,Augsburg,Freiburg,1.0,2.0
+2026-10-31,Bundesliga,Bayer Leverkusen,Stuttgart,2.0,4.0
+2026-10-31,Bundesliga,B. Monchengladbach,Paderborn,0.0,0.0
+2026-10-31,Bundesliga,Schalke,RB Leipzig,0.0,2.0
+2026-10-31,Bundesliga,Werder Bremen,Hoffenheim,2.0,0.0
+2026-10-31,Serie A,AC Milan,Inter,3.0,1.0
+2026-10-31,Serie A,Udinese,AS Roma,2.0,5.0
+2026-10-31,Serie A,Bologna,Monza,2.0,1.0
+2026-11-01,Ligue 1,Marseille,Toulouse,2.0,0.0
+2026-11-01,Ligue 1,Lyon,Angers,2.0,0.0
+2026-11-01,Ligue 1,Paris FC,Monaco,3.0,1.0
+2026-11-01,Ligue 1,Strasbourg,Auxerre,5.0,1.0
+2026-11-01,Premier League,Liverpool,Arsenal,0.0,1.0
+2026-11-01,La Liga,Elche,Valencia,0.0,1.0
+2026-11-01,La Liga,Racing Santander,Real Madrid,0.0,3.0
+2026-11-01,La Liga,Getafe,Sevilla,3.0,1.0
+2026-11-01,Bundesliga,Eintracht Frankfurt,Hamburger SV,3.0,1.0
+2026-11-01,Bundesliga,Union Berlin,FC Koln,1.0,1.0
+2026-11-01,Serie A,Juventus,Napoli,2.0,0.0
+2026-11-01,Serie A,Lecce,Genoa,1.0,2.0
+2026-11-01,Serie A,Frosinone,Torino,2.0,0.0
+2026-11-01,Serie A,Lazio,Cagliari,2.0,1.0
+2026-11-01,Serie A,Como,Venezia,1.0,0.0
+2026-11-02,Ligue 1,Lorient,Brest,0.0,2.0
+2026-11-02,Premier League,Newcastle,Everton,0.0,1.0
+2026-11-02,La Liga,Dep. A Coruna,Osasuna,2.0,1.0
+2026-11-02,Serie A,Atalanta,Parma,0.0,3.0
+2026-11-02,Serie A,Sassuolo,Fiorentina,2.0,4.0
+2026-11-03,UEFA Champions League - League Phase,Atl. Madrid,Bayern Munich,0.0,2.0
+2026-11-03,UEFA Champions League - League Phase,Barcelona,Aston Villa,3.0,0.0
+2026-11-03,UEFA Champions League - League Phase,Bodo/Glimt,Lille,0.0,0.0
+2026-11-03,UEFA Champions League - League Phase,Feyenoord,Inter,0.0,3.0
+2026-11-03,UEFA Champions League - League Phase,LASK,Slovan Bratislava,4.0,0.0
+2026-11-03,UEFA Champions League - League Phase,Manchester Utd,AS Roma,3.0,2.0
+2026-11-03,UEFA Champions League - League Phase,Villarreal,PSG,0.0,6.0
+2026-11-03,UEFA Champions League - League Phase,Galatasaray,Stuttgart,2.0,0.0
+2026-11-03,UEFA Champions League - League Phase,Shakhtar Donetsk,Sporting CP,0.0,1.0
+2026-11-04,UEFA Champions League - League Phase,Dortmund,Betis,2.0,1.0
+2026-11-04,UEFA Champions League - League Phase,FC Porto,Napoli,4.0,1.0
+2026-11-04,UEFA Champions League - League Phase,Lens,Como,1.0,9.0
+2026-11-04,UEFA Champions League - League Phase,PSV,Club Brugge KV,1.0,2.0
+2026-11-04,UEFA Champions League - League Phase,RB Leipzig,Manchester City,2.0,3.0
+2026-11-04,UEFA Champions League - League Phase,Slavia Prague,Arsenal,1.0,2.0
+2026-11-04,UEFA Champions League - League Phase,Viking,Sabah FC,4.0,1.0
+2026-11-04,UEFA Champions League - League Phase,AEK Athens,Real Madrid,2.0,3.0
+2026-11-04,UEFA Champions League - League Phase,Fenerbahce,Liverpool,3.0,2.0
+2026-11-04,UEFA Europa League - League Phase,Rennes,Olympiacos Piraeus,0.0,0.0
+2026-11-05,UEFA Europa League - League Phase,AZ Alkmaar,Juventus,1.0,2.0
+2026-11-05,UEFA Europa League - League Phase,Bayer Leverkusen,Marseille,0.0,1.0
+2026-11-05,UEFA Europa League - League Phase,Benfica,Lech Poznan,3.0,1.0
+2026-11-05,UEFA Europa League - League Phase,Celta Vigo,Royale Union SG,1.0,2.0
+2026-11-05,UEFA Europa League - League Phase,Celtic,Besiktas,3.0,2.0
+2026-11-05,UEFA Europa League - League Phase,H. Beer Sheva,OFI Crete,0.0,2.0
+2026-11-05,UEFA Europa League - League Phase,Sturm Graz,Celje,2.0,3.0
+2026-11-05,UEFA Europa League - League Phase,Sunderland,Din. Zagreb,0.0,2.0
+2026-11-05,UEFA Europa League - League Phase,Torreense,Ararat-Armenia,3.0,2.0
+2026-11-05,UEFA Europa League - League Phase,AC Milan,Ferencvaros,0.0,2.0
+2026-11-05,UEFA Europa League - League Phase,Anderlecht,Salzburg,2.0,0.0
+2026-11-05,UEFA Europa League - League Phase,Crystal Palace,Hoffenheim,1.0,1.0
+2026-11-05,UEFA Europa League - League Phase,Levski Sofia,Jagiellonia,1.0,0.0
+2026-11-05,UEFA Europa League - League Phase,Lillestrom,Plzen,0.0,1.0
+2026-11-05,UEFA Europa League - League Phase,Nijmegen,Omonia,3.0,1.0
+2026-11-05,UEFA Europa League - League Phase,Real Sociedad,Lyon,1.0,1.0
+2026-11-05,UEFA Europa League - League Phase,Sparta Prague,Bournemouth,1.0,3.0
+2026-11-06,Ligue 1,Toulouse,Strasbourg,3.0,1.0
+2026-11-06,Premier League,Everton,Coventry,3.0,1.0
+2026-11-06,La Liga,Sevilla,Alaves,0.0,0.0
+2026-11-06,Bundesliga,Hamburger SV,B. Monchengladbach,3.0,1.0
+2026-11-06,Serie A,Venezia,Udinese,2.0,1.0
+2026-11-07,Ligue 1,PSG,Troyes,1.0,0.0
+2026-11-07,Ligue 1,Auxerre,Paris FC,0.0,1.0
+2026-11-07,Premier League,Nottingham,Manchester City,3.0,1.0
+2026-11-07,Premier League,Arsenal,Hull,1.0,0.0
+2026-11-07,Premier League,Fulham,Newcastle,1.0,1.0
+2026-11-07,Premier League,Leeds,Tottenham,1.0,0.0
+2026-11-07,La Liga,Valencia,Real Madrid,0.0,3.0
+2026-11-07,La Liga,Osasuna,Ath Bilbao,1.0,1.0
+2026-11-07,La Liga,Espanyol,Dep. A Coruna,0.0,0.0
+2026-11-07,La Liga,Malaga,Racing Santander,1.0,2.0
+2026-11-07,Bundesliga,Stuttgart,Werder Bremen,1.0,0.0
+2026-11-07,Bundesliga,Dortmund,Elversberg,2.0,1.0
+2026-11-07,Bundesliga,Mainz,Bayern Munich,1.0,2.0
+2026-11-07,Bundesliga,Paderborn,Eintracht Frankfurt,2.0,2.0
+2026-11-07,Bundesliga,RB Leipzig,Augsburg,5.0,2.0
+2026-11-07,Serie A,AS Roma,Sassuolo,3.0,0.0
+2026-11-07,Serie A,Parma,Bologna,1.0,2.0
+2026-11-07,Serie A,Cagliari,Frosinone,1.0,0.0
+2026-11-07,Serie A,Torino,Lecce,1.0,1.0
+2026-11-08,Ligue 1,Lens,Marseille,1.0,2.0
+2026-11-08,Ligue 1,Angers,Nice,0.0,2.0
+2026-11-08,Ligue 1,Brest,Lyon,2.0,0.0
+2026-11-08,Ligue 1,Le Havre,Lorient,0.0,2.0
+2026-11-08,Ligue 1,Le Mans,Monaco,1.0,1.0
+2026-11-08,Ligue 1,Rennes,Lille,1.0,2.0
+2026-11-08,Premier League,Manchester Utd,Aston Villa,4.0,4.0
+2026-11-08,Premier League,Brighton,Brentford,2.0,0.0
+2026-11-08,Premier League,Crystal Palace,Liverpool,1.0,3.0
+2026-11-08,Premier League,Ipswich,Bournemouth,1.0,2.0
+2026-11-08,Premier League,Sunderland,Chelsea,1.0,0.0
+2026-11-08,La Liga,Atl. Madrid,Barcelona,1.0,2.0
+2026-11-08,La Liga,Celta Vigo,Levante,0.0,0.0
+2026-11-08,La Liga,Villarreal,Getafe,2.0,0.0
+2026-11-08,La Liga,Real Sociedad,Rayo Vallecano,1.0,0.0
+2026-11-08,La Liga,Elche,Betis,0.0,2.0
+2026-11-08,Bundesliga,Hoffenheim,Schalke,2.0,1.0
+2026-11-08,Bundesliga,Freiburg,Union Berlin,2.0,0.0
+2026-11-08,Bundesliga,FC Koln,Bayer Leverkusen,1.0,2.0
+2026-11-08,Serie A,Fiorentina,Juventus,2.0,2.0
+2026-11-08,Serie A,Inter,Como,2.0,0.0
+2026-11-08,Serie A,Genoa,AC Milan,1.0,2.0
+2026-11-08,Serie A,Monza,Atalanta,0.0,1.0
+2026-11-08,Serie A,Napoli,Lazio,1.0,1.0
+2026-11-20,Ligue 1,Troyes,Le Havre,3.0,1.0
+2026-11-20,La Liga,Ath Bilbao,Espanyol,0.0,1.0
+2026-11-20,Bundesliga,Bayern Munich,FC Koln,1.0,1.0
+2026-11-21,Ligue 1,Lens,Toulouse,1.0,1.0
+2026-11-21,Ligue 1,Lille,Lyon,0.0,1.0
+2026-11-21,Ligue 1,Monaco,Auxerre,1.0,1.0
+2026-11-21,Ligue 1,Strasbourg,Brest,0.0,1.0
+2026-11-21,Ligue 1,Nice,PSG,2.0,3.0
+2026-11-21,Premier League,Newcastle,Arsenal,2.0,2.0
+2026-11-21,Premier League,Aston Villa,Sunderland,0.0,0.0
+2026-11-21,Premier League,Bournemouth,Nottingham,2.0,0.0
+2026-11-21,Premier League,Chelsea,Leeds,1.0,4.0
+2026-11-21,Premier League,Coventry,Crystal Palace,3.0,2.0
+2026-11-21,Premier League,Tottenham,Ipswich,2.0,0.0
+2026-11-21,Premier League,Manchester City,Fulham,1.0,1.0
+2026-11-21,La Liga,Real Madrid,Celta Vigo,2.0,1.0
+2026-11-21,La Liga,Sevilla,Betis,1.0,1.0
+2026-11-21,La Liga,Rayo Vallecano,Valencia,0.0,1.0
+2026-11-21,La Liga,Alaves,Dep. A Coruna,3.0,1.0
+2026-11-21,Bundesliga,Schalke,Stuttgart,0.0,0.0
+2026-11-21,Bundesliga,Bayer Leverkusen,Paderborn,4.0,0.0
+2026-11-21,Bundesliga,B. Monchengladbach,Dortmund,0.0,1.0
+2026-11-21,Bundesliga,Eintracht Frankfurt,Hoffenheim,1.0,0.0
+2026-11-21,Bundesliga,Elversberg,Freiburg,0.0,1.0
+2026-11-21,Bundesliga,Union Berlin,RB Leipzig,1.0,5.0
+2026-11-21,Serie A,Napoli,Torino,1.0,0.0
+2026-11-21,Serie A,Parma,AS Roma,1.0,5.0
+2026-11-21,Serie A,Como,Cagliari,2.0,0.0
+2026-11-21,Serie A,Lazio,Lecce,3.0,0.0
+2026-11-22,Ligue 1,Marseille,Le Mans,2.0,3.0
+2026-11-22,Ligue 1,Lorient,Rennes,1.0,1.0
+2026-11-22,Ligue 1,Paris FC,Angers,4.0,0.0
+2026-11-22,Premier League,Liverpool,Manchester Utd,4.0,0.0
+2026-11-22,Premier League,Hull,Brighton,2.0,0.0
+2026-11-22,La Liga,Getafe,Atl. Madrid,0.0,3.0
+2026-11-22,La Liga,Osasuna,Malaga,1.0,0.0
+2026-11-22,La Liga,Racing Santander,Real Sociedad,3.0,2.0
+2026-11-22,La Liga,Barcelona,Villarreal,3.0,2.0
+2026-11-22,Bundesliga,Werder Bremen,Hamburger SV,4.0,0.0
+2026-11-22,Bundesliga,Augsburg,Mainz,3.0,1.0
+2026-11-22,Serie A,Atalanta,Inter,4.0,4.0
+2026-11-22,Serie A,AC Milan,Frosinone,5.0,1.0
+2026-11-22,Serie A,Sassuolo,Genoa,0.0,2.0
+2026-11-22,Serie A,Bologna,Udinese,1.0,1.0
+2026-11-22,Serie A,Juventus,Venezia,4.0,0.0
+2026-11-23,Premier League,Brentford,Everton,4.0,0.0
+2026-11-23,La Liga,Levante,Elche,1.0,1.0
+2026-11-23,Serie A,Monza,Fiorentina,3.0,0.0
+2026-11-24,UEFA Champions League - League Phase,Arsenal,Dortmund,1.0,1.0
+2026-11-24,UEFA Champions League - League Phase,Como,AEK Athens,1.0,0.0
+2026-11-24,UEFA Champions League - League Phase,Feyenoord,FC Porto,0.0,1.0
+2026-11-24,UEFA Champions League - League Phase,Manchester City,Napoli,2.0,2.0
+2026-11-24,UEFA Champions League - League Phase,RB Leipzig,Lens,3.0,1.0
+2026-11-24,UEFA Champions League - League Phase,Real Madrid,PSV,5.0,1.0
+2026-11-24,UEFA Champions League - League Phase,Slovan Bratislava,Betis,0.0,2.0
+2026-11-24,UEFA Champions League - League Phase,Bodo/Glimt,LASK,1.0,0.0
+2026-11-24,UEFA Champions League - League Phase,Galatasaray,Aston Villa,1.0,0.0
+2026-11-25,UEFA Champions League - League Phase,Atl. Madrid,Viking,2.0,0.0
+2026-11-25,UEFA Champions League - League Phase,Club Brugge KV,Liverpool,0.0,3.0
+2026-11-25,UEFA Champions League - League Phase,Inter,Stuttgart,2.0,0.0
+2026-11-25,UEFA Champions League - League Phase,Lille,Bayern Munich,2.0,1.0
+2026-11-25,UEFA Champions League - League Phase,PSG,AS Roma,2.0,2.0
+2026-11-25,UEFA Champions League - League Phase,Shakhtar Donetsk,Fenerbahce,0.0,1.0
+2026-11-25,UEFA Champions League - League Phase,Sporting CP,Manchester Utd,2.0,2.0
+2026-11-25,UEFA Champions League - League Phase,Sabah FC,Barcelona,1.0,4.0
+2026-11-25,UEFA Champions League - League Phase,Slavia Prague,Villarreal,0.0,1.0
