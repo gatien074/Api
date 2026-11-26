@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#eef1ec" />
     <meta name="description" content="Interface locale de l'IA de prédiction de matchs de football." />
-    <title>pronostic — matchs du jour</title>
+    <title>pronostic — prédictions en direct</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,19 +30,76 @@
       </p>
     </header>
 
+    <div class="livebar" role="status" aria-live="polite">
+      <div class="livebar-left">
+        <span class="live-dot" id="live-dot" aria-hidden="true"></span>
+        <span id="live-text">Connexion au service de mise à jour…</span>
+        <span class="mono live-sub" id="live-detail"></span>
+      </div>
+      <div class="livebar-right">
+        <span class="mono" id="refresh-countdown"></span>
+        <button id="refresh-now" class="btn btn-mini" type="button">Actualiser maintenant</button>
+      </div>
+    </div>
+
     <main class="layout">
       <aside class="rail" aria-labelledby="rail-title">
         <div class="rail-head">
-          <h1 id="rail-title" class="rail-title">Matchs du jour</h1>
-          <p id="count" class="rail-count mono">—</p>
-          <button id="open-sim" class="btn btn-sim" type="button">Simuler un match</button>
+          <div class="rail-title-row">
+            <h1 id="rail-title" class="rail-title">Matchs</h1>
+            <p id="count" class="rail-count mono">—</p>
+          </div>
+
+          <div class="day-nav">
+            <button id="day-prev" class="btn-day" type="button" aria-label="Jour précédent">‹</button>
+            <input id="day-picker" type="date" aria-label="Choisir une date" />
+            <button id="day-next" class="btn-day" type="button" aria-label="Jour suivant">›</button>
+          </div>
+          <div id="day-chips" class="day-chips" aria-label="Jours disponibles"></div>
+
+          <div class="filters">
+            <select id="league-filter" aria-label="Filtrer par compétition">
+              <option value="">Toutes les compétitions</option>
+            </select>
+            <input
+              id="search"
+              type="search"
+              placeholder="Rechercher une équipe"
+              aria-label="Rechercher une équipe"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </div>
+
+          <div class="rail-actions">
+            <button id="open-sim" class="btn btn-sim" type="button">Simuler un match</button>
+            <button id="toggle-select" class="btn btn-sim btn-select" type="button" aria-pressed="false">
+              Sélectionner
+            </button>
+          </div>
+
+          <div id="bulk-bar" class="bulk-bar" hidden>
+            <span id="bulk-count" class="mono">0 sélectionné</span>
+            <button id="bulk-compare" class="btn btn-mini" type="button">Comparer</button>
+            <button id="bulk-clear" class="btn btn-mini btn-quiet-dark" type="button">Effacer</button>
+          </div>
         </div>
 
-        <ul id="list" class="match-list" aria-label="Liste des matchs du jour"></ul>
+        <ul id="list" class="match-list" aria-label="Liste des matchs"></ul>
 
         <p id="empty" class="rail-empty" hidden>
-          Aucun match aujourd’hui. Lance <span class="mono">auto_today.bat</span> pour rafraîchir.
+          Aucun match pour cette date. Choisis un autre jour ou lance un rafraîchissement.
         </p>
+
+        <section class="changes-panel" aria-labelledby="changes-title">
+          <h2 id="changes-title" class="changes-title">
+            Dernières modifications
+            <button id="changes-toggle" class="btn btn-link" type="button" aria-expanded="false">
+              Voir tout
+            </button>
+          </h2>
+          <ol id="changes-list" class="changes-list"></ol>
+        </section>
       </aside>
 
       <article id="detail" class="detail" aria-labelledby="detail-title" tabindex="-1">
@@ -110,7 +167,7 @@
     <footer class="foot">
       <p>
         Modèle statistique (Poisson + forêt aléatoire calibrée). Les probabilités sont des
-        estimations, jamais des certitudes.
+        estimations recalculées automatiquement, jamais des certitudes.
       </p>
       <p class="mono" id="foot-meta"></p>
     </footer>

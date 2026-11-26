@@ -11,7 +11,7 @@ from sklearn.linear_model import PoissonRegressor
 from sklearn.model_selection import TimeSeriesSplit
 
 from .elo import DEFAULT_K, DEFAULT_RATING, DEFAULT_HOME_ADVANTAGE, update_ratings
-from .features import build_team_features
+from .features import FEATURE_NAMES, build_team_features
 from .scoring import compute_outcomes
 from .stats import FormStats, TeamStats, compute_team_stats
 
@@ -349,6 +349,9 @@ class FootballModel:
             "confidence_score": confidence_score,
             "confidence_level": confidence_level,
             "data_coverage": data_coverage,
+            "feature_names": FEATURE_NAMES if feature_version == 2 else None,
+            "features_home": x_home[0].tolist(),
+            "features_away": x_away[0].tolist(),
             "home_stats": self._stats_dict(home_stats),
             "away_stats": self._stats_dict(away_stats),
             "estimated_home_team": home_team not in self.team_stats,

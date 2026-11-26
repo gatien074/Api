@@ -8,16 +8,43 @@ navigateur sur `http://127.0.0.1:8000` et reste locale à votre machine.
 
 Elle permet de :
 
-- parcourir les matchs du jour, groupés par compétition ;
+- parcourir **tous les jours disponibles** (aujourd’hui et les 13 suivants),
+  avec un sélecteur de date, des raccourcis « Aujourd’hui / Demain » et un
+  filtre par compétition ou par équipe ;
 - voir les probabilités 1X2, les buts attendus et la grille de tous les scores ;
-- comparer les statistiques des deux équipes (Elo, forme, domicile/extérieur) ;
+- comparer **plusieurs matchs à la fois** : bouton *Sélectionner*, coches sur
+  les matchs voulus, puis *Comparer* ;
+- afficher **toutes les variables du modèle** (27 valeurs par équipe), la
+  décomposition Poisson / forêt calibrée / probabilité finale, et
+  l’historique des révisions du match ;
 - simuler n'importe quel match entre deux équipes du modèle.
 
-Le serveur se lance aussi à la main :
+### Mise à jour automatique (toutes les heures)
+
+Tant que le serveur tourne, une vérification est lancée **toutes les 60 minutes**
+(Le bouton *Actualiser maintenant* permet de la forcer). Le service compare
+l’empreinte des matchs programmés et du modèle : **si rien n’a changé, aucun
+recalcul n’est effectué**. Si un match est ajouté, déplacé, retiré, ou si le
+modèle est réentraîné, les prédictions sont recalculées et chaque évolution est
+journalisée (ancienne valeur → nouvelle valeur, avec l’heure).
+
+La bande en haut de page affiche l’état du service, la dernière vérification,
+la révision courante et le compte à rebours avant le prochain contrôle.
+L’interface interroge le serveur chaque minute : les pronostics se rafraîchissent
+seuls dès qu’une nouvelle révision apparaît.
+
+Réglages du serveur :
 
 ```bash
-python web/server.py
+python web/server.py                        # 60 min, 14 jours
+python web/server.py --refresh-minutes 30   # toutes les 30 minutes
+python web/server.py --days 21              # 3 semaines de matchs
+python web/server.py --no-auto-refresh      # vérification manuelle seulement
 ```
+
+Pour vérifier qu'il répond : `http://127.0.0.1:8000/health` renvoie l'état du
+modèle et le nombre de pronostics disponibles. `http://127.0.0.1:8000/api/status`
+donne les détails de la mise à jour automatique.
 
 
 ### 1. Prédire un match spécifique
@@ -64,15 +91,25 @@ Double-cliquez sur `run_predictions.bat` pour lancer les prédictions automatiqu
 
 ### 5. Automatisation toutes les 3 heures
 Une tâche automatique nommée **« Pronostics du jour toutes les 3h »** exécute
-`auto_today.bat` toutes les 3 heures. Elle prédit uniquement les matchs du jour
-(`--days 0`) sur toutes les compétitions configurées.
+`auto_today.bat` toutes les 3 heures. Elle vérifie les 14 prochains jours sur
+les 7 compétitions, ne recalcule que si les données ont bougé, et conserve
+l’historique des changements.
 
-- Résultats à jour : `predictions_today.json`
+- Résultats à jour : `predictions_live.json` (et `predictions_today.json` pour
+  le jour courant, conservé pour les anciens scripts)
 - Historique et erreurs : `logs\predictions_today.log`
 - La clé est lue dans `GOAL_API_KEY` (variable utilisateur Windows), jamais
   écrite dans un fichier.
 
 Pour lancer la même chose manuellement : double-cliquez sur `auto_today.bat`.
+
+Le service peut aussi être utilisé seul :
+
+```bash
+python -m prediction.live_service --once     # une vérification
+python -m prediction.live_service --status   # état local, sans appel API
+python -m prediction.live_service --loop --minutes 60
+```
 
 ### 6. Réentraînement hebdomadaire automatique
 Une seconde tâche, **« Réentraînement hebdomadaire (lundi 4h) »**, s'exécute
@@ -148,7 +185,7 @@ appIA/
 │   ├── styles.css
 │   └── app.js
 ├── run_predictions.bat           # Script Windows (double-clic)
-├── auto_today.bat                # Pronostics du jour (toutes les 3h)
+├── auto_today.bat                # Vérification automatique (toutes les 3h)
 ├── retrain_weekly.bat            # Réentraînement hebdomadaire
 ├── train_all_championships.bat   # Entraînement multi-championnats
 ├── predict.py                    # Prédiction manuelle d'un match
@@ -157,6 +194,9 @@ appIA/
 ├── evaluate.py                   # Backtest chronologique
 ├── diagnose_api.py               # Diagnostic API
 ├── prediction/                   # Modules du modèle
+│   ├── live_service.py           # Détection des changements + historique
+│   └── features.py               # 27 variables utilisées par le modèle
+├── predictions_live.json         # Pronostics multi-jours + révisions
 ├── data/                         # Données (goal_matches.csv après entraînement)
 └── models/                       # Modèles entraînés
 ```

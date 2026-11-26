@@ -4,7 +4,9 @@ Lancement :
     python web/server.py
 Puis ouvre http://127.0.0.1:8000
 
-Le serveur n'écoute que sur la machine locale (127.0.0.1).
+Le serveur n'écoute que sur la machine locale (127.0.0.1). Un thread interne
+vérifie les données toutes les heures et ne recalcule les pronostics que si
+les statistiques ou le modèle ont changé.
 """
 
 from __future__ import annotations
@@ -13,7 +15,8 @@ import argparse
 import difflib
 import json
 import sys
-from datetime import date
+import threading
+from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -23,7 +26,7 @@ ROOT = WEB_DIR.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from prediction.model import FootballModel  # noqa: E402
+from prediction import live_service  # noqa: E402
 from prediction.teams import resolve_team  # noqa: E402
 
 MODEL_PATH = ROOT / "models" / "model.joblib"
@@ -48,19 +51,71 @@ LEAGUES = [
     "UEFA Europa League",
 ]
 
-_model: FootballModel | None = None
+_model = None
+_auto = {
+    "enabled": True,
+    "interval_minutes": 60,
+    "days": 14,
+    "last_run_at": None,
+    "next_run_at": None,
+    "last_report": None,
+}
 
 
-def get_model() -> FootballModel:
-    """Charge le modèle une seule fois, à la première prédiction."""
+def get_model():
+    """Charge le modèle une seule fois, à la première prédiction.
+
+    L'import de scikit-learn est volontairement différé : le serveur démarre
+    instantanément et reste réactif pour les vérifications de santé.
+    """
     global _model
     if _model is None:
+        from prediction.model import FootballModel
+
         if not MODEL_PATH.exists():
             raise FileNotFoundError(
                 "Modèle introuvable. Lance d'abord : python train_goal.py --seasons auto"
             )
         _model = FootballModel.load(str(MODEL_PATH))
     return _model
+
+
+def stamp(minutes: float) -> str:
+    return (datetime.now(timezone.utc).astimezone() + timedelta(minutes=minutes)).isoformat(
+        timespec="seconds"
+    )
+
+
+def auto_refresh_loop(stop: threading.Event) -> None:
+    """Boucle de mise à jour : une heure par défaut, sans recalcul inutile."""
+    interval = _auto["interval_minutes"]
+    _auto["next_run_at"] = stamp(interval)
+    if not live_service.LIVE_PATH.exists():
+        _auto["last_run_at"] = live_service.now_iso()
+        try:
+            _auto["last_report"] = live_service.refresh(_auto["days"])
+        except Exception as exc:  # noqa: BLE001
+            _auto["last_report"] = {"ok": False, "error": str(exc)}
+        _auto["next_run_at"] = stamp(interval)
+
+    while not stop.wait(max(1, interval) * 60):
+        _auto["last_run_at"] = live_service.now_iso()
+        try:
+            _auto["last_report"] = live_service.refresh(_auto["days"])
+        except Exception as exc:  # noqa: BLE001
+            _auto["last_report"] = {"ok": False, "error": str(exc)}
+        _auto["next_run_at"] = stamp(interval)
+
+
+class Server(ThreadingHTTPServer):
+    daemon_threads = True
+
+    def handle_error(self, request, client_address) -> None:
+        """Ignore les déconnexions normales d'un navigateur qui ferme l'onglet."""
+        error = sys.exc_info()[1]
+        if isinstance(error, (ConnectionResetError, ConnectionAbortedError, BrokenPipeError)):
+            return
+        super().handle_error(request, client_address)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -73,23 +128,54 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:  # noqa: N802 (API imposée par http.server)
         parsed = urlparse(self.path)
         try:
-            if parsed.path.startswith("/api/"):
+            if parsed.path in ("/health", "/healthz", "/api/health"):
+                self.api_health()
+            elif parsed.path.startswith("/api/"):
                 self.handle_api(parsed)
             else:
                 self.serve_static(parsed.path)
         except (BrokenPipeError, ConnectionAbortedError, ConnectionResetError):
-            # Le navigateur a fermé la connexion : inutile de répondre.
             return
         except Exception as exc:  # noqa: BLE001 - on renvoie l'erreur au client
-            try:
-                self.send_json({"error": str(exc), "fix": "Vérifie le journal du serveur."}, 500)
-            except OSError:
-                return
+            self._safe_error(exc)
+
+    def do_POST(self) -> None:  # noqa: N802
+        parsed = urlparse(self.path)
+        try:
+            if parsed.path == "/api/refresh":
+                self.api_refresh()
+            else:
+                self.send_json({"error": "Route inconnue."}, 404)
+        except (BrokenPipeError, ConnectionAbortedError, ConnectionResetError):
+            return
+        except Exception as exc:  # noqa: BLE001
+            self._safe_error(exc)
+
+    def _safe_error(self, exc: Exception) -> None:
+        try:
+            self.send_json({"error": str(exc), "fix": "Vérifie le journal du serveur."}, 500)
+        except OSError:
+            pass
 
     def handle_api(self, parsed) -> None:
         query = parse_qs(parsed.query)
         if parsed.path == "/api/matches":
-            return self.api_matches()
+            return self.api_matches(query)
+        if parsed.path == "/api/dates":
+            return self.send_json({"dates": live_service.dates()})
+        if parsed.path == "/api/status":
+            return self.api_status()
+        if parsed.path == "/api/changes":
+            limit = _first_int(query, "limit", 20)
+            return self.send_json({"changes": live_service.changes(limit)})
+        if parsed.path == "/api/history":
+            home = _first(query, "home")
+            away = _first(query, "away")
+            if not home or not away:
+                return self.send_json({"error": "Deux équipes sont nécessaires."}, 400)
+            return self.send_json(
+                {"home": home, "away": away, "events": live_service.match_history(home, away)}
+            )
         if parsed.path == "/api/meta":
             return self.api_meta()
         if parsed.path == "/api/teams":
@@ -101,27 +187,104 @@ class Handler(BaseHTTPRequestHandler):
     # -------------------------
     # Endpoints
     # -------------------------
-    def api_matches(self) -> None:
-        if not PREDICTIONS_PATH.exists():
+    def api_health(self) -> None:
+        """État du serveur, du modèle et des pronostics, sans charger le modèle."""
+        store_status = live_service.status()
+        model_ready = MODEL_PATH.exists()
+        self.send_json(
+            {
+                "status": "ok" if model_ready else "degraded",
+                "model": {
+                    "available": model_ready,
+                    "loaded": _model is not None,
+                    "file": MODEL_PATH.name,
+                },
+                "predictions": {
+                    "date": default_day_for(store_status["dates"]),
+                    "count": store_status["count"],
+                    "generated_at": store_status["generated_at"],
+                },
+            },
+            200 if model_ready else 503,
+        )
+
+    def api_status(self) -> None:
+        payload = live_service.status()
+        payload["refresh"] = {
+            "enabled": _auto["enabled"],
+            "interval_minutes": _auto["interval_minutes"],
+            "days": _auto["days"],
+            "last_run_at": _auto["last_run_at"],
+            "next_run_at": _auto["next_run_at"],
+            "last_report": _auto["last_report"],
+        }
+        self.send_json(payload)
+
+    def api_refresh(self) -> None:
+        """Rafraîchissement manuel, lancé par le bouton de l'interface."""
+        report = live_service.refresh(_auto["days"])
+        _auto["last_run_at"] = live_service.now_iso()
+        _auto["last_report"] = report
+        _auto["next_run_at"] = stamp(_auto["interval_minutes"])
+        self.send_json(report, 200 if report.get("ok") else 502)
+
+    def api_matches(self, query: dict) -> None:
+        requested = _first(query, "date")
+        all_days = requested in ("all", "*")
+        league = _first(query, "league") or None
+        search = _first(query, "q") or None
+
+        available = live_service.dates()
+        default_day = next((d["date"] for d in available if d["upcoming"] > 0), None)
+        day = None if all_days else (requested or default_day)
+
+        if live_service.LIVE_PATH.exists():
+            matches = live_service.matches_for(day, league, search)
+            available = live_service.dates()
+            store = live_service.load_store()
+            generated_at = store.get("generated_at")
+            revision = store.get("revision", 0)
+        elif PREDICTIONS_PATH.exists():
+            payload = json.loads(PREDICTIONS_PATH.read_text(encoding="utf-8"))
+            matches = payload if isinstance(payload, list) else payload.get("matches", [])
+            matches = list(matches)
+            if day:
+                matches = [m for m in matches if str(m.get("date") or "") == day]
+            if league:
+                matches = [
+                    m for m in matches if league.lower() in str(m.get("league") or "").lower()
+                ]
+            if search:
+                needle = search.casefold()
+                matches = [
+                    m
+                    for m in matches
+                    if needle in str(m.get("home_team") or "").casefold()
+                    or needle in str(m.get("away_team") or "").casefold()
+                ]
+            available = live_service.dates()
+            generated_at = "importé"
+            revision = 0
+        else:
             self.send_json(
                 {
                     "error": "Aucun pronostic disponible.",
-                    "fix": "Lance auto_today.bat pour générer les matchs du jour.",
+                    "fix": "Lance auto_today.bat ou le rafraîchissement de l'interface.",
                 },
                 404,
             )
             return
 
-        payload = json.loads(PREDICTIONS_PATH.read_text(encoding="utf-8"))
-        matches = payload if isinstance(payload, list) else payload.get("matches", [])
-        day = next((m.get("date") for m in matches if m.get("date")), None) or date.today().isoformat()
-
         self.send_json(
             {
-                "date": day,
+                "date": day or default_day or date_fallback(),
+                "selected_date": day,
+                "dates": available,
                 "count": len(matches),
                 "matches": matches,
                 "leagues": LEAGUES,
+                "generated_at": generated_at,
+                "revision": revision,
             }
         )
 
@@ -144,9 +307,9 @@ class Handler(BaseHTTPRequestHandler):
         self.send_json({"teams": sorted(model.team_stats)})
 
     def api_predict(self, query: dict) -> None:
-        home_input = (query.get("home") or [""])[0].strip()
-        away_input = (query.get("away") or [""])[0].strip()
-        league = (query.get("league") or [""])[0].strip() or None
+        home_input = _first(query, "home")
+        away_input = _first(query, "away")
+        league = _first(query, "league") or None
 
         if not home_input or not away_input:
             self.send_json(
@@ -202,11 +365,9 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404, "Fichier introuvable")
             return
 
-        content_type = CONTENT_TYPES.get(target.suffix.lower(), "application/octet-stream")
         body = target.read_bytes()
-
         self.send_response(200)
-        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Type", CONTENT_TYPES.get(target.suffix.lower(), "application/octet-stream"))
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
@@ -217,7 +378,7 @@ class Handler(BaseHTTPRequestHandler):
     # Utilitaires
     # -------------------------
     def send_json(self, payload: dict, status: int = 200) -> None:
-        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        body = json.dumps(payload, ensure_ascii=False, default=str).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
@@ -229,26 +390,84 @@ class Handler(BaseHTTPRequestHandler):
         print(f"[web] {self.address_string()} {fmt % args}")
 
 
+def _first(query: dict, key: str) -> str:
+    return (query.get(key) or [""])[0].strip()
+
+
+def _first_int(query: dict, key: str, default: int) -> int:
+    try:
+        return int(_first(query, key)) or default
+    except ValueError:
+        return default
+
+
+def date_fallback() -> str:
+    from datetime import date
+
+    return date.today().isoformat()
+
+
+def default_day_for(days: list) -> str | None:
+    """Jour courant s'il existe, sinon premier jour disponible."""
+    if not days:
+        return None
+    today = date_fallback()
+    return today if today in days else days[0]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Interface web locale de prédiction.")
     parser.add_argument("--port", type=int, default=8000, help="Port d'écoute (défaut : 8000).")
     parser.add_argument("--host", default="127.0.0.1", help="Adresse d'écoute (défaut : 127.0.0.1).")
+    parser.add_argument(
+        "--refresh-minutes",
+        type=float,
+        default=60,
+        help="Intervalle de vérification automatique en minutes (défaut : 60).",
+    )
+    parser.add_argument(
+        "--days",
+        type=int,
+        default=14,
+        help="Nombre de jours à couvrir lors du rafraîchissement (défaut : 14).",
+    )
+    parser.add_argument(
+        "--no-auto-refresh",
+        action="store_true",
+        help="Désactive la vérification automatique (rafraîchissement manuel uniquement).",
+    )
     args = parser.parse_args()
 
     try:
-        server = ThreadingHTTPServer((args.host, args.port), Handler)
+        server = Server((args.host, args.port), Handler)
     except OSError as exc:
         print(f"Impossible de démarrer sur le port {args.port} : {exc}")
         print("Essaie un autre port : python web/server.py --port 8080")
         return
 
+    _auto["enabled"] = not args.no_auto_refresh
+    _auto["interval_minutes"] = max(1, args.refresh_minutes)
+    _auto["days"] = max(0, args.days)
+    stop = threading.Event()
+    worker = None
+    if _auto["enabled"]:
+        worker = threading.Thread(
+            target=auto_refresh_loop, args=(stop,), daemon=True, name="auto-refresh"
+        )
+        worker.start()
+
     print(f"Interface prête : http://{args.host}:{args.port}")
+    if _auto["enabled"]:
+        print(f"Vérification automatique toutes les {args.refresh_minutes:g} min.")
+    else:
+        print("Vérification automatique désactivée.")
     print("Ctrl+C pour arrêter.")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         print("\nServeur arrêté.")
     finally:
+        stop.set()
         server.server_close()
 
 

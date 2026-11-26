@@ -1,5 +1,6 @@
 @echo off
-REM Pronostics automatiques des matchs du jour (toutes competitions configurees).
+REM Verification automatique des pronostics sur 14 jours (toutes competitions).
+REM Ne recalcule que si les donnees ou le modele ont change.
 REM Lance par l'automatisation OpenCode toutes les 3 heures.
 
 cd /d "%~dp0"
@@ -11,7 +12,7 @@ if not exist logs mkdir logs
 
 echo. >> logs\predictions_today.log
 echo ================================================== >> logs\predictions_today.log
-echo [%date% %time%] Debut des pronostics du jour >> logs\predictions_today.log
+echo [%date% %time%] Debut de la verification automatique >> logs\predictions_today.log
 echo ================================================== >> logs\predictions_today.log
 
 if "%GOAL_API_KEY%"=="" goto read_user_env
@@ -25,11 +26,11 @@ for /f "tokens=2,*" %%A in ('reg query "HKCU\Environment" /v GOAL_API_KEY 2^>nul
 if "%GOAL_API_KEY%"=="" goto no_key
 
 :run
-python auto_predict.py --provider goal --days 0 --estimate-new-teams --output predictions_today.json >> logs\predictions_today.log 2>&1
+python -m prediction.live_service --once --days 14 >> logs\predictions_today.log 2>&1
 
 if errorlevel 1 goto failed
 
-echo [%date% %time%] Termine. Resultats : predictions_today.json >> logs\predictions_today.log
+echo [%date% %time%] Termine. Resultats : predictions_live.json >> logs\predictions_today.log
 exit /b 0
 
 :no_key

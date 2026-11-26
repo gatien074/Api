@@ -1,32 +1,48 @@
-/* Interface locale de pronostics — logique d'affichage. */
+/* Interface locale de pronostics — données en direct, navigation par date,
+   consultation d'un match ou de plusieurs. */
 
 const pctFormat = new Intl.NumberFormat("fr-FR", {
   style: "percent",
   maximumFractionDigits: 1,
 });
-
 const numberFormat = new Intl.NumberFormat("fr-FR", {
   minimumFractionDigits: 2,
   maximumFractionDigits: 2,
 });
-
+const intFormat = new Intl.NumberFormat("fr-FR");
 const dateFormat = new Intl.DateTimeFormat("fr-FR", {
   weekday: "long",
   day: "numeric",
   month: "long",
   year: "numeric",
 });
+const timeFormat = new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", minute: "2-digit" });
+const shortDateFormat = new Intl.DateTimeFormat("fr-FR", { day: "2-digit", month: "2-digit" });
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const state = {
   matches: [],
+  dates: [],
+  selectedDay: null,
   selected: -1,
-  leagues: [],
+  selectedIds: new Set(),
+  selectMode: false,
+  multi: false,
   meta: null,
+  status: null,
+  changes: [],
+  showAllChanges: false,
+  league: "",
+  query: "",
+  leagues: [],
+  initialized: false,
+  busy: false,
 };
 
 let lastListIndex = 0;
+let pollTimer = null;
+let clockTimer = null;
 
 const detail = document.getElementById("detail");
 const list = document.getElementById("list");
@@ -38,6 +54,22 @@ const modelVersion = document.getElementById("model-version");
 const footMeta = document.getElementById("foot-meta");
 const announcer = document.getElementById("announcer");
 
+const liveDot = document.getElementById("live-dot");
+const liveText = document.getElementById("live-text");
+const liveDetail = document.getElementById("live-detail");
+const refreshCountdown = document.getElementById("refresh-countdown");
+const refreshButton = document.getElementById("refresh-now");
+
+const dayPicker = document.getElementById("day-picker");
+const dayChips = document.getElementById("day-chips");
+const leagueFilter = document.getElementById("league-filter");
+const searchInput = document.getElementById("search");
+const toggleSelect = document.getElementById("toggle-select");
+const bulkBar = document.getElementById("bulk-bar");
+const bulkCount = document.getElementById("bulk-count");
+const changesList = document.getElementById("changes-list");
+const changesToggle = document.getElementById("changes-toggle");
+
 const dialog = document.getElementById("sim-dialog");
 const form = document.getElementById("sim-form");
 const formError = document.getElementById("sim-error");
@@ -46,7 +78,7 @@ const teamList = document.getElementById("team-list");
 const submitButton = form.querySelector('button[type="submit"]');
 
 /* ------------------------------------------------------------------ */
-/* Petits utilitaires DOM                                              */
+/* Utilitaires                                                         */
 /* ------------------------------------------------------------------ */
 
 function el(tag, options = {}) {
@@ -66,14 +98,14 @@ function percent(value) {
   return pctFormat.format(Number.isFinite(value) ? value : 0);
 }
 
-/** Largeur CSS valide : Intl insère une virgule décimale, refusée par CSS. */
+/** Intl insère une virgule décimale, refusée par CSS : on force le point. */
 function widthPercent(value) {
   const safe = Number.isFinite(value) ? Math.max(0, Math.min(1, value)) : 0;
   return `${(safe * 100).toFixed(2)}%`;
 }
 
 function scoreText(score) {
-  return `${score[0]} – ${score[1]}`;
+  return Array.isArray(score) ? `${score[0]} – ${score[1]}` : "—";
 }
 
 function shortLeague(name) {
@@ -81,14 +113,30 @@ function shortLeague(name) {
 }
 
 function parseDay(iso) {
-  // Midi local : évite tout décalage de fuseau sur la date affichée.
   const date = new Date(`${iso}T12:00:00`);
   return Number.isNaN(date.getTime()) ? new Date() : date;
 }
 
-/* ------------------------------------------------------------------ */
-/* Liste des matchs                                                    */
-/* ------------------------------------------------------------------ */
+function matchId(match) {
+  return `${match.date}|${match.home_team}|${match.away_team}`;
+}
+
+function whenText(iso) {
+  if (!iso || iso === "importé") return iso || "—";
+  const date = new Date(iso);
+  return Number.isNaN(date.getTime()) ? String(iso) : timeFormat.format(date);
+}
+
+function relativeText(iso) {
+  if (!iso || iso === "importé") return "";
+  const date = new Date(iso).getTime();
+  if (!Number.isFinite(date)) return "";
+  const minutes = Math.max(0, Math.round((Date.now() - date) / 60000));
+  if (minutes < 1) return "à l’instant";
+  if (minutes < 60) return `il y a ${minutes} min`;
+  const hours = Math.round(minutes / 60);
+  return `il y a ${hours} h`;
+}
 
 function outcomeLabel(match, compact = false) {
   if (match.predicted_outcome === "draw") return "Match nul";
@@ -99,10 +147,198 @@ function outcomeLabel(match, compact = false) {
 }
 
 function topProbability(match) {
-  return Math.max(match.home_win, match.draw, match.away_win);
+  return Math.max(match.home_win || 0, match.draw || 0, match.away_win || 0);
 }
 
+function recentlyChanged(match) {
+  const threshold = Date.now() - 24 * 3600 * 1000;
+  return state.changes.some((event) => {
+    if (event.home !== match.home_team || event.away !== match.away_team) return false;
+    const time = new Date(event.at).getTime();
+    return Number.isFinite(time) && time >= threshold;
+  });
+}
+
+/* ------------------------------------------------------------------ */
+/* Bandeau de mise à jour automatique                                  */
+/* ------------------------------------------------------------------ */
+
+function renderLiveBar() {
+  const status = state.status;
+  if (!status) return;
+
+  const lastReport = status.refresh && status.refresh.last_report;
+  const failed = lastReport && lastReport.ok === false;
+  liveDot.className = "live-dot " + (failed ? "is-error" : status.generated_at ? "is-live" : "is-stale");
+
+  if (failed) {
+    liveText.textContent = "Dernière vérification en échec";
+  } else if (status.refresh && !status.refresh.enabled) {
+    liveText.textContent = "Mise à jour manuelle";
+  } else {
+    liveText.textContent = "Mise à jour automatique active";
+  }
+
+  const pieces = [];
+  if (status.generated_at) pieces.push(`données ${relativeText(status.generated_at)}`);
+  if (status.last_check_at) pieces.push(`vérifié à ${whenText(status.last_check_at)}`);
+  if (status.revision) pieces.push(`révision ${status.revision}`);
+  pieces.push(`${intFormat.format(status.count || 0)} matchs à venir`);
+  liveDetail.textContent = pieces.join(" · ");
+
+  tickCountdown();
+}
+
+function tickCountdown() {
+  const refresh = state.status && state.status.refresh;
+  if (!refresh || !refresh.enabled || !refresh.next_run_at) {
+    refreshCountdown.textContent = "";
+    return;
+  }
+  const target = new Date(refresh.next_run_at).getTime();
+  if (!Number.isFinite(target)) return;
+  const seconds = Math.round((target - Date.now()) / 1000);
+  if (seconds <= 0) {
+    refreshCountdown.textContent = "vérification en cours…";
+    return;
+  }
+  const minutes = Math.ceil(seconds / 60);
+  refreshCountdown.textContent = `prochain contrôle dans ${minutes} min`;
+}
+
+async function manualRefresh() {
+  if (state.busy) return;
+  state.busy = true;
+  refreshButton.disabled = true;
+  refreshButton.textContent = "Vérification…";
+  liveText.textContent = "Vérification des données en cours…";
+  try {
+    const response = await fetch("/api/refresh", { method: "POST" });
+    const payload = await readJson(response);
+    if (!response.ok) {
+      liveText.textContent = payload.error || "Échec de la vérification.";
+      return;
+    }
+    if (payload.changed) {
+      announcer.textContent = `Pronostics mis à jour : ${payload.revised_matches || 0} matchs révisés, ${payload.new_matches || 0} nouveaux.`;
+    } else {
+      announcer.textContent = "Aucun changement détecté.";
+    }
+    await Promise.all([loadStatus(), loadChanges(), loadMatches({ keepSelection: true })]);
+  } catch (error) {
+    liveText.textContent = `Serveur injoignable : ${error.message}`;
+  } finally {
+    state.busy = false;
+    refreshButton.disabled = false;
+    refreshButton.textContent = "Actualiser maintenant";
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Dates et filtres                                                    */
+/* ------------------------------------------------------------------ */
+
+function chipLabel(day, index, dates) {
+  const todayIso = new Date().toLocaleDateString("sv-SE");
+  const tomorrow = new Date(Date.now() + 86400000).toLocaleDateString("sv-SE");
+  if (day === todayIso) return "Aujourd’hui";
+  if (day === tomorrow) return "Demain";
+  if (index === dates.length - 1) return `J+${dates.length - 1}`;
+  return shortDateFormat.format(parseDay(day));
+}
+
+function renderDates() {
+  dayChips.replaceChildren();
+  const dates = state.dates;
+  const todayIso = new Date().toLocaleDateString("sv-SE");
+
+  dates.forEach((entry, index) => {
+    const chip = el("button", {
+      className: "chip",
+      attrs: {
+        type: "button",
+        "aria-pressed": String(entry.date === state.selectedDay),
+        title: `${entry.count} match${entry.count > 1 ? "s" : ""} le ${dateFormat.format(parseDay(entry.date))}`,
+      },
+      text: `${chipLabel(entry.date, index, dates)} (${entry.count})`,
+    });
+    chip.addEventListener("click", () => setDay(entry.date));
+    dayChips.append(chip);
+  });
+
+  const all = el("button", {
+    className: "chip",
+    attrs: { type: "button", "aria-pressed": String(!state.selectedDay) },
+    text: `Tous les jours (${dates.reduce((sum, d) => sum + d.count, 0)})`,
+  });
+  all.addEventListener("click", () => setDay(""));
+  dayChips.append(all);
+
+  dayPicker.value = state.selectedDay || todayIso;
+}
+
+function setDay(day) {
+  state.selectedDay = day || null;
+  state.selected = -1;
+  state.multi = false;
+  updateUrl();
+  loadMatches();
+}
+
+function shiftDay(direction) {
+  const days = state.dates.map((d) => d.date);
+  const current = days.indexOf(state.selectedDay);
+  let next = current + direction;
+  if (next < 0) next = 0;
+  if (next >= days.length) next = days.length - 1;
+  if (days[next]) setDay(days[next]);
+}
+
+function renderLeagueOptions() {
+  const current = leagueFilter.value;
+  leagueFilter.replaceChildren(el("option", { text: "Toutes les compétitions", attrs: { value: "" } }));
+  const leagues = new Set(state.leagues || []);
+  for (const league of Array.from(leagues).sort()) {
+    leagueFilter.append(el("option", { text: league, attrs: { value: league } }));
+  }
+  if (leagueFilter.querySelector(`option[value="${CSS.escape(current)}"]`)) {
+    leagueFilter.value = current;
+  }
+
+  const selectedLeague = leagueSelect.value;
+  leagueSelect.replaceChildren(el("option", { text: "Déduire du modèle", attrs: { value: "" } }));
+  for (const league of Array.from(leagues).sort()) {
+    leagueSelect.append(el("option", { text: league, attrs: { value: league } }));
+  }
+  leagueSelect.value = selectedLeague;
+}
+
+/* ------------------------------------------------------------------ */
+/* Liste des matchs                                                    */
+/* ------------------------------------------------------------------ */
+
 function buildMatchRow(match, index) {
+  const id = matchId(match);
+  const isSelected = state.selectedIds.has(id);
+
+  const item = el("li", { className: "match-item" });
+  if (isSelected) item.classList.add("is-selected");
+
+  const check = el("button", {
+    className: "match-check",
+    attrs: {
+      type: "button",
+      role: "checkbox",
+      "aria-checked": String(isSelected),
+      "aria-label": `Sélectionner ${match.home_team} contre ${match.away_team}`,
+      "data-id": id,
+    },
+  });
+  check.addEventListener("click", (event) => {
+    event.stopPropagation();
+    toggleMatchSelection(id);
+  });
+
   const button = el("button", {
     className: "match",
     attrs: {
@@ -110,7 +346,9 @@ function buildMatchRow(match, index) {
       "data-index": String(index),
       "aria-label": `${match.home_team} contre ${match.away_team}, ${shortLeague(
         match.league
-      )}, ${outcomeLabel(match, true)} ${percent(topProbability(match))}`,
+      )}, ${outcomeLabel(match, true)} ${percent(topProbability(match))}, buts attendus ${
+        numberFormat.format(match.expected_home_goals || 0)
+      } à ${numberFormat.format(match.expected_away_goals || 0)}`,
     },
   });
 
@@ -125,11 +363,32 @@ function buildMatchRow(match, index) {
 
   const outcome = el("span", { className: "match-out" });
   outcome.append(
-    el("span", { className: `dot seg-${match.predicted_outcome.replace("_win", "")}` }),
+    el("span", { className: `dot seg-${String(match.predicted_outcome).replace("_win", "")}` }),
     el("span", { text: outcomeLabel(match, true) }),
     el("span", { className: "mono", text: percent(topProbability(match)) })
   );
   button.append(outcome);
+
+  const inline = el("span", { className: "match-inline" });
+  inline.append(
+    el("span", {
+      className: "mono",
+      text: `λ ${numberFormat.format(match.expected_home_goals || 0)} – ${numberFormat.format(
+        match.expected_away_goals || 0
+      )}`,
+    }),
+    el("span", {
+      className: `dot ${match.confidence_level === "élevée" ? "conf-good-dot" : ""}`,
+      attrs: {
+        title: `Confiance ${match.confidence_level || "inconnue"}`,
+        "aria-label": `Confiance ${match.confidence_level || "inconnue"}`,
+      },
+    })
+  );
+  if (match.revision > 1 || recentlyChanged(match)) {
+    inline.append(el("span", { className: "match-flag", text: "modifié" }));
+  }
+  button.append(inline);
 
   const bar = el("span", { className: "match-bar", attrs: { "aria-hidden": "true" } });
   bar.append(
@@ -139,8 +398,7 @@ function buildMatchRow(match, index) {
   );
   button.append(bar);
 
-  const item = el("li");
-  item.append(button);
+  item.append(check, button);
   return item;
 }
 
@@ -152,6 +410,50 @@ function renderList() {
   count.textContent = n === 0 ? "aucun match" : `${n} match${n > 1 ? "s" : ""}`;
   empty.hidden = n > 0;
   list.hidden = n === 0;
+  renderBulkBar();
+}
+
+/* ------------------------------------------------------------------ */
+/* Sélection multiple                                                  */
+/* ------------------------------------------------------------------ */
+
+function toggleMatchSelection(id) {
+  if (state.selectedIds.has(id)) state.selectedIds.delete(id);
+  else state.selectedIds.add(id);
+  renderList();
+}
+
+function renderBulkBar() {
+  const n = state.selectedIds.size;
+  bulkBar.hidden = !state.selectMode;
+  bulkCount.textContent = `${n} sélectionné${n > 1 ? "s" : ""}`;
+  toggleSelect.setAttribute("aria-pressed", String(state.selectMode));
+  toggleSelect.textContent = state.selectMode ? "Mode sélection activé" : "Sélectionner";
+}
+
+function toggleSelectMode() {
+  state.selectMode = !state.selectMode;
+  document.body.classList.toggle("select-mode", state.selectMode);
+  if (!state.selectMode) {
+    state.selectedIds.clear();
+    state.multi = false;
+  }
+  renderList();
+  if (state.multi) renderMultiDetail();
+  else if (state.selected >= 0) selectMatch(state.selected);
+}
+
+function clearSelection() {
+  state.selectedIds.clear();
+  state.multi = false;
+  document.body.classList.remove("select-mode");
+  state.selectMode = false;
+  for (const item of list.children) {
+    const button = item.querySelector("button.match");
+    if (button) button.setAttribute("aria-current", "false");
+  }
+  state.selected = -1;
+  renderBulkBar();
 }
 
 /* ------------------------------------------------------------------ */
@@ -168,7 +470,7 @@ function fact(label, value) {
 }
 
 function confidenceFact(match) {
-  const score = Math.round(match.confidence_score * 100);
+  const score = Math.round((match.confidence_score || 0) * 100);
   const tone =
     match.confidence_level === "élevée"
       ? "conf-good"
@@ -181,7 +483,7 @@ function confidenceFact(match) {
 
   const value = el("span", { className: "fact-v" });
   value.append(
-    el("span", { className: tone, text: match.confidence_level }),
+    el("span", { className: tone, text: match.confidence_level || "inconnue" }),
     el("span", { className: "mono", text: ` ${score}/100`, style: { fontSize: "0.78rem" } })
   );
   box.append(value);
@@ -190,12 +492,11 @@ function confidenceFact(match) {
     className: "meter",
     attrs: {
       role: "img",
-      "aria-label": `Confiance ${score} sur 100, niveau ${match.confidence_level}`,
+      "aria-label": `Confiance ${score} sur 100, niveau ${match.confidence_level || "inconnu"}`,
     },
   });
   meter.append(el("i", { style: { width: `${score}%` } }));
   box.append(meter);
-
   return box;
 }
 
@@ -218,10 +519,8 @@ function pickCellInk(intensity) {
     0.2126 * toLinear(channel(238, 13)) +
     0.7152 * toLinear(channel(241, 21)) +
     0.0722 * toLinear(channel(236, 18));
-
   const contrastWhite = 1.05 / (luminance + 0.05);
   const contrastInk = (luminance + 0.05) / 0.058;
-
   return {
     background: `rgba(13, 21, 18, ${alpha.toFixed(3)})`,
     color: contrastWhite > contrastInk ? "#ffffff" : "#0d1512",
@@ -284,13 +583,12 @@ function buildScoreGrid(match) {
 }
 
 function buildCompareTable(match) {
-  const home = match.home_stats;
-  const away = match.away_stats;
-
+  const home = match.home_stats || {};
+  const away = match.away_stats || {};
   const table = el("table", { className: "compare" });
   table.append(
     el("caption", {
-      text: `Statistiques utilisées : ${home.played} matchs pour ${match.home_team}, ${away.played} pour ${match.away_team}.`,
+      text: `Statistiques utilisées : ${home.played || 0} matchs pour ${match.home_team}, ${away.played || 0} pour ${match.away_team}.`,
     })
   );
 
@@ -305,18 +603,27 @@ function buildCompareTable(match) {
   table.append(head);
 
   const formPoints = (stats) => (stats.form ? stats.form.points : 0);
-  const split = (scored, conceded) => `${numberFormat.format(scored)} / ${numberFormat.format(conceded)}`;
+  const split = (scored, conceded) =>
+    `${numberFormat.format(scored || 0)} / ${numberFormat.format(conceded || 0)}`;
 
   const rows = [
-    ["Matchs joués", String(home.played), String(away.played)],
-    ["Classement Elo", String(Math.round(home.elo)), String(Math.round(away.elo))],
-    ["Buts marqués / match", numberFormat.format(home.avg_scored), numberFormat.format(away.avg_scored)],
+    ["Matchs joués", String(home.played || 0), String(away.played || 0)],
+    ["Classement Elo", String(Math.round(home.elo || 0)), String(Math.round(away.elo || 0))],
+    [
+      "Buts marqués / match",
+      numberFormat.format(home.avg_scored || 0),
+      numberFormat.format(away.avg_scored || 0),
+    ],
     [
       "Buts encaissés / match",
-      numberFormat.format(home.avg_conceded),
-      numberFormat.format(away.avg_conceded),
+      numberFormat.format(home.avg_conceded || 0),
+      numberFormat.format(away.avg_conceded || 0),
     ],
-    ["Forme (5 derniers)", `${numberFormat.format(formPoints(home))} pt`, `${numberFormat.format(formPoints(away))} pt`],
+    [
+      "Forme (5 derniers)",
+      `${numberFormat.format(formPoints(home))} pt`,
+      `${numberFormat.format(formPoints(away))} pt`,
+    ],
     [
       "À domicile (pour / contre)",
       split(home.home_avg_scored, home.home_avg_conceded),
@@ -343,15 +650,131 @@ function buildCompareTable(match) {
   return table;
 }
 
+function buildBreakdownTable(match) {
+  const table = el("table", { className: "features-table" });
+  table.append(el("caption", { text: "Trois lectures des probabilités, puis leur pondération finale." }));
+  const head = el("thead");
+  const headRow = el("tr");
+  for (const label of ["Méthode", "Victoire domicile", "Match nul", "Victoire extérieur"]) {
+    headRow.append(el("th", { attrs: { scope: "col" }, text: label }));
+  }
+  head.append(headRow);
+  table.append(head);
+
+  const rows = [
+    ["Poisson", match.poisson_home_win, match.poisson_draw, match.poisson_away_win],
+    ["Forêt calibrée", match.classifier_home_win, match.classifier_draw, match.classifier_away_win],
+    ["Probabilité finale", match.home_win, match.draw, match.away_win],
+  ];
+  const body = el("tbody");
+  for (const [label, a, b, c] of rows) {
+    const row = el("tr");
+    row.append(
+      el("td", { text: label }),
+      el("td", { className: "mono", text: percent(a) }),
+      el("td", { className: "mono", text: percent(b) }),
+      el("td", { className: "mono", text: percent(c) })
+    );
+    body.append(row);
+  }
+  table.append(body);
+  const wrap = el("div", { className: "table-wrap" });
+  wrap.append(table);
+  return wrap;
+}
+
+function buildFeaturesTable(match) {
+  const names = match.feature_names;
+  const home = match.features_home;
+  const away = match.features_away;
+  if (!Array.isArray(names) || !Array.isArray(home) || !Array.isArray(away)) {
+    const note = el("p", {
+      className: "guidance",
+      text: "Les valeurs détaillées des variables ne sont pas présentes dans cette sauvegarde. Relance un rafraîchissement pour les obtenir.",
+    });
+    return note;
+  }
+
+  const table = el("table", { className: "features-table" });
+  table.append(
+    el("caption", {
+      text: `Les ${names.length} variables du modèle V2, calculées pour ${match.home_team} (attaque) et ${match.away_team}. Les lignes 1 à 26 s'inversent pour la prédiction de l'équipe extérieure.`,
+    })
+  );
+  const head = el("thead");
+  const headRow = el("tr");
+  headRow.append(
+    el("th", { attrs: { scope: "col" }, text: "#" }),
+    el("th", { attrs: { scope: "col" }, text: "Variable" }),
+    el("th", { attrs: { scope: "col" }, text: match.home_team }),
+    el("th", { attrs: { scope: "col" }, text: match.away_team })
+  );
+  head.append(headRow);
+  table.append(head);
+
+  const body = el("tbody");
+  names.forEach((name, index) => {
+    const row = el("tr");
+    row.append(
+      el("td", { className: "mono", text: String(index) }),
+      el("td", { text: name }),
+      el("td", { className: "mono", text: numberFormat.format(home[index] || 0) }),
+      el("td", { className: "mono", text: numberFormat.format(away[index] || 0) })
+    );
+    body.append(row);
+  });
+  table.append(body);
+  const wrap = el("div", { className: "table-wrap" });
+  wrap.append(table);
+  return wrap;
+}
+
+function deltaText(change) {
+  const before = change.before;
+  const after = change.after;
+  if (typeof before === "number" && typeof after === "number") {
+    const digits = Math.abs(after) >= 1 ? 2 : 3;
+    return `${before.toFixed(digits)} → ${after.toFixed(digits)}`;
+  }
+  return `${before} → ${after}`;
+}
+
+function buildRevisionPanel(match, events = []) {
+  if (!Array.isArray(events) || events.length === 0) return null;
+
+  const block = el("section", { className: "block" });
+  block.append(el("h3", { className: "block-title", text: "Historique des révisions" }));
+  const listEl = el("ul", { className: "revision-list" });
+  for (const event of events.slice(0, 8)) {
+    const li = el("li");
+    li.append(
+      el("span", { className: "revision-when", text: `${whenText(event.at)} · ${event.type}` })
+    );
+    if (event.changes && event.changes.length) {
+      const changes = el("ul", { className: "revision-changes" });
+      for (const change of event.changes.slice(0, 6)) {
+        changes.append(el("li", { text: `${change.label} : ${deltaText(change)}` }));
+      }
+      li.append(changes);
+    } else {
+      li.append(el("p", { className: "guidance", text: "Nouveau match ajouté au calendrier." }));
+    }
+    listEl.append(li);
+  }
+  block.append(listEl);
+  return block;
+}
+
 function renderDetail(match, options = {}) {
   detail.replaceChildren();
+  state.multi = false;
 
   if (!match) {
     detail.append(
       el("h2", { className: "sr-only", text: "Aucun match", attrs: { id: "detail-title" } }),
       el("p", {
         className: "placeholder",
-        text: "Aucun match à afficher. Génère les pronostics du jour avec auto_today.bat.",
+        text: "Aucun match à afficher. Lance un rafraîchissement ou choisis une autre date.",
       })
     );
     return;
@@ -360,8 +783,12 @@ function renderDetail(match, options = {}) {
   if (options.simulated) {
     const banner = el("div", { className: "sim-banner" });
     banner.append(el("span", { text: "Match simulé à la demande." }));
-    const back = el("button", { className: "btn btn-inline", attrs: { type: "button" }, text: "Revenir aux matchs du jour" });
-    back.addEventListener("click", () => selectMatch(lastListIndex));
+    const back = el("button", {
+      className: "btn btn-inline",
+      attrs: { type: "button" },
+      text: "Revenir aux matchs du jour",
+    });
+    back.addEventListener("click", () => selectMatch(lastListIndex >= 0 ? lastListIndex : 0));
     banner.append(back);
     detail.append(banner);
   }
@@ -384,13 +811,15 @@ function renderDetail(match, options = {}) {
     el("span", { text: " · score probable " }),
     el("span", { text: scoreText(match.most_likely_score) })
   );
+  if (match.updated_at) {
+    kickoff.append(el("span", { text: ` · mis à jour à ${whenText(match.updated_at)}` }));
+  }
   head.append(kickoff);
   detail.append(head);
 
   /* Probabilités 1X2 */
   const probs = el("section", { className: "block" });
   probs.append(el("h3", { className: "block-title", text: "Probabilités de résultat" }));
-
   const stack = el("div", {
     className: "stack",
     attrs: {
@@ -445,7 +874,9 @@ function renderDetail(match, options = {}) {
   facts.append(
     fact(
       "Buts attendus",
-      `${numberFormat.format(match.expected_home_goals)} – ${numberFormat.format(match.expected_away_goals)}`
+      `${numberFormat.format(match.expected_home_goals)} – ${numberFormat.format(
+        match.expected_away_goals
+      )}`
     ),
     fact("Résultat prédit", outcomeLabel(match)),
     fact("Score si ce résultat", scoreText(match.conditional_score)),
@@ -454,26 +885,152 @@ function renderDetail(match, options = {}) {
   factsBlock.append(facts);
   detail.append(factsBlock);
 
-  /* Statistiques */
+  /* Décomposition du modèle */
+  const breakdown = el("section", { className: "block" });
+  breakdown.append(el("h3", { className: "block-title", text: "Décomposition du modèle" }));
+  breakdown.append(buildBreakdownTable(match));
+  detail.append(breakdown);
+
+  /* Toutes les variables */
+  const featuresBlock = el("section", { className: "block" });
+  featuresBlock.append(el("h3", { className: "block-title", text: "Toutes les variables utilisées" }));
+  featuresBlock.append(buildFeaturesTable(match));
+  detail.append(featuresBlock);
+
+  /* Statistiques comparées */
   const statsBlock = el("section", { className: "block" });
   statsBlock.append(el("h3", { className: "block-title", text: "Statistiques comparées" }));
   statsBlock.append(buildCompareTable(match));
   detail.append(statsBlock);
+
+  /* Révisions : l'historique précis de cette affiche, chargé à la demande. */
+  const params = new URLSearchParams({
+    home: match.home_team,
+    away: match.away_team,
+  });
+  fetch(`/api/history?${params.toString()}`)
+    .then((response) => (response.ok ? response.json() : null))
+    .then((payload) => {
+      if (!payload || !payload.events || payload.events.length === 0) return;
+      if (state.multi || state.selected < 0) return;
+      const current = state.matches[state.selected];
+      if (!current || matchId(current) !== matchId(match)) return;
+      const revisions = buildRevisionPanel(match, payload.events);
+      if (revisions) {
+        revisions.classList.add("revisions-panel");
+        detail.append(revisions);
+      }
+    })
+    .catch(() => {});
+}
+
+/* ------------------------------------------------------------------ */
+/* Comparaison de plusieurs matchs                                     */
+/* ------------------------------------------------------------------ */
+
+function renderMultiDetail() {
+  const selected = state.matches.filter((m) => state.selectedIds.has(matchId(m)));
+  if (selected.length === 0) {
+    state.multi = false;
+    selectMatch(lastListIndex >= 0 ? lastListIndex : 0);
+    return;
+  }
+
+  detail.replaceChildren();
+  state.multi = true;
+  for (const item of list.children) {
+    item.querySelector("button.match").setAttribute("aria-current", "false");
+  }
+  state.selected = -1;
+
+  const head = el("header", { className: "detail-head" });
+  head.append(
+    el("p", { className: "comp", text: "Consultation multiple" }),
+    el("h2", {
+      className: "teams",
+      attrs: { id: "detail-title" },
+      text: `${selected.length} matchs sélectionnés`,
+    })
+  );
+  detail.append(head);
+
+  const banner = el("div", { className: "sim-banner" });
+  banner.append(
+    el("span", {
+      text: "Chaque match est recalculé dès que les données changent. Le détail reste accessible pour chacun.",
+    })
+  );
+  const back = el("button", {
+    className: "btn btn-inline",
+    attrs: { type: "button" },
+    text: "Retour au match détaillé",
+  });
+  back.addEventListener("click", () => {
+    state.multi = false;
+    selectMatch(lastListIndex >= 0 ? lastListIndex : 0);
+  });
+  banner.append(back);
+  detail.append(banner);
+
+  const section = el("section", { className: "block" });
+  section.append(el("h3", { className: "block-title", text: "Comparaison" }));
+  const grid = el("div", { className: "multi-grid" });
+
+  for (const match of selected) {
+    const card = el("div", { className: "multi-card" });
+    card.append(
+      el("h4", { text: `${match.home_team} — ${match.away_team}` }),
+      el("span", { className: "comp", text: `${shortLeague(match.league)} · ${match.date || "—"}` })
+    );
+
+    const bar = el("span", { className: "match-bar", attrs: { "aria-hidden": "true" } });
+    bar.append(
+      el("i", { className: "seg-home", style: { width: widthPercent(match.home_win) } }),
+      el("i", { className: "seg-draw", style: { width: widthPercent(match.draw) } }),
+      el("i", { className: "seg-away", style: { width: widthPercent(match.away_win) } })
+    );
+    card.append(bar);
+
+    const dl = el("dl");
+    const rows = [
+      ["1", percent(match.home_win)],
+      ["X", percent(match.draw)],
+      ["2", percent(match.away_win)],
+      ["Buts attendus", `${numberFormat.format(match.expected_home_goals)} – ${numberFormat.format(match.expected_away_goals)}`],
+      ["Résultat", outcomeLabel(match, true)],
+      ["Score", scoreText(match.conditional_score)],
+      ["Confiance", match.confidence_level || "—"],
+    ];
+    for (const [label, value] of rows) {
+      dl.append(el("dt", { text: label }), el("dd", { text: value }));
+    }
+    card.append(dl);
+
+    const open = el("button", {
+      className: "btn btn-inline",
+      attrs: { type: "button" },
+      text: "Voir le détail",
+      style: { marginTop: "12px" },
+    });
+    const index = state.matches.findIndex((m) => matchId(m) === matchId(match));
+    open.addEventListener("click", () => selectMatch(index));
+    card.append(open);
+    grid.append(card);
+  }
+
+  section.append(grid);
+  detail.append(section);
+  announcer.textContent = `${selected.length} matchs affichés en comparaison.`;
 }
 
 /* ------------------------------------------------------------------ */
 /* Sélection et URL                                                    */
 /* ------------------------------------------------------------------ */
 
-function clearSelection() {
-  for (const item of list.children) {
-    item.querySelector("button").setAttribute("aria-current", "false");
-  }
-  state.selected = -1;
-}
-
-function syncUrl(match) {
+function updateUrl(match = null) {
   const url = new URL(window.location.href);
+  if (state.selectedDay) url.searchParams.set("date", state.selectedDay);
+  else url.searchParams.delete("date");
   if (match) {
     url.searchParams.set("home", match.home_team);
     url.searchParams.set("away", match.away_team);
@@ -487,23 +1044,18 @@ function syncUrl(match) {
 function selectMatch(index, options = {}) {
   if (index < 0 || index >= state.matches.length) return;
   state.selected = index;
+  state.multi = false;
   lastListIndex = index;
 
   for (const item of list.children) {
-    const button = item.querySelector("button");
+    const button = item.querySelector("button.match");
     button.setAttribute("aria-current", String(Number(button.dataset.index) === index));
   }
 
   const match = state.matches[index];
   renderDetail(match, options);
-
-  if (options.simulated) {
-    syncUrl(null);
-    announcer.textContent = `Match simulé : ${match.home_team} contre ${match.away_team}.`;
-  } else {
-    syncUrl(match);
-    announcer.textContent = `Match sélectionné : ${match.home_team} contre ${match.away_team}.`;
-  }
+  updateUrl(options.simulated ? null : match);
+  announcer.textContent = `Match sélectionné : ${match.home_team} contre ${match.away_team}.`;
 
   if (options.scroll && window.matchMedia("(max-width: 920px)").matches) {
     detail.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
@@ -511,13 +1063,46 @@ function selectMatch(index, options = {}) {
 }
 
 /* ------------------------------------------------------------------ */
-/* Chargement                                                          */
+/* Journal des modifications                                           */
+/* ------------------------------------------------------------------ */
+
+function renderChanges() {
+  changesList.replaceChildren();
+  const events = state.showAllChanges ? state.changes : state.changes.slice(0, 4);
+  if (events.length === 0) {
+    changesList.append(
+      el("li", { text: "Aucune modification depuis la dernière vérification." })
+    );
+  }
+  for (const event of events) {
+    const li = el("li");
+    const summary = el("span", { className: "change-team" });
+    summary.textContent = `${event.home} — ${event.away}`;
+    li.append(summary, el("span", { className: "change-when", text: `${whenText(event.at)} · ${event.type}` }));
+
+    if (event.changes && event.changes.length) {
+      const change = event.changes[0];
+      li.append(el("span", { text: `${change.label} : ${deltaText(change)}` }));
+      if (event.changes.length > 1) {
+        li.append(el("span", { text: ` +${event.changes.length - 1} autre(s)` }));
+      }
+    }
+    changesList.append(li);
+  }
+  changesToggle.textContent = state.showAllChanges ? "Réduire" : "Voir tout";
+  changesToggle.setAttribute("aria-expanded", String(state.showAllChanges));
+}
+
+/* ------------------------------------------------------------------ */
+/* Chargement des données                                              */
 /* ------------------------------------------------------------------ */
 
 function applyMeta(meta) {
   if (!meta) return;
   state.meta = meta;
-  const matchesUsed = meta.matches_used ? `${new Intl.NumberFormat("fr-FR").format(meta.matches_used)} matchs` : "";
+  const matchesUsed = meta.matches_used
+    ? `${intFormat.format(meta.matches_used)} matchs`
+    : "";
   const teams = meta.teams ? `${meta.teams} équipes` : "";
   modelStatus.textContent = [matchesUsed, teams].filter(Boolean).join(" · ") || "modèle chargé";
   modelVersion.textContent = `v${meta.version || "?"}`;
@@ -539,14 +1124,60 @@ async function readJson(response) {
   }
 }
 
-async function boot() {
-  const metaPromise = fetch("/api/meta")
-    .then((response) => (response.ok ? readJson(response) : null))
-    .then(applyMeta)
-    .catch(() => {});
+async function loadMeta() {
+  try {
+    const response = await fetch("/api/meta");
+    if (response.ok) applyMeta(await readJson(response));
+  } catch {
+    /* silencieux : la page reste utilisable sans méta */
+  }
+}
+
+async function loadTeams() {
+  try {
+    const response = await fetch("/api/teams");
+    if (!response.ok) return;
+    const payload = await readJson(response);
+    for (const team of payload.teams || []) {
+      teamList.append(el("option", { attrs: { value: team } }));
+    }
+  } catch {
+    /* silencieux */
+  }
+}
+
+async function loadStatus() {
+  try {
+    const response = await fetch("/api/status");
+    if (!response.ok) return;
+    state.status = await readJson(response);
+    renderLiveBar();
+  } catch {
+    liveText.textContent = "Serveur injoignable";
+    liveDot.className = "live-dot is-error";
+  }
+}
+
+async function loadChanges() {
+  try {
+    const response = await fetch("/api/changes?limit=60");
+    if (!response.ok) return;
+    state.changes = (await readJson(response)).changes || [];
+    renderChanges();
+  } catch {
+    /* silencieux */
+  }
+}
+
+async function loadMatches(options = {}) {
+  const params = new URLSearchParams();
+  if (state.selectedDay) params.set("date", state.selectedDay);
+  else if (state.initialized) params.set("date", "all");
+  if (state.league) params.set("league", state.league);
+  if (state.query) params.set("q", state.query);
 
   try {
-    const response = await fetch("/api/matches");
+    const response = await fetch(`/api/matches?${params.toString()}`);
     const payload = await readJson(response);
 
     if (!response.ok) {
@@ -555,49 +1186,44 @@ async function boot() {
       list.hidden = true;
       count.textContent = "indisponible";
       detail.replaceChildren(
-        el("p", { className: "placeholder", text: payload.fix || "Lance auto_today.bat." })
+        el("p", { className: "placeholder", text: payload.fix || "Lance un rafraîchissement." })
       );
-      today.textContent = dateFormat.format(new Date());
-      await metaPromise;
       return;
     }
 
     state.matches = payload.matches || [];
-    state.leagues = payload.leagues || [];
-    today.textContent = dateFormat.format(parseDay(payload.date));
-    document.title = `pronostic — ${dateFormat.format(parseDay(payload.date))}`;
-
+    state.dates = payload.dates || [];
+    state.leagues = payload.leagues || state.leagues;
+    if (!state.initialized) {
+      if (!state.selectedDay && payload.date) state.selectedDay = payload.date;
+      state.initialized = true;
+    }
+    renderDates();
+    renderLeagueOptions();
     renderList();
 
-    const params = new URLSearchParams(window.location.search);
-    const wantedHome = params.get("home");
-    const wantedAway = params.get("away");
+    const wanted = new URLSearchParams(window.location.search);
+    if (state.multi) {
+      renderMultiDetail();
+      return;
+    }
+
+    if (options.keepSelection && state.selected >= 0 && state.selected < state.matches.length) {
+      selectMatch(state.selected);
+      return;
+    }
+
     let index = 0;
-    if (wantedHome && wantedAway) {
+    const home = wanted.get("home");
+    const away = wanted.get("away");
+    if (home && away) {
       const found = state.matches.findIndex(
-        (match) => match.home_team === wantedHome && match.away_team === wantedAway
+        (m) => m.home_team === home && m.away_team === away
       );
       if (found >= 0) index = found;
     }
-    if (state.matches.length === 0) {
-      renderDetail(null);
-    } else {
-      selectMatch(index);
-    }
-
-    for (const league of state.leagues) {
-      leagueSelect.append(el("option", { text: league, attrs: { value: league } }));
-    }
-
-    fetch("/api/teams")
-      .then((response) => (response.ok ? readJson(response) : null))
-      .then((data) => {
-        if (!data || !data.teams) return;
-        for (const team of data.teams) {
-          teamList.append(el("option", { attrs: { value: team } }));
-        }
-      })
-      .catch(() => {});
+    if (state.matches.length === 0) renderDetail(null);
+    else selectMatch(index);
   } catch (error) {
     empty.hidden = false;
     empty.textContent = "Serveur injoignable. Relance python web/server.py.";
@@ -605,12 +1231,22 @@ async function boot() {
       el("p", { className: "placeholder", text: `Erreur réseau : ${error.message}` })
     );
   }
+}
 
-  await metaPromise;
+async function poll() {
+  if (state.busy) return;
+  const before = state.status && (state.status.generated_at || state.status.revision);
+  await loadStatus();
+  const after = state.status && (state.status.generated_at || state.status.revision);
+  if (before && after && before !== after) {
+    await loadChanges();
+    await loadMatches({ keepSelection: true });
+    announcer.textContent = "Les pronostics ont été mis à jour automatiquement.";
+  }
 }
 
 /* ------------------------------------------------------------------ */
-/* Navigation clavier dans la liste                                    */
+/* Événements                                                          */
 /* ------------------------------------------------------------------ */
 
 list.addEventListener("click", (event) => {
@@ -630,16 +1266,45 @@ list.addEventListener("keydown", (event) => {
   if (event.key === "Home") next = 0;
   if (event.key === "End") next = state.matches.length - 1;
 
-  const target = list.children[next]?.querySelector("button");
+  const target = list.children[next]?.querySelector("button.match");
   if (target) {
     target.focus();
     selectMatch(next);
   }
 });
 
-/* ------------------------------------------------------------------ */
-/* Fenêtre de simulation                                               */
-/* ------------------------------------------------------------------ */
+dayPicker.addEventListener("change", () => setDay(dayPicker.value));
+document.getElementById("day-prev").addEventListener("click", () => shiftDay(-1));
+document.getElementById("day-next").addEventListener("click", () => shiftDay(1));
+refreshButton.addEventListener("click", manualRefresh);
+toggleSelect.addEventListener("click", toggleSelectMode);
+
+document.getElementById("bulk-compare").addEventListener("click", renderMultiDetail);
+document.getElementById("bulk-clear").addEventListener("click", () => {
+  clearSelection();
+  selectMatch(lastListIndex >= 0 ? lastListIndex : 0);
+});
+
+changesToggle.addEventListener("click", () => {
+  state.showAllChanges = !state.showAllChanges;
+  renderChanges();
+});
+
+let searchTimer = null;
+searchInput.addEventListener("input", () => {
+  window.clearTimeout(searchTimer);
+  searchTimer = window.setTimeout(() => {
+    state.query = searchInput.value.trim();
+    state.selected = -1;
+    loadMatches();
+  }, 250);
+});
+
+leagueFilter.addEventListener("change", () => {
+  state.league = leagueFilter.value;
+  state.selected = -1;
+  loadMatches();
+});
 
 document.getElementById("open-sim").addEventListener("click", () => {
   formError.hidden = true;
@@ -671,7 +1336,6 @@ form.addEventListener("submit", async (event) => {
 
   submitButton.disabled = true;
   submitButton.textContent = "Calcul…";
-
   const params = new URLSearchParams({ home, away });
   if (league) params.set("league", league);
 
@@ -696,7 +1360,7 @@ form.addEventListener("submit", async (event) => {
     dialog.close();
     clearSelection();
     renderDetail(payload, { simulated: true });
-    syncUrl(null);
+    updateUrl(null);
     announcer.textContent = `Match simulé : ${payload.home_team} contre ${payload.away_team}.`;
     detail.focus({ preventScroll: true });
     if (window.matchMedia("(max-width: 920px)").matches) {
@@ -710,5 +1374,24 @@ form.addEventListener("submit", async (event) => {
     submitButton.textContent = "Prédire";
   }
 });
+
+/* ------------------------------------------------------------------ */
+/* Démarrage                                                           */
+/* ------------------------------------------------------------------ */
+
+async function boot() {
+  const params = new URLSearchParams(window.location.search);
+  const dateParam = params.get("date");
+  if (dateParam && dateParam !== "all") state.selectedDay = dateParam;
+  else if (dateParam === "all") state.initialized = true;
+
+  await Promise.all([loadStatus(), loadMeta(), loadChanges()]);
+  await loadMatches();
+  await loadTeams();
+
+  today.textContent = dateFormat.format(new Date());
+  clockTimer = window.setInterval(tickCountdown, 1000);
+  pollTimer = window.setInterval(poll, 60000);
+}
 
 boot();

@@ -8,6 +8,39 @@ from .stats import FormStats, TeamStats
 
 EPS = 1e-6
 
+# Libellés des 27 entrées du vecteur V2, dans l'ordre exact de build_team_features.
+# Ils sont renvoyés avec chaque prédiction pour que l'interface affiche toutes
+# les variables utilisées par le modèle, et leurs valeurs.
+FEATURE_NAMES = [
+    "Biais (constante)",
+    "Attaque — buts marqués / match",
+    "Défense — buts encaissés / match",
+    "Attaque adverse — buts marqués / match",
+    "Défense adverse — buts encaissés / match",
+    "Différence Elo / 400",
+    "Forme — points par match",
+    "Forme adverse — points par match",
+    "Forme — buts marqués / match",
+    "Forme adverse — buts marqués / match",
+    "Forme — buts encaissés / match",
+    "Forme adverse — buts encaissés / match",
+    "Elo / 400",
+    "Elo adverse / 400",
+    "Proxy xG — attaque / défense adverse",
+    "Proxy xG — attaque adverse / défense",
+    "Buts marqués dans le contexte du match",
+    "Buts encaissés dans le contexte du match",
+    "Buts marqués par l'adversaire dans son contexte",
+    "Buts encaissés par l'adversaire dans son contexte",
+    "Points par match",
+    "Points par match (adversaire)",
+    "Différence de buts / match",
+    "Différence de buts / match (adversaire)",
+    "Couverture des données",
+    "Couverture des données (adversaire)",
+    "Taux de buts du championnat",
+]
+
 
 def _n(form: Optional[FormStats]) -> int:
     """Nombre de matchs de forme (minimum 1 pour éviter la division par zéro)."""
