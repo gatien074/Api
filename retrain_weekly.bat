@@ -4,6 +4,9 @@ REM suivi d'une evaluation et de la regeneration des pronostics du jour.
 
 cd /d "%~dp0"
 
+REM Evite les avertissements scikit-learn dans les journaux.
+set PYTHONWARNINGS=ignore
+
 if not exist logs mkdir logs
 
 echo. >> logs\retrain_weekly.log

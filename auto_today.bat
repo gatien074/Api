@@ -4,6 +4,9 @@ REM Lance par l'automatisation OpenCode toutes les 3 heures.
 
 cd /d "%~dp0"
 
+REM Evite les avertissements Python dans les journaux.
+set PYTHONWARNINGS=ignore
+
 if not exist logs mkdir logs
 
 echo. >> logs\predictions_today.log
