@@ -1,0 +1,1002 @@
+{
+  "football": {
+    "AC Milan": {
+      "file": "badges/club-acmilan.png",
+      "source": "espn"
+    },
+    "AEK Athens": {
+      "file": "badges/club-aekathens.png",
+      "source": "espn"
+    },
+    "AFC Bournemouth": {
+      "file": "badges/club-afcbournemouth.png",
+      "source": "espn"
+    },
+    "APOEL": {
+      "file": "badges/club-napoli.png",
+      "source": "espn"
+    },
+    "AS Roma": {
+      "file": "badges/club-asroma.png",
+      "source": "espn"
+    },
+    "AZ": {
+      "file": "badges/club-az.png",
+      "source": "espn"
+    },
+    "AZ Alkmaar": {
+      "file": "badges/club-azalkmaar.png",
+      "source": "espn"
+    },
+    "Aberdeen": {
+      "file": "badges/club-aberdeen.png",
+      "source": "espn"
+    },
+    "Ajax": {
+      "file": "badges/club-ajax.png",
+      "source": "espn"
+    },
+    "Alaves": {
+      "file": "badges/club-alaves.png",
+      "source": "espn"
+    },
+    "Anderlecht": {
+      "file": "badges/club-anderlecht.png",
+      "source": "espn"
+    },
+    "Angers": {
+      "file": "badges/club-angers.png",
+      "source": "espn"
+    },
+    "Ararat-Armenia": {
+      "file": "badges/club-araratarmenia.png",
+      "source": "espn"
+    },
+    "Arsenal": {
+      "file": "badges/club-arsenal.png",
+      "source": "espn"
+    },
+    "Arsenal FC": {
+      "file": "badges/club-arsenal.png",
+      "source": "espn"
+    },
+    "Aston Villa": {
+      "file": "badges/club-astonvilla.png",
+      "source": "espn"
+    },
+    "Atalanta": {
+      "file": "badges/club-atalanta.png",
+      "source": "espn"
+    },
+    "Athletic Bilbao": {
+      "file": "badges/club-athleticclub.png",
+      "source": "espn"
+    },
+    "Atl. Madrid": {
+      "file": "badges/club-realmadrid.png",
+      "source": "espn"
+    },
+    "Atletico Madrid": {
+      "file": "badges/club-atleticomadrid.png",
+      "source": "espn"
+    },
+    "Augsburg": {
+      "file": "badges/club-augsburg.png",
+      "source": "espn"
+    },
+    "Auxerre": {
+      "file": "badges/club-auxerre.png",
+      "source": "espn"
+    },
+    "B. Monchengladbach": {
+      "file": "badges/club-borussiamonchengladbach.png",
+      "source": "espn"
+    },
+    "Barcelona": {
+      "file": "badges/club-barcelona.png",
+      "source": "espn"
+    },
+    "Bayer Leverkusen": {
+      "file": "badges/club-bayerleverkusen.png",
+      "source": "espn"
+    },
+    "Bayern Munich": {
+      "file": "badges/club-bayernmunich.png",
+      "source": "espn"
+    },
+    "Bayern München": {
+      "file": "badges/club-bayernmunich.png",
+      "source": "espn"
+    },
+    "Benfica": {
+      "file": "badges/club-benfica.png",
+      "source": "espn"
+    },
+    "Besiktas": {
+      "file": "badges/club-besiktas.png",
+      "source": "espn"
+    },
+    "Betis": {
+      "file": "badges/club-betis.png",
+      "source": "espn"
+    },
+    "Beşiktaş": {
+      "file": "badges/club-besiktas.png",
+      "source": "espn"
+    },
+    "Bodo/Glimt": {
+      "file": "badges/club-bodoglimt.png",
+      "source": "espn"
+    },
+    "Bodø / Glimt": {
+      "file": "badges/club-bodoglimt.png",
+      "source": "espn"
+    },
+    "Bodø/Glimt": {
+      "file": "badges/club-bodoglimt.png",
+      "source": "espn"
+    },
+    "Bologna": {
+      "file": "badges/club-bologna.png",
+      "source": "espn"
+    },
+    "Borussia Dortmund": {
+      "file": "badges/club-borussiadortmund.png",
+      "source": "espn"
+    },
+    "Borussia M'gladbach": {
+      "file": "badges/club-borussiamonchengladbach.png",
+      "source": "espn"
+    },
+    "Bournemouth": {
+      "file": "badges/club-bournemouth.png",
+      "source": "espn"
+    },
+    "Bournemouth FC": {
+      "file": "badges/club-bournemouth.png",
+      "source": "espn"
+    },
+    "Braga": {
+      "file": "badges/club-braga.png",
+      "source": "espn"
+    },
+    "Brann": {
+      "file": "badges/club-skbrann.png",
+      "source": "espn"
+    },
+    "Bremen": {
+      "file": "badges/club-bremen.png",
+      "source": "espn"
+    },
+    "Brentford": {
+      "file": "badges/club-brentford.png",
+      "source": "espn"
+    },
+    "Brest": {
+      "file": "badges/club-brest.png",
+      "source": "espn"
+    },
+    "Brighton": {
+      "file": "badges/club-brighton.png",
+      "source": "espn"
+    },
+    "Brighton & Hove Albion": {
+      "file": "badges/club-brightonhovealbion.png",
+      "source": "espn"
+    },
+    "Cagliari": {
+      "file": "badges/club-cagliari.png",
+      "source": "espn"
+    },
+    "Celje": {
+      "file": "badges/club-nkcelje.png",
+      "source": "espn"
+    },
+    "Celta Vigo": {
+      "file": "badges/club-celtavigo.png",
+      "source": "espn"
+    },
+    "Celtic": {
+      "file": "badges/club-celtic.png",
+      "source": "espn"
+    },
+    "Chelsea": {
+      "file": "badges/club-chelsea.png",
+      "source": "espn"
+    },
+    "Club Brugge": {
+      "file": "badges/club-clubbrugge.png",
+      "source": "espn"
+    },
+    "Club Brugge KV": {
+      "file": "badges/club-clubbrugge.png",
+      "source": "espn"
+    },
+    "Como": {
+      "file": "badges/club-como.png",
+      "source": "espn"
+    },
+    "Coventry": {
+      "file": "badges/club-coventry.png",
+      "source": "espn"
+    },
+    "Crystal Palace": {
+      "file": "badges/club-crystalpalace.png",
+      "source": "espn"
+    },
+    "D. Zagreb": {
+      "file": "badges/club-dinamozagreb.png",
+      "source": "espn"
+    },
+    "Din. Zagreb": {
+      "file": "badges/club-dinamozagreb.png",
+      "source": "espn"
+    },
+    "Dinamo Zagreb": {
+      "file": "badges/club-dinamozagreb.png",
+      "source": "espn"
+    },
+    "Dortmund": {
+      "file": "badges/club-dortmund.png",
+      "source": "espn"
+    },
+    "Eintracht Frankfurt": {
+      "file": "badges/club-eintrachtfrankfurt.png",
+      "source": "espn"
+    },
+    "Elche": {
+      "file": "badges/club-elche.png",
+      "source": "espn"
+    },
+    "Elfsborg": {
+      "file": "badges/club-elfsborg.png",
+      "source": "espn"
+    },
+    "Elversberg": {
+      "file": "badges/club-elversberg.png",
+      "source": "espn"
+    },
+    "Espanyol": {
+      "file": "badges/club-espanyol.png",
+      "source": "espn"
+    },
+    "Everton": {
+      "file": "badges/club-everton.png",
+      "source": "espn"
+    },
+    "FC Porto": {
+      "file": "badges/club-fcporto.png",
+      "source": "espn"
+    },
+    "FCSB": {
+      "file": "badges/club-fcsb.png",
+      "source": "espn"
+    },
+    "Fenerbahce": {
+      "file": "badges/club-fenerbahce.png",
+      "source": "espn"
+    },
+    "Fenerbahçe": {
+      "file": "badges/club-fenerbahce.png",
+      "source": "espn"
+    },
+    "Ferencvaros": {
+      "file": "badges/club-ferencvaros.png",
+      "source": "espn"
+    },
+    "Ferencváros": {
+      "file": "badges/club-ferencvaros.png",
+      "source": "espn"
+    },
+    "Feyenoord": {
+      "file": "badges/club-feyenoord.png",
+      "source": "espn"
+    },
+    "Fiorentina": {
+      "file": "badges/club-fiorentina.png",
+      "source": "espn"
+    },
+    "Flora": {
+      "file": "badges/club-lor.png",
+      "source": "espn"
+    },
+    "Frankfurt": {
+      "file": "badges/club-frankfurt.png",
+      "source": "espn"
+    },
+    "Fredrikstad": {
+      "file": "badges/club-fredrikstad.png",
+      "source": "espn"
+    },
+    "Freiburg": {
+      "file": "badges/club-freiburg.png",
+      "source": "espn"
+    },
+    "Frosinone": {
+      "file": "badges/club-frosinone.png",
+      "source": "espn"
+    },
+    "Fulham": {
+      "file": "badges/club-fulham.png",
+      "source": "espn"
+    },
+    "G.A. Eagles": {
+      "file": "badges/club-goaheadeagles.png",
+      "source": "espn"
+    },
+    "Galatasaray": {
+      "file": "badges/club-galatasaray.png",
+      "source": "espn"
+    },
+    "Genk": {
+      "file": "badges/club-genk.png",
+      "source": "espn"
+    },
+    "Genoa": {
+      "file": "badges/club-genoa.png",
+      "source": "espn"
+    },
+    "Getafe": {
+      "file": "badges/club-getafe.png",
+      "source": "espn"
+    },
+    "Hamburg": {
+      "file": "badges/club-hamburg.png",
+      "source": "espn"
+    },
+    "Hamburger SV": {
+      "file": "badges/club-hamburgsv.png",
+      "source": "espn"
+    },
+    "Hamrun": {
+      "file": "badges/club-hamrun.png",
+      "source": "espn"
+    },
+    "Hearts": {
+      "file": "badges/club-hearts.png",
+      "source": "espn"
+    },
+    "Hoffenheim": {
+      "file": "badges/club-hoffenheim.png",
+      "source": "espn"
+    },
+    "Hull": {
+      "file": "badges/club-hull.png",
+      "source": "espn"
+    },
+    "Häcken": {
+      "file": "badges/club-bkhacken.png",
+      "source": "espn"
+    },
+    "Inter": {
+      "file": "badges/club-int.png",
+      "source": "espn"
+    },
+    "Inter Milan": {
+      "file": "badges/club-intermilan.png",
+      "source": "espn"
+    },
+    "Ipswich": {
+      "file": "badges/club-ipswich.png",
+      "source": "espn"
+    },
+    "Ipswich Town": {
+      "file": "badges/club-ipswichtown.png",
+      "source": "espn"
+    },
+    "Jagiellonia": {
+      "file": "badges/club-jagiellonia.png",
+      "source": "espn"
+    },
+    "Jagiellonia Białystok": {
+      "file": "badges/club-jagielloniabialystok.png",
+      "source": "espn"
+    },
+    "Juventus": {
+      "file": "badges/club-juventus.png",
+      "source": "espn"
+    },
+    "København": {
+      "file": "badges/club-kbenhavn.png",
+      "source": "espn"
+    },
+    "LASK": {
+      "file": "badges/club-lsk.png",
+      "source": "espn"
+    },
+    "Lazio": {
+      "file": "badges/club-lazio.png",
+      "source": "espn"
+    },
+    "Le Havre": {
+      "file": "badges/club-lehavreac.png",
+      "source": "espn"
+    },
+    "Le Mans": {
+      "file": "badges/club-lemans.png",
+      "source": "espn"
+    },
+    "Lecce": {
+      "file": "badges/club-lecce.png",
+      "source": "espn"
+    },
+    "Lech": {
+      "file": "badges/club-lech.png",
+      "source": "espn"
+    },
+    "Lech Poznan": {
+      "file": "badges/club-lechpoznan.png",
+      "source": "espn"
+    },
+    "Leeds": {
+      "file": "badges/club-leeds.png",
+      "source": "espn"
+    },
+    "Leganes": {
+      "file": "badges/club-lemans.png",
+      "source": "espn"
+    },
+    "Leicester City": {
+      "file": "badges/club-manchestercity.png",
+      "source": "espn"
+    },
+    "Leipzig": {
+      "file": "badges/club-rbleipzig.png",
+      "source": "espn"
+    },
+    "Lens": {
+      "file": "badges/club-lens.png",
+      "source": "espn"
+    },
+    "Levante": {
+      "file": "badges/club-levante.png",
+      "source": "espn"
+    },
+    "Leverkusen": {
+      "file": "badges/club-leverkusen.png",
+      "source": "espn"
+    },
+    "Levski Sofia": {
+      "file": "badges/club-levskisofia.png",
+      "source": "espn"
+    },
+    "Lille": {
+      "file": "badges/club-lille.png",
+      "source": "espn"
+    },
+    "Lillestrom": {
+      "file": "badges/club-lillestrom.png",
+      "source": "espn"
+    },
+    "Liverpool": {
+      "file": "badges/club-liverpool.png",
+      "source": "espn"
+    },
+    "Lorient": {
+      "file": "badges/club-lorient.png",
+      "source": "espn"
+    },
+    "Lyon": {
+      "file": "badges/club-lyon.png",
+      "source": "espn"
+    },
+    "M'gladbach": {
+      "file": "badges/club-gladbach.png",
+      "source": "espn"
+    },
+    "Maccabi TA": {
+      "file": "badges/club-maccabitelaviv.png",
+      "source": "espn"
+    },
+    "Maccabi Tel Aviv": {
+      "file": "badges/club-maccabitelaviv.png",
+      "source": "espn"
+    },
+    "Mainz": {
+      "file": "badges/club-mainz.png",
+      "source": "espn"
+    },
+    "Mainz 05": {
+      "file": "badges/club-mainz.png",
+      "source": "espn"
+    },
+    "Malaga": {
+      "file": "badges/club-malaga.png",
+      "source": "espn"
+    },
+    "Malmo FF": {
+      "file": "badges/club-malmoff.png",
+      "source": "espn"
+    },
+    "Malmö": {
+      "file": "badges/club-malmo.png",
+      "source": "espn"
+    },
+    "Malmö FF": {
+      "file": "badges/club-malmoff.png",
+      "source": "espn"
+    },
+    "Man City": {
+      "file": "badges/club-mancity.png",
+      "source": "espn"
+    },
+    "Man Utd": {
+      "file": "badges/club-manutd.png",
+      "source": "espn"
+    },
+    "Manchester City": {
+      "file": "badges/club-manchestercity.png",
+      "source": "espn"
+    },
+    "Manchester United": {
+      "file": "badges/club-manchesterunited.png",
+      "source": "espn"
+    },
+    "Manchester Utd": {
+      "file": "badges/club-manchesterunited.png",
+      "source": "espn"
+    },
+    "Marseille": {
+      "file": "badges/club-marseille.png",
+      "source": "espn"
+    },
+    "Midtjylland": {
+      "file": "badges/club-midtjylland.png",
+      "source": "espn"
+    },
+    "Mjallby": {
+      "file": "badges/club-mjallby.png",
+      "source": "espn"
+    },
+    "Monaco": {
+      "file": "badges/club-monaco.png",
+      "source": "espn"
+    },
+    "Monza": {
+      "file": "badges/club-monza.png",
+      "source": "espn"
+    },
+    "Napoli": {
+      "file": "badges/club-napoli.png",
+      "source": "espn"
+    },
+    "Newcastle": {
+      "file": "badges/club-newcastle.png",
+      "source": "espn"
+    },
+    "Newcastle United": {
+      "file": "badges/club-newcastleunited.png",
+      "source": "espn"
+    },
+    "Nice": {
+      "file": "badges/club-nice.png",
+      "source": "espn"
+    },
+    "Nijmegen": {
+      "file": "badges/club-necnijmegen.png",
+      "source": "espn"
+    },
+    "Nottingham": {
+      "file": "badges/club-nottinghamforest.png",
+      "source": "espn"
+    },
+    "Nottingham Forest": {
+      "file": "badges/club-nottinghamforest.png",
+      "source": "espn"
+    },
+    "Nottm Forest": {
+      "file": "badges/club-nottmforest.png",
+      "source": "espn"
+    },
+    "OFI Crete": {
+      "file": "badges/club-oficrete.png",
+      "source": "espn"
+    },
+    "Olympiacos Piraeus": {
+      "file": "badges/club-olympiacos.png",
+      "source": "espn"
+    },
+    "Olympiakos": {
+      "file": "badges/club-olympiacos.png",
+      "source": "espn"
+    },
+    "Omonia": {
+      "file": "badges/club-omonia.png",
+      "source": "espn"
+    },
+    "Osasuna": {
+      "file": "badges/club-osasuna.png",
+      "source": "espn"
+    },
+    "PAOK": {
+      "file": "badges/club-paok.png",
+      "source": "espn"
+    },
+    "PSG": {
+      "file": "badges/club-psg.png",
+      "source": "espn"
+    },
+    "PSV": {
+      "file": "badges/club-psv.png",
+      "source": "espn"
+    },
+    "Paderborn": {
+      "file": "badges/club-paderborn.png",
+      "source": "espn"
+    },
+    "Pafos": {
+      "file": "badges/club-pao.png",
+      "source": "espn"
+    },
+    "Panathinaikos": {
+      "file": "badges/club-panathinaikos.png",
+      "source": "espn"
+    },
+    "Paris FC": {
+      "file": "badges/club-parisfc.png",
+      "source": "espn"
+    },
+    "Parma": {
+      "file": "badges/club-parma.png",
+      "source": "espn"
+    },
+    "Plzen": {
+      "file": "badges/club-plz.png",
+      "source": "espn"
+    },
+    "Plzeň": {
+      "file": "badges/club-plz.png",
+      "source": "espn"
+    },
+    "Porto": {
+      "file": "badges/club-fcporto.png",
+      "source": "espn"
+    },
+    "RB Leipzig": {
+      "file": "badges/club-rbleipzig.png",
+      "source": "espn"
+    },
+    "Racing Santander": {
+      "file": "badges/club-racingsantander.png",
+      "source": "espn"
+    },
+    "Rangers": {
+      "file": "badges/club-rangers.png",
+      "source": "espn"
+    },
+    "Rapid Vienna": {
+      "file": "badges/club-rapidvienna.png",
+      "source": "espn"
+    },
+    "Rayo Vallecano": {
+      "file": "badges/club-rayovallecano.png",
+      "source": "espn"
+    },
+    "Real Betis": {
+      "file": "badges/club-realbetis.png",
+      "source": "espn"
+    },
+    "Real Madrid": {
+      "file": "badges/club-realmadrid.png",
+      "source": "espn"
+    },
+    "Real Sociedad": {
+      "file": "badges/club-realsociedad.png",
+      "source": "espn"
+    },
+    "Rennes": {
+      "file": "badges/club-rennes.png",
+      "source": "espn"
+    },
+    "Riga FC": {
+      "file": "badges/club-rafc.png",
+      "source": "espn"
+    },
+    "Roma": {
+      "file": "badges/club-roma.png",
+      "source": "espn"
+    },
+    "Sabah Baku": {
+      "file": "badges/club-sabahfk.png",
+      "source": "espn"
+    },
+    "Sabah FC": {
+      "file": "badges/club-sabahfk.png",
+      "source": "espn"
+    },
+    "Saint-Etienne": {
+      "file": "badges/club-sinttruidense.png",
+      "source": "espn"
+    },
+    "Salzburg": {
+      "file": "badges/club-rbsalzburg.png",
+      "source": "espn"
+    },
+    "Samsunspor": {
+      "file": "badges/club-samsunspor.png",
+      "source": "espn"
+    },
+    "Sassuolo": {
+      "file": "badges/club-sassuolo.png",
+      "source": "espn"
+    },
+    "Schalke": {
+      "file": "badges/club-schalke.png",
+      "source": "espn"
+    },
+    "Sevilla": {
+      "file": "badges/club-sevilla.png",
+      "source": "espn"
+    },
+    "Shakhtar D": {
+      "file": "badges/club-shakhtar.png",
+      "source": "espn"
+    },
+    "Shakhtar Donetsk": {
+      "file": "badges/club-shakhtardonetsk.png",
+      "source": "espn"
+    },
+    "Slavia Prague": {
+      "file": "badges/club-slaviaprague.png",
+      "source": "espn"
+    },
+    "Slovan Bratislava": {
+      "file": "badges/club-slovanbratislava.png",
+      "source": "espn"
+    },
+    "Sparta Prague": {
+      "file": "badges/club-spartaprague.png",
+      "source": "espn"
+    },
+    "Sporting Braga": {
+      "file": "badges/club-sporting.png",
+      "source": "espn"
+    },
+    "Sporting CP": {
+      "file": "badges/club-sportingcp.png",
+      "source": "espn"
+    },
+    "Sporting Lisbon": {
+      "file": "badges/club-sporting.png",
+      "source": "espn"
+    },
+    "St. Truiden": {
+      "file": "badges/club-sinttruidense.png",
+      "source": "espn"
+    },
+    "Strasbourg": {
+      "file": "badges/club-strasbourg.png",
+      "source": "espn"
+    },
+    "Sturm": {
+      "file": "badges/club-str.png",
+      "source": "espn"
+    },
+    "Sturm Graz": {
+      "file": "badges/club-sturmgraz.png",
+      "source": "espn"
+    },
+    "Stuttgart": {
+      "file": "badges/club-stuttgart.png",
+      "source": "espn"
+    },
+    "Sunderland": {
+      "file": "badges/club-sunderland.png",
+      "source": "espn"
+    },
+    "Torino": {
+      "file": "badges/club-torino.png",
+      "source": "espn"
+    },
+    "Torreense": {
+      "file": "badges/club-torreense.png",
+      "source": "espn"
+    },
+    "Tottenham": {
+      "file": "badges/club-tottenhamhotspur.png",
+      "source": "espn"
+    },
+    "Tottenham Hotspur": {
+      "file": "badges/club-tottenhamhotspur.png",
+      "source": "espn"
+    },
+    "Toulouse": {
+      "file": "badges/club-toulouse.png",
+      "source": "espn"
+    },
+    "Trabzonspor": {
+      "file": "badges/club-trabzonspor.png",
+      "source": "espn"
+    },
+    "Troyes": {
+      "file": "badges/club-troyes.png",
+      "source": "espn"
+    },
+    "Twente": {
+      "file": "badges/club-fctwente.png",
+      "source": "espn"
+    },
+    "U. Cluj": {
+      "file": "badges/club-cluj.png",
+      "source": "espn"
+    },
+    "Udinese": {
+      "file": "badges/club-udinese.png",
+      "source": "espn"
+    },
+    "Union Berlin": {
+      "file": "badges/club-unionberlin.png",
+      "source": "espn"
+    },
+    "Union Saint-Gilloise": {
+      "file": "badges/club-unionstgilloise.png",
+      "source": "espn"
+    },
+    "Univ. Craiova": {
+      "file": "badges/club-craiova.png",
+      "source": "espn"
+    },
+    "Utrecht": {
+      "file": "badges/club-fcutrecht.png",
+      "source": "espn"
+    },
+    "Valencia": {
+      "file": "badges/club-valencia.png",
+      "source": "espn"
+    },
+    "Venezia": {
+      "file": "badges/club-venezia.png",
+      "source": "espn"
+    },
+    "Verona": {
+      "file": "badges/club-everton.png",
+      "source": "espn"
+    },
+    "Vestri": {
+      "file": "badges/club-estoril.png",
+      "source": "espn"
+    },
+    "Viking": {
+      "file": "badges/club-vikingfk.png",
+      "source": "espn"
+    },
+    "Viktoria Plzen": {
+      "file": "badges/club-viktoriaplzen.png",
+      "source": "espn"
+    },
+    "Villarreal": {
+      "file": "badges/club-villarreal.png",
+      "source": "espn"
+    },
+    "Werder Bremen": {
+      "file": "badges/club-werderbremen.png",
+      "source": "espn"
+    },
+    "Wolfsburg": {
+      "file": "badges/club-wolfsberger.png",
+      "source": "espn"
+    }
+  },
+  "nba": {
+    "Atlanta Hawks": {
+      "file": "badges/nba-atlantahawks.png",
+      "source": "espn"
+    },
+    "Boston Celtics": {
+      "file": "badges/nba-bostonceltics.png",
+      "source": "espn"
+    },
+    "Brooklyn Nets": {
+      "file": "badges/nba-brooklynnets.png",
+      "source": "espn"
+    },
+    "Charlotte Hornets": {
+      "file": "badges/nba-charlottehornets.png",
+      "source": "espn"
+    },
+    "Chicago Bulls": {
+      "file": "badges/nba-chicagobulls.png",
+      "source": "espn"
+    },
+    "Cleveland Cavaliers": {
+      "file": "badges/nba-clevelandcavaliers.png",
+      "source": "espn"
+    },
+    "Dallas Mavericks": {
+      "file": "badges/nba-dallasmavericks.png",
+      "source": "espn"
+    },
+    "Denver Nuggets": {
+      "file": "badges/nba-denvernuggets.png",
+      "source": "espn"
+    },
+    "Detroit Pistons": {
+      "file": "badges/nba-detroitpistons.png",
+      "source": "espn"
+    },
+    "Golden State Warriors": {
+      "file": "badges/nba-goldenstatewarriors.png",
+      "source": "espn"
+    },
+    "Houston Rockets": {
+      "file": "badges/nba-houstonrockets.png",
+      "source": "espn"
+    },
+    "Indiana Pacers": {
+      "file": "badges/nba-indianapacers.png",
+      "source": "espn"
+    },
+    "LA Clippers": {
+      "file": "badges/nba-laclippers.png",
+      "source": "espn"
+    },
+    "Los Angeles Lakers": {
+      "file": "badges/nba-losangeleslakers.png",
+      "source": "espn"
+    },
+    "Memphis Grizzlies": {
+      "file": "badges/nba-memphisgrizzlies.png",
+      "source": "espn"
+    },
+    "Miami Heat": {
+      "file": "badges/nba-miamiheat.png",
+      "source": "espn"
+    },
+    "Milwaukee Bucks": {
+      "file": "badges/nba-milwaukeebucks.png",
+      "source": "espn"
+    },
+    "Minnesota Timberwolves": {
+      "file": "badges/nba-minnesotatimberwolves.png",
+      "source": "espn"
+    },
+    "New Orleans Pelicans": {
+      "file": "badges/nba-neworleanspelicans.png",
+      "source": "espn"
+    },
+    "New York Knicks": {
+      "file": "badges/nba-newyorkknicks.png",
+      "source": "espn"
+    },
+    "Oklahoma City Thunder": {
+      "file": "badges/nba-oklahomacitythunder.png",
+      "source": "espn"
+    },
+    "Orlando Magic": {
+      "file": "badges/nba-orlandomagic.png",
+      "source": "espn"
+    },
+    "Philadelphia 76ers": {
+      "file": "badges/nba-philadelphia76ers.png",
+      "source": "espn"
+    },
+    "Phoenix Suns": {
+      "file": "badges/nba-phoenixsuns.png",
+      "source": "espn"
+    },
+    "Portland Trail Blazers": {
+      "file": "badges/nba-portlandtrailblazers.png",
+      "source": "espn"
+    },
+    "Sacramento Kings": {
+      "file": "badges/nba-sacramentokings.png",
+      "source": "espn"
+    },
+    "San Antonio Spurs": {
+      "file": "badges/nba-sanantoniospurs.png",
+      "source": "espn"
+    },
+    "Toronto Raptors": {
+      "file": "badges/nba-torontoraptors.png",
+      "source": "espn"
+    },
+    "Utah Jazz": {
+      "file": "badges/nba-utahjazz.png",
+      "source": "espn"
+    },
+    "Washington Wizards": {
+      "file": "badges/nba-washingtonwizards.png",
+      "source": "espn"
+    }
+  }
+}

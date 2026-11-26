@@ -1,0 +1,1597 @@
+{
+  "AC Milan": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Milan"
+  },
+  "AEK Athens": {
+    "code": "GR",
+    "country": "Greece",
+    "source": "manuel"
+  },
+  "AEK Larnaca": {
+    "code": "CY",
+    "country": "Cyprus",
+    "source": "manuel"
+  },
+  "AFC Bournemouth": {
+    "code": "GB",
+    "country": "England",
+    "source": "AFC Bournemouth"
+  },
+  "APOEL": {
+    "code": "CY",
+    "country": "Cyprus",
+    "source": "manuel"
+  },
+  "AS Roma": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "AS Roma"
+  },
+  "AZ": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "AZ"
+  },
+  "AZ Alkmaar": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "manuel"
+  },
+  "Aarhus": {
+    "code": "DK",
+    "country": "Denmark",
+    "source": "manuel"
+  },
+  "Aberdeen": {
+    "code": "GB",
+    "country": "Scotland",
+    "source": "Aberdeen"
+  },
+  "Ajax": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "manuel"
+  },
+  "Alaves": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "manuel"
+  },
+  "Aluminij": {
+    "code": "SI",
+    "country": "Slovenia",
+    "source": "manuel"
+  },
+  "Anderlecht": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "RSC Anderlecht"
+  },
+  "Angers": {
+    "code": "FR",
+    "country": "France",
+    "source": "Angers SCO"
+  },
+  "Ararat-Armenia": {
+    "code": "AM",
+    "country": "Armenia",
+    "source": "manuel"
+  },
+  "Arsenal": {
+    "code": "GB",
+    "country": "England",
+    "source": "Arsenal"
+  },
+  "Arsenal FC": {
+    "code": "GB",
+    "country": "England",
+    "source": "Arsenal"
+  },
+  "Aston Villa": {
+    "code": "GB",
+    "country": "England",
+    "source": "Aston Villa"
+  },
+  "Atalanta": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "manuel"
+  },
+  "Ath Bilbao": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "manuel"
+  },
+  "Athletic Bilbao": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Athletic Club"
+  },
+  "Atl. Madrid": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Real Madrid"
+  },
+  "Atletico Madrid": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Atlético de Madrid"
+  },
+  "Augsburg": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "FC Augsburg"
+  },
+  "Auxerre": {
+    "code": "FR",
+    "country": "France",
+    "source": "AJ Auxerre"
+  },
+  "B. Monchengladbach": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "manuel"
+  },
+  "Barcelona": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "FC Barcelona"
+  },
+  "Basel": {
+    "code": "CH",
+    "country": "Switzerland",
+    "source": "manuel"
+  },
+  "Bayer Leverkusen": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Leverkusen"
+  },
+  "Bayern Munich": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "FC Bayern München"
+  },
+  "Bayern München": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "FC Bayern München"
+  },
+  "Benfica": {
+    "code": "PT",
+    "country": "Portugal",
+    "source": "SL Benfica"
+  },
+  "Besiktas": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Beşiktaş"
+  },
+  "Betis": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "manuel"
+  },
+  "Beşiktaş": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Beşiktaş"
+  },
+  "Bissen": {
+    "code": "LU",
+    "country": "Luxembourg",
+    "source": "manuel"
+  },
+  "Bochum": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "VfL Bochum 1848"
+  },
+  "Bodo/Glimt": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "FK Bodø/Glimt"
+  },
+  "Bodø / Glimt": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "FK Bodø/Glimt"
+  },
+  "Bodø/Glimt": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "FK Bodø/Glimt"
+  },
+  "Bologna": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Bologna"
+  },
+  "Borac Banja Luka": {
+    "code": "BA",
+    "country": "Bosnia and Herzegovina",
+    "source": "manuel"
+  },
+  "Borussia Dortmund": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Borussia Dortmund"
+  },
+  "Borussia M'gladbach": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "manuel"
+  },
+  "Bournemouth": {
+    "code": "GB",
+    "country": "England",
+    "source": "AFC Bournemouth"
+  },
+  "Bournemouth FC": {
+    "code": "GB",
+    "country": "England",
+    "source": "AFC Bournemouth"
+  },
+  "Braga": {
+    "code": "PT",
+    "country": "Portugal",
+    "source": "SC Braga"
+  },
+  "Brann": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "SK Brann"
+  },
+  "Breidablik": {
+    "code": "IS",
+    "country": "Iceland",
+    "source": "manuel"
+  },
+  "Bremen": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "SV Werder Bremen"
+  },
+  "Brentford": {
+    "code": "GB",
+    "country": "England",
+    "source": "Brentford"
+  },
+  "Brest": {
+    "code": "FR",
+    "country": "France",
+    "source": "Stade Brestois 29"
+  },
+  "Brighton": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Brighton & Hove Albion": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Burnley": {
+    "code": "GB",
+    "country": "England",
+    "source": "Burnley"
+  },
+  "CFR": {
+    "code": "RO",
+    "country": "Romania",
+    "source": "manuel"
+  },
+  "CSKA Sofia": {
+    "code": "BG",
+    "country": "Bulgaria",
+    "source": "manuel"
+  },
+  "Cagliari": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Cagliari"
+  },
+  "Celje": {
+    "code": "SI",
+    "country": "Slovenia",
+    "source": "manuel"
+  },
+  "Celta Vigo": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "RC Celta"
+  },
+  "Celtic": {
+    "code": "GB",
+    "country": "Scotland",
+    "source": "Celtic"
+  },
+  "Chelsea": {
+    "code": "GB",
+    "country": "England",
+    "source": "Chelsea"
+  },
+  "Club Brugge": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "Club Brugge"
+  },
+  "Club Brugge KV": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "Club Brugge"
+  },
+  "Como": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Como"
+  },
+  "Coventry": {
+    "code": "GB",
+    "country": "England",
+    "source": "Coventry City"
+  },
+  "Cremonese": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Cremonese"
+  },
+  "Crvena zvezda": {
+    "code": "RS",
+    "country": "Serbia",
+    "source": "manuel"
+  },
+  "Crystal Palace": {
+    "code": "GB",
+    "country": "England",
+    "source": "Crystal Palace"
+  },
+  "D. Zagreb": {
+    "code": "HR",
+    "country": "Croatia",
+    "source": "manuel"
+  },
+  "Dep. A Coruna": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "manuel"
+  },
+  "Derry City": {
+    "code": "IE",
+    "country": "Ireland",
+    "source": "Derry City"
+  },
+  "Din. Zagreb": {
+    "code": "HR",
+    "country": "Croatia",
+    "source": "manuel"
+  },
+  "Dinamo Kiev": {
+    "code": "UA",
+    "country": "Ukraine",
+    "source": "manuel"
+  },
+  "Dinamo Minsk": {
+    "code": "BY",
+    "country": "Belarus",
+    "source": "manuel"
+  },
+  "Dinamo Zagreb": {
+    "code": "HR",
+    "country": "Croatia",
+    "source": "manuel"
+  },
+  "Dortmund": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Borussia Dortmund"
+  },
+  "Drita": {
+    "code": "XK",
+    "country": "XK",
+    "source": "manuel"
+  },
+  "Dyn. Kyiv": {
+    "code": "UA",
+    "country": "Ukraine",
+    "source": "manuel"
+  },
+  "Dynamo Kyiv": {
+    "code": "UA",
+    "country": "Ukraine",
+    "source": "manuel"
+  },
+  "Egnatia": {
+    "code": "AL",
+    "country": "Albania",
+    "source": "manuel"
+  },
+  "Eintracht Frankfurt": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "manuel"
+  },
+  "Elche": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Elche CF"
+  },
+  "Elfsborg": {
+    "code": "SE",
+    "country": "Sweden",
+    "source": "IF Elfsborg"
+  },
+  "Elversberg": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "SV Elversberg"
+  },
+  "Empoli": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Empoli"
+  },
+  "Espanyol": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "RCD Espanyol"
+  },
+  "Everton": {
+    "code": "GB",
+    "country": "England",
+    "source": "Everton"
+  },
+  "FC Copenhagen": {
+    "code": "DK",
+    "country": "Denmark",
+    "source": "manuel"
+  },
+  "FC Koln": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "1. FC Köln"
+  },
+  "FC Porto": {
+    "code": "PT",
+    "country": "Portugal",
+    "source": "FC Porto"
+  },
+  "FCSB": {
+    "code": "RO",
+    "country": "Romania",
+    "source": "FCSB"
+  },
+  "Fenerbahce": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Fenerbahçe"
+  },
+  "Fenerbahçe": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Fenerbahçe"
+  },
+  "Ferencvaros": {
+    "code": "HU",
+    "country": "Hungary",
+    "source": "manuel"
+  },
+  "Ferencváros": {
+    "code": "HU",
+    "country": "Hungary",
+    "source": "manuel"
+  },
+  "Feyenoord": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "Feyenoord"
+  },
+  "Fiorentina": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Fiorentina"
+  },
+  "Flora": {
+    "code": "SR",
+    "country": "Suriname",
+    "source": "manuel"
+  },
+  "Floriana": {
+    "code": "SR",
+    "country": "Suriname",
+    "source": "manuel"
+  },
+  "Frankfurt": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "manuel"
+  },
+  "Fredrikstad": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "Fredrikstad FK"
+  },
+  "Freiburg": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "SC Freiburg"
+  },
+  "Frosinone": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Frosinone"
+  },
+  "Fulham": {
+    "code": "GB",
+    "country": "England",
+    "source": "Fulham"
+  },
+  "G.A. Eagles": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "Go Ahead Eagles"
+  },
+  "Galatasaray": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Galatasaray"
+  },
+  "Genk": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "manuel"
+  },
+  "Genoa": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Genoa"
+  },
+  "Getafe": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Getafe CF"
+  },
+  "Girona": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Girona FC"
+  },
+  "Gornik Zabrze": {
+    "code": "PL",
+    "country": "Poland",
+    "source": "Górnik Zabrze"
+  },
+  "Gyor": {
+    "code": "HU",
+    "country": "Hungary",
+    "source": "manuel"
+  },
+  "H. Beer Sheva": {
+    "code": "IL",
+    "country": "Israel",
+    "source": "manuel"
+  },
+  "Hajduk Split": {
+    "code": "HR",
+    "country": "Croatia",
+    "source": "manuel"
+  },
+  "Hamburg": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Hamburger SV"
+  },
+  "Hamburger SV": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Hamburger SV"
+  },
+  "Hamrun": {
+    "code": "MT",
+    "country": "Malta",
+    "source": "manuel"
+  },
+  "Hearts": {
+    "code": "GB",
+    "country": "Scotland",
+    "source": "Hearts"
+  },
+  "Heidenheim": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Heidenheim"
+  },
+  "Hoffenheim": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "TSG Hoffenheim"
+  },
+  "Holstein Kiel": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Holstein Kiel"
+  },
+  "Hull": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "manuel"
+  },
+  "Häcken": {
+    "code": "SE",
+    "country": "Sweden",
+    "source": "BK Häcken"
+  },
+  "Iberia 1999": {
+    "code": "GE",
+    "country": "Georgia",
+    "source": "manuel"
+  },
+  "Inter": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "manuel"
+  },
+  "Inter Escaldes": {
+    "code": "AD",
+    "country": "Andorra",
+    "source": "manuel"
+  },
+  "Inter Milan": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "manuel"
+  },
+  "Ipswich": {
+    "code": "GB",
+    "country": "England",
+    "source": "Ipswich"
+  },
+  "Ipswich Town": {
+    "code": "GB",
+    "country": "England",
+    "source": "Ipswich"
+  },
+  "Jagiellonia": {
+    "code": "PL",
+    "country": "Poland",
+    "source": "Jagiellonia"
+  },
+  "Jagiellonia Białystok": {
+    "code": "PL",
+    "country": "Poland",
+    "source": "manuel"
+  },
+  "Juventus": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Juventus"
+  },
+  "Kairat Almaty": {
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "source": "manuel"
+  },
+  "Kauno Zalgiris": {
+    "code": "LT",
+    "country": "Lithuania",
+    "source": "manuel"
+  },
+  "Klaksvik": {
+    "code": "FO",
+    "country": "Faroe Islands",
+    "source": "manuel"
+  },
+  "Kryvbas KR": {
+    "code": "UA",
+    "country": "Ukraine",
+    "source": "manuel"
+  },
+  "KuPS": {
+    "code": "FI",
+    "country": "Finland",
+    "source": "manuel"
+  },
+  "Köln": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "1. FC Köln"
+  },
+  "København": {
+    "code": "DK",
+    "country": "Denmark",
+    "source": "manuel"
+  },
+  "LASK": {
+    "code": "AT",
+    "country": "Austria",
+    "source": "LASK"
+  },
+  "Larne": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Las Palmas": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "UD Las Palmas"
+  },
+  "Lazio": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Lazio"
+  },
+  "Le Havre": {
+    "code": "FR",
+    "country": "France",
+    "source": "Havre AC"
+  },
+  "Le Mans": {
+    "code": "FR",
+    "country": "France",
+    "source": "manuel"
+  },
+  "Lecce": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Lecce"
+  },
+  "Lech": {
+    "code": "PL",
+    "country": "Poland",
+    "source": "manuel"
+  },
+  "Lech Poznan": {
+    "code": "PL",
+    "country": "Poland",
+    "source": "Lech Poznań"
+  },
+  "Leeds": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "manuel"
+  },
+  "Leganes": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "CD Leganés"
+  },
+  "Legia": {
+    "code": "PL",
+    "country": "Poland",
+    "source": "manuel"
+  },
+  "Leicester City": {
+    "code": "GB",
+    "country": "England",
+    "source": "Leicester City"
+  },
+  "Leipzig": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "RB Leipzig"
+  },
+  "Lens": {
+    "code": "FR",
+    "country": "France",
+    "source": "RC Lens"
+  },
+  "Levante": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Levante UD"
+  },
+  "Leverkusen": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Leverkusen"
+  },
+  "Levski Sofia": {
+    "code": "BG",
+    "country": "Bulgaria",
+    "source": "manuel"
+  },
+  "Lille": {
+    "code": "FR",
+    "country": "France",
+    "source": "LOSC Lille"
+  },
+  "Lillestrom": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "Lillestrøm SK"
+  },
+  "Lincoln Red Imps": {
+    "code": "GI",
+    "country": "Gibraltar",
+    "source": "manuel"
+  },
+  "Liverpool": {
+    "code": "GB",
+    "country": "England",
+    "source": "Liverpool"
+  },
+  "Lorient": {
+    "code": "FR",
+    "country": "France",
+    "source": "FC Lorient"
+  },
+  "Ludogorets": {
+    "code": "BG",
+    "country": "Bulgaria",
+    "source": "manuel"
+  },
+  "Lugano": {
+    "code": "CH",
+    "country": "Switzerland",
+    "source": "FC Lugano"
+  },
+  "Lyon": {
+    "code": "FR",
+    "country": "France",
+    "source": "manuel"
+  },
+  "M'gladbach": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "M'gladbach"
+  },
+  "ML Vitebsk": {
+    "code": "BY",
+    "country": "Belarus",
+    "source": "manuel"
+  },
+  "Maccabi TA": {
+    "code": "IL",
+    "country": "Israel",
+    "source": "manuel"
+  },
+  "Maccabi Tel Aviv": {
+    "code": "IL",
+    "country": "Israel",
+    "source": "manuel"
+  },
+  "Mainz": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "1. FSV Mainz 05"
+  },
+  "Mainz 05": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "1. FSV Mainz 05"
+  },
+  "Malaga": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Málaga CF"
+  },
+  "Mallorca": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "RCD Mallorca"
+  },
+  "Malmo FF": {
+    "code": "SE",
+    "country": "Sweden",
+    "source": "Malmö FF"
+  },
+  "Malmö": {
+    "code": "SE",
+    "country": "Sweden",
+    "source": "Malmö FF"
+  },
+  "Malmö FF": {
+    "code": "SE",
+    "country": "Sweden",
+    "source": "Malmö FF"
+  },
+  "Man City": {
+    "code": "GB",
+    "country": "England",
+    "source": "Manchester City"
+  },
+  "Man Utd": {
+    "code": "GB",
+    "country": "England",
+    "source": "Man Utd"
+  },
+  "Manchester City": {
+    "code": "GB",
+    "country": "England",
+    "source": "Manchester City"
+  },
+  "Manchester United": {
+    "code": "GB",
+    "country": "England",
+    "source": "Manchester Utd"
+  },
+  "Manchester Utd": {
+    "code": "GB",
+    "country": "England",
+    "source": "Manchester Utd"
+  },
+  "Marseille": {
+    "code": "FR",
+    "country": "France",
+    "source": "manuel"
+  },
+  "Metz": {
+    "code": "FR",
+    "country": "France",
+    "source": "FC Metz"
+  },
+  "Midtjylland": {
+    "code": "DK",
+    "country": "Denmark",
+    "source": "manuel"
+  },
+  "Mjallby": {
+    "code": "SE",
+    "country": "Sweden",
+    "source": "Mjällby AIF"
+  },
+  "Monaco": {
+    "code": "FR",
+    "country": "France",
+    "source": "AS Monaco"
+  },
+  "Montpellier": {
+    "code": "FR",
+    "country": "France",
+    "source": "Montpellier"
+  },
+  "Monza": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Monza"
+  },
+  "Nantes": {
+    "code": "FR",
+    "country": "France",
+    "source": "FC Nantes"
+  },
+  "Napoli": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "SSC Napoli"
+  },
+  "Newcastle": {
+    "code": "GB",
+    "country": "England",
+    "source": "Newcastle Utd"
+  },
+  "Newcastle United": {
+    "code": "GB",
+    "country": "England",
+    "source": "Newcastle Utd"
+  },
+  "Nice": {
+    "code": "FR",
+    "country": "France",
+    "source": "OGC Nice"
+  },
+  "Nijmegen": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "N.E.C. Nijmegen"
+  },
+  "Noah": {
+    "code": "AM",
+    "country": "Armenia",
+    "source": "manuel"
+  },
+  "Nottingham": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "manuel"
+  },
+  "Nottingham Forest": {
+    "code": "GB",
+    "country": "England",
+    "source": "Nott'm Forest"
+  },
+  "Nottm Forest": {
+    "code": "GB",
+    "country": "England",
+    "source": "Nott'm Forest"
+  },
+  "OFI Crete": {
+    "code": "GR",
+    "country": "Greece",
+    "source": "manuel"
+  },
+  "Olympiacos Piraeus": {
+    "code": "GR",
+    "country": "Greece",
+    "source": "manuel"
+  },
+  "Olympiakos": {
+    "code": "GR",
+    "country": "Greece",
+    "source": "manuel"
+  },
+  "Omonia": {
+    "code": "CY",
+    "country": "Cyprus",
+    "source": "manuel"
+  },
+  "Osasuna": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "CA Osasuna"
+  },
+  "Ostrava": {
+    "code": "CZ",
+    "country": "Czechia",
+    "source": "manuel"
+  },
+  "Oviedo": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "R. Oviedo"
+  },
+  "PAOK": {
+    "code": "GR",
+    "country": "Greece",
+    "source": "manuel"
+  },
+  "PSG": {
+    "code": "FR",
+    "country": "France",
+    "source": "manuel"
+  },
+  "PSV": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "manuel"
+  },
+  "Paderborn": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "SC Paderborn 07"
+  },
+  "Pafos": {
+    "code": "CY",
+    "country": "Cyprus",
+    "source": "manuel"
+  },
+  "Panathinaikos": {
+    "code": "GR",
+    "country": "Greece",
+    "source": "manuel"
+  },
+  "Paris FC": {
+    "code": "FR",
+    "country": "France",
+    "source": "Paris FC"
+  },
+  "Parma": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Parma"
+  },
+  "Petrocub": {
+    "code": "MD",
+    "country": "Moldova, Republic of",
+    "source": "manuel"
+  },
+  "Pisa": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Pisa"
+  },
+  "Plzen": {
+    "code": "CZ",
+    "country": "Czechia",
+    "source": "manuel"
+  },
+  "Plzeň": {
+    "code": "CZ",
+    "country": "Czechia",
+    "source": "manuel"
+  },
+  "Porto": {
+    "code": "PT",
+    "country": "Portugal",
+    "source": "FC Porto"
+  },
+  "Qarabag": {
+    "code": "AZ",
+    "country": "Azerbaijan",
+    "source": "manuel"
+  },
+  "Qarabağ": {
+    "code": "AZ",
+    "country": "Azerbaijan",
+    "source": "manuel"
+  },
+  "R. Oviedo": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "R. Oviedo"
+  },
+  "RB Leipzig": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "RB Leipzig"
+  },
+  "RFS": {
+    "code": "LV",
+    "country": "Latvia",
+    "source": "manuel"
+  },
+  "Racing Santander": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "manuel"
+  },
+  "Rangers": {
+    "code": "GB",
+    "country": "Scotland",
+    "source": "Rangers"
+  },
+  "Rapid Vienna": {
+    "code": "AT",
+    "country": "Austria",
+    "source": "manuel"
+  },
+  "Rayo Vallecano": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Rayo Vallecano"
+  },
+  "Real Betis": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Real Betis"
+  },
+  "Real Madrid": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Real Madrid"
+  },
+  "Real Sociedad": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Real Sociedad"
+  },
+  "Real Valladolid": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "R. Valladolid CF"
+  },
+  "Red Imps": {
+    "code": "GI",
+    "country": "Gibraltar",
+    "source": "manuel"
+  },
+  "Red Star": {
+    "code": "FR",
+    "country": "France",
+    "source": "Red Star FC"
+  },
+  "Red Star Belgrade": {
+    "code": "RS",
+    "country": "Serbia",
+    "source": "manuel"
+  },
+  "Reims": {
+    "code": "FR",
+    "country": "France",
+    "source": "Stade de Reims"
+  },
+  "Rennes": {
+    "code": "FR",
+    "country": "France",
+    "source": "Stade Rennais FC"
+  },
+  "Riga FC": {
+    "code": "LV",
+    "country": "Latvia",
+    "source": "manuel"
+  },
+  "Rigas FS": {
+    "code": "LV",
+    "country": "Latvia",
+    "source": "manuel"
+  },
+  "Rijeka": {
+    "code": "HR",
+    "country": "Croatia",
+    "source": "manuel"
+  },
+  "Rodez": {
+    "code": "FR",
+    "country": "France",
+    "source": "Rodez AF"
+  },
+  "Roma": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "AS Roma"
+  },
+  "Royale Union SG": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "manuel"
+  },
+  "Ružomberok": {
+    "code": "SK",
+    "country": "Slovakia",
+    "source": "manuel"
+  },
+  "Sabah Baku": {
+    "code": "AZ",
+    "country": "Azerbaijan",
+    "source": "manuel"
+  },
+  "Sabah FC": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Saint-Etienne": {
+    "code": "FR",
+    "country": "France",
+    "source": "AS Saint-Étienne"
+  },
+  "Salzburg": {
+    "code": "AT",
+    "country": "Austria",
+    "source": "RB Salzburg"
+  },
+  "Samsunspor": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Samsunspor"
+  },
+  "Sassuolo": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Sassuolo"
+  },
+  "Schalke": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "FC Schalke 04"
+  },
+  "Servette": {
+    "code": "CH",
+    "country": "Switzerland",
+    "source": "Servette FC"
+  },
+  "Sevilla": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Sevilla FC"
+  },
+  "Shakhtar D": {
+    "code": "UA",
+    "country": "Ukraine",
+    "source": "manuel"
+  },
+  "Shakhtar Donetsk": {
+    "code": "UA",
+    "country": "Ukraine",
+    "source": "manuel"
+  },
+  "Shamrock Rovers": {
+    "code": "IE",
+    "country": "Ireland",
+    "source": "Shamrock Rovers"
+  },
+  "Shelbourne": {
+    "code": "IE",
+    "country": "Ireland",
+    "source": "Shelbourne"
+  },
+  "Sheriff": {
+    "code": "MD",
+    "country": "Moldova, Republic of",
+    "source": "manuel"
+  },
+  "Sheriff Tiraspol": {
+    "code": "MD",
+    "country": "Moldova, Republic of",
+    "source": "manuel"
+  },
+  "Shkendija": {
+    "code": "MO",
+    "country": "Macao",
+    "source": "dataset"
+  },
+  "Sigma Olomouc": {
+    "code": "CZ",
+    "country": "Czechia",
+    "source": "manuel"
+  },
+  "Slavia Prague": {
+    "code": "CZ",
+    "country": "Czechia",
+    "source": "manuel"
+  },
+  "Slovan": {
+    "code": "SK",
+    "country": "Slovakia",
+    "source": "manuel"
+  },
+  "Slovan Bratislava": {
+    "code": "SK",
+    "country": "Slovakia",
+    "source": "manuel"
+  },
+  "Southampton": {
+    "code": "GB",
+    "country": "England",
+    "source": "Southampton"
+  },
+  "Sparta Prague": {
+    "code": "CZ",
+    "country": "Czechia",
+    "source": "manuel"
+  },
+  "Sporting Braga": {
+    "code": "IE",
+    "country": "Ireland",
+    "source": "dataset"
+  },
+  "Sporting CP": {
+    "code": "PT",
+    "country": "Portugal",
+    "source": "Sporting CP"
+  },
+  "Sporting Lisbon": {
+    "code": "IE",
+    "country": "Ireland",
+    "source": "dataset"
+  },
+  "St Etienne": {
+    "code": "FR",
+    "country": "France",
+    "source": "AS Saint-Étienne"
+  },
+  "St. Pauli": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "FC St. Pauli"
+  },
+  "St. Truiden": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "manuel"
+  },
+  "Strasbourg": {
+    "code": "FR",
+    "country": "France",
+    "source": "Strasbourg"
+  },
+  "Sturm": {
+    "code": "AT",
+    "country": "Austria",
+    "source": "manuel"
+  },
+  "Sturm Graz": {
+    "code": "AT",
+    "country": "Austria",
+    "source": "SK Sturm Graz"
+  },
+  "Stuttgart": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "VfB Stuttgart"
+  },
+  "Sunderland": {
+    "code": "GB",
+    "country": "England",
+    "source": "Sunderland"
+  },
+  "Sutjeska": {
+    "code": "ME",
+    "country": "Montenegro",
+    "source": "manuel"
+  },
+  "TNS": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "manuel"
+  },
+  "TSC": {
+    "code": "RS",
+    "country": "Serbia",
+    "source": "manuel"
+  },
+  "The New Saints": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Thun": {
+    "code": "CH",
+    "country": "Switzerland",
+    "source": "manuel"
+  },
+  "Torino": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Torino"
+  },
+  "Torreense": {
+    "code": "PT",
+    "country": "Portugal",
+    "source": "manuel"
+  },
+  "Tottenham": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Tottenham Hotspur": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Toulouse": {
+    "code": "FR",
+    "country": "France",
+    "source": "Toulouse FC"
+  },
+  "Trabzonspor": {
+    "code": "TR",
+    "country": "Turkey",
+    "source": "Trabzonspor"
+  },
+  "Tre Fiori": {
+    "code": "SM",
+    "country": "San Marino",
+    "source": "manuel"
+  },
+  "Troyes": {
+    "code": "FR",
+    "country": "France",
+    "source": "manuel"
+  },
+  "Twente": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "FC Twente"
+  },
+  "U. Cluj": {
+    "code": "RO",
+    "country": "Romania",
+    "source": "manuel"
+  },
+  "Udinese": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Udinese"
+  },
+  "Union Berlin": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Union Berlin"
+  },
+  "Union Saint-Gilloise": {
+    "code": "BE",
+    "country": "Belgium",
+    "source": "manuel"
+  },
+  "Univ. Craiova": {
+    "code": "RO",
+    "country": "Romania",
+    "source": "Univ. Craiova"
+  },
+  "Utrecht": {
+    "code": "NL",
+    "country": "Netherlands",
+    "source": "FC Utrecht"
+  },
+  "Valencia": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Valencia CF"
+  },
+  "Valladolid": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "R. Valladolid CF"
+  },
+  "Vardar": {
+    "code": "MK",
+    "country": "North Macedonia",
+    "source": "manuel"
+  },
+  "Venezia": {
+    "code": "IT",
+    "country": "Italy",
+    "source": "Venezia"
+  },
+  "Verona": {
+    "code": "GB",
+    "country": "England",
+    "source": "Everton"
+  },
+  "Vestri": {
+    "code": "IS",
+    "country": "Iceland",
+    "source": "manuel"
+  },
+  "Viking": {
+    "code": "NO",
+    "country": "Norway",
+    "source": "Viking FK"
+  },
+  "Vikingur Reykjavik": {
+    "code": "IS",
+    "country": "Iceland",
+    "source": "manuel"
+  },
+  "Viktoria Plzen": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "Viktoria Köln"
+  },
+  "Villarreal": {
+    "code": "ES",
+    "country": "Spain",
+    "source": "Villarreal CF"
+  },
+  "Vojvodina": {
+    "code": "RS",
+    "country": "Serbia",
+    "source": "manuel"
+  },
+  "WAC": {
+    "code": "AT",
+    "country": "Austria",
+    "source": "manuel"
+  },
+  "Werder Bremen": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "SV Werder Bremen"
+  },
+  "West Ham": {
+    "code": "AU",
+    "country": "Australia",
+    "source": "Western United"
+  },
+  "West Ham United": {
+    "code": "AU",
+    "country": "Australia",
+    "source": "Western United"
+  },
+  "Wolfsburg": {
+    "code": "DE",
+    "country": "Germany",
+    "source": "VfL Wolfsburg"
+  },
+  "Wolverhampton Wanderers": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Wolves": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "source": "dataset"
+  },
+  "Young Boys": {
+    "code": "CH",
+    "country": "Switzerland",
+    "source": "BSC Young Boys"
+  },
+  "Zilina": {
+    "code": "SK",
+    "country": "Slovakia",
+    "source": "manuel"
+  },
+  "Zrinjski": {
+    "code": "BA",
+    "country": "Bosnia and Herzegovina",
+    "source": "manuel"
+  }
+}

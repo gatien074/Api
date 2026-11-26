@@ -24,6 +24,8 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 const state = {
   matches: [],
   live: [],
+  nba: [],
+  badges: { football: {}, nba: {} },
   dates: [],
   selectedDay: null,
   selected: -1,
@@ -37,6 +39,7 @@ const state = {
   league: "",
   query: "",
   leagues: [],
+  flags: {},
   initialized: false,
   busy: false,
 };
@@ -73,6 +76,9 @@ const changesToggle = document.getElementById("changes-toggle");
 const liveSection = document.getElementById("live-section");
 const liveList = document.getElementById("live-list");
 const liveCount = document.getElementById("live-count");
+const nbaSection = document.getElementById("nba-section");
+const nbaList = document.getElementById("nba-list");
+const nbaCount = document.getElementById("nba-count");
 
 const dialog = document.getElementById("sim-dialog");
 const form = document.getElementById("sim-form");
@@ -123,6 +129,51 @@ function parseDay(iso) {
 
 function matchId(match) {
   return `${match.date}|${match.home_team}|${match.away_team}`;
+}
+
+/** Blason du club (ou drapeau national en repli), image locale. */
+function badgeNode(team, kind = "football") {
+  const groups = state.badges || {};
+  const info = (groups[kind] || {})[team];
+  if (info && info.file) {
+    return el("img", {
+      className: "badge",
+      attrs: {
+        src: info.file,
+        alt: "",
+        width: "20",
+        height: "20",
+        loading: "lazy",
+        title: team,
+      },
+    });
+  }
+  if (kind === "football") {
+    const country = state.flags[team] || {};
+    const code = String(country.code || "");
+    if (/^[A-Z]{2}$/.test(code)) {
+      return el("img", {
+        className: "flag",
+        attrs: {
+          src: `flags/${code.toLowerCase()}.svg`,
+          alt: "",
+          width: "18",
+          height: "13",
+          loading: "lazy",
+          title: country.country || code,
+        },
+      });
+    }
+  }
+  return null;
+}
+
+function teamNode(team, className = "", kind = "football") {
+  const span = el("span", { className });
+  const badge = badgeNode(team, kind);
+  if (badge) span.append(badge, document.createTextNode(" "));
+  span.append(document.createTextNode(team));
+  return span;
 }
 
 function whenText(iso) {
@@ -187,6 +238,7 @@ function renderLiveBar() {
   if (status.live_count) {
     pieces.push(`${status.live_count} en direct (${whenText(status.live_updated_at)})`);
   }
+  if (status.nba_count) pieces.push(`${status.nba_count} NBA`);
   if (status.generated_at) pieces.push(`données ${relativeText(status.generated_at)}`);
   if (status.last_check_at) pieces.push(`vérifié à ${whenText(status.last_check_at)}`);
   if (status.revision) pieces.push(`révision ${status.revision}`);
@@ -232,6 +284,152 @@ function findLiveFor(match) {
   return state.live.find((live) => liveKey(live) === liveKey(match)) || null;
 }
 
+function nbaStatus(game) {
+  if (game.status === "LIVE") {
+    const q = game.period ? `Q${game.period}` : "";
+    return q + (game.clock ? ` ${game.clock}` : "");
+  }
+  if (game.status === "FINISHED") return "Final";
+  const time = game.start_time ? new Date(game.start_time) : null;
+  return time && !Number.isNaN(time.getTime()) ? timeFormat.format(time) : "À venir";
+}
+
+function renderNbaList() {
+  nbaSection.hidden = state.nba.length === 0;
+  nbaList.replaceChildren();
+  if (state.nba.length === 0) return;
+
+  const live = state.nba.filter((g) => g.status === "LIVE").length;
+  nbaCount.textContent = `· ${state.nba.length}${live ? ` · ${live} en direct` : ""}`;
+
+  for (const game of state.nba) {
+    const card = el("button", {
+      className: "live-card nba-card",
+      attrs: { type: "button", "data-id": game.game_id || "" },
+    });
+    const top = el("span", { className: "live-card-top" });
+    top.append(
+      el("span", { className: "live-tag", text: "NBA" }),
+      el("span", {
+        className: `nba-status ${game.status === "LIVE" ? "is-live" : ""}`,
+        text: nbaStatus(game),
+      })
+    );
+    card.append(top);
+
+    const teams = el("span", { className: "live-teams" });
+    teams.append(
+      teamNode(game.away_team, "", "nba"),
+      el("span", {
+        className: "live-score nba-score",
+        text: ` ${game.away_score} – ${game.home_score} `,
+      }),
+      teamNode(game.home_team, "", "nba")
+    );
+    card.append(teams);
+    card.append(
+      el("span", {
+        className: "match-comp",
+        text: `${shortDateFormat.format(parseDay(game.date))} · ${game.venue || "NBA"}`,
+      })
+    );
+
+    card.addEventListener("click", () => {
+      clearSelection();
+      renderNbaDetail(game);
+      detail.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      announcer.textContent = `Match NBA : ${game.away_team} contre ${game.home_team}.`;
+    });
+    nbaList.append(card);
+  }
+}
+
+function renderNbaDetail(game) {
+  detail.replaceChildren();
+  state.multi = false;
+  state.nbaDetail = game.game_id;
+  for (const item of list.children) {
+    item.querySelector("button.match").setAttribute("aria-current", "false");
+  }
+
+  const head = el("header", { className: "detail-head" });
+  head.append(
+    el("p", { className: "comp", text: `NBA · ${dateFormat.format(parseDay(game.date))}` })
+  );
+  const title = el("h2", { className: "teams", attrs: { id: "detail-title" } });
+  title.append(teamNode(game.away_team, "team away", "nba"));
+  title.append(
+    el("span", { className: "versus", text: "@", attrs: { "aria-hidden": "true" } }),
+    el("span", { className: "sr-only", text: "chez" }),
+    teamNode(game.home_team, "team home", "nba")
+  );
+  head.append(title);
+  head.append(
+    el("p", {
+      className: "live-head",
+    })
+  );
+  const line = head.querySelector(".live-head");
+  line.append(
+    el("span", {
+      className: `live-badge ${game.status === "LIVE" ? "" : "nba-final"}`,
+      text: game.status === "LIVE" ? "EN DIRECT" : game.status === "FINISHED" ? "TERMINÉ" : "À VENIR",
+    }),
+    el("span", { className: "live-detail-score", text: `${game.away_score} – ${game.home_score}` }),
+    el("span", { className: "kickoff mono", text: nbaStatus(game) })
+  );
+  detail.append(head);
+
+  const block = el("section", { className: "block" });
+  block.append(el("h3", { className: "block-title", text: "Évolution par quart-temps" }));
+  const table = el("table", { className: "features-table" });
+  const headRow = el("tr");
+  for (const label of ["Équipe", "Q1", "Q2", "Q3", "Q4", "Total"]) {
+    headRow.append(el("th", { attrs: { scope: "col" }, text: label }));
+  }
+  const thead = el("thead");
+  thead.append(headRow);
+  table.append(thead);
+  const body = el("tbody");
+  for (const [name, scores, total, badgeKind] of [
+    [game.away_team, game.away_linescores || [], game.away_score, "nba"],
+    [game.home_team, game.home_linescores || [], game.home_score, "nba"],
+  ]) {
+    const row = el("tr");
+    const cell = el("td");
+    cell.append(teamNode(name, "", badgeKind));
+    row.append(cell);
+    for (let i = 0; i < 4; i += 1) {
+      row.append(el("td", { className: "mono", text: scores[i] != null ? String(scores[i]) : "–" }));
+    }
+    row.append(el("td", { className: "mono", text: String(total) }));
+    body.append(row);
+  }
+  table.append(body);
+  const wrap = el("div", { className: "table-wrap" });
+  wrap.append(table);
+  block.append(wrap);
+  detail.append(block);
+
+  const info = el("section", { className: "block" });
+  info.append(el("h3", { className: "block-title", text: "Informations" }));
+  const facts = el("div", { className: "facts" });
+  facts.append(
+    fact("Statut", game.status === "LIVE" ? nbaStatus(game) : game.status === "FINISHED" ? "Terminé" : "À venir"),
+    fact("Salle", game.venue || "—"),
+    fact("Bilan extérieur", game.away_record || "—"),
+    fact("Bilan domicile", game.home_record || "—")
+  );
+  info.append(facts);
+  info.append(
+    el("p", {
+      className: "nba-note",
+      text: "Le modèle de pronostic est entraîné sur le football uniquement. Aucune prédiction IA n'est produite pour les matchs NBA : seuls les scores et statistiques en direct sont affichés.",
+    })
+  );
+  detail.append(info);
+}
+
 function renderLiveList() {
   liveSection.hidden = state.live.length === 0;
   liveList.replaceChildren();
@@ -258,9 +456,9 @@ function renderLiveList() {
 
     const teams = el("span", { className: "live-teams" });
     teams.append(
-      el("span", { text: `${match.home_team} ` }),
-      el("span", { className: "live-score", text: `${score[0]} – ${score[1]}` }),
-      el("span", { text: ` ${match.away_team}` })
+      teamNode(match.home_team),
+      el("span", { className: "live-score", text: ` ${score[0]} – ${score[1]}` }),
+      teamNode(match.away_team)
     );
     card.append(teams);
 
@@ -281,6 +479,7 @@ function renderLiveList() {
         item.querySelector("button.match").setAttribute("aria-current", "false");
       }
       renderLiveDetail(match);
+      detail.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
       announcer.textContent = `Match en direct : ${match.home_team} contre ${match.away_team}.`;
     });
     liveList.append(card);
@@ -396,6 +595,7 @@ function liveMetrics(match) {
 function renderLiveDetail(match) {
   detail.replaceChildren();
   state.multi = false;
+  state.nbaDetail = null;
   const live = match.live || {};
   const prematch = live.prematch || {};
   const score = live.score || [0, 0];
@@ -405,10 +605,10 @@ function renderLiveDetail(match) {
 
   const title = el("h2", { className: "teams", attrs: { id: "detail-title" } });
   title.append(
-    el("span", { className: "team home", text: match.home_team }),
+    teamNode(match.home_team, "team home"),
     el("span", { className: "versus", text: "vs", attrs: { "aria-hidden": "true" } }),
     el("span", { className: "sr-only", text: "contre" }),
-    el("span", { className: "team away", text: match.away_team })
+    teamNode(match.away_team, "team away")
   );
   head.append(title);
 
@@ -556,6 +756,7 @@ async function manualRefresh() {
       loadStatus(),
       loadChanges(),
       loadLive(),
+      loadNba(),
       loadMatches({ keepSelection: true }),
     ]);
   } catch (error) {
@@ -688,10 +889,7 @@ function buildMatchRow(match, index) {
   button.append(el("span", { className: "match-comp", text: shortLeague(match.league) }));
 
   const teams = el("span", { className: "match-teams" });
-  teams.append(
-    el("span", { className: "t", text: match.home_team }),
-    el("span", { className: "t", text: match.away_team })
-  );
+  teams.append(teamNode(match.home_team, "t"), teamNode(match.away_team, "t"));
   button.append(teams);
 
   const outcome = el("span", { className: "match-out" });
@@ -927,11 +1125,12 @@ function buildCompareTable(match) {
 
   const head = el("thead");
   const headRow = el("tr");
-  headRow.append(
-    el("th", { attrs: { scope: "col" }, text: "" }),
-    el("th", { attrs: { scope: "col" }, text: match.home_team }),
-    el("th", { attrs: { scope: "col" }, text: match.away_team })
-  );
+  headRow.append(el("th", { attrs: { scope: "col" }, text: "" }));
+  for (const team of [match.home_team, match.away_team]) {
+    const th = el("th", { attrs: { scope: "col" } });
+    th.append(teamNode(team));
+    headRow.append(th);
+  }
   head.append(headRow);
   table.append(head);
 
@@ -1101,6 +1300,7 @@ function buildRevisionPanel(match, events = []) {
 function renderDetail(match, options = {}) {
   detail.replaceChildren();
   state.multi = false;
+  state.nbaDetail = null;
 
   if (!match) {
     detail.append(
@@ -1131,10 +1331,10 @@ function renderDetail(match, options = {}) {
 
   const title = el("h2", { className: "teams", attrs: { id: "detail-title" } });
   title.append(
-    el("span", { className: "team home", text: match.home_team }),
+    teamNode(match.home_team, "team home"),
     el("span", { className: "versus", text: "vs", attrs: { "aria-hidden": "true" } }),
     el("span", { className: "sr-only", text: "contre" }),
-    el("span", { className: "team away", text: match.away_team })
+    teamNode(match.away_team, "team away")
   );
   head.append(title);
 
@@ -1311,8 +1511,14 @@ function renderMultiDetail() {
 
   for (const match of selected) {
     const card = el("div", { className: "multi-card" });
+    const cardTitle = el("h4");
+    cardTitle.append(
+      teamNode(match.home_team),
+      document.createTextNode(" — "),
+      teamNode(match.away_team)
+    );
     card.append(
-      el("h4", { text: `${match.home_team} — ${match.away_team}` }),
+      cardTitle,
       el("span", { className: "comp", text: `${shortLeague(match.league)} · ${match.date || "—"}` })
     );
 
@@ -1385,6 +1591,7 @@ function selectMatch(index, options = {}) {
     button.setAttribute("aria-current", String(Number(button.dataset.index) === index));
   }
 
+  state.nbaDetail = null;
   const match = state.matches[index];
   const live = options.simulated ? null : findLiveFor(match);
   if (live) renderLiveDetail(live);
@@ -1465,6 +1672,44 @@ async function loadMeta() {
     if (response.ok) applyMeta(await readJson(response));
   } catch {
     /* silencieux : la page reste utilisable sans méta */
+  }
+}
+
+async function loadFlags() {
+  try {
+    const response = await fetch("/api/flags");
+    if (!response.ok) return;
+    state.flags = (await readJson(response)).flags || {};
+  } catch {
+    state.flags = {};
+  }
+}
+
+async function loadBadges() {
+  try {
+    const response = await fetch("/api/badges");
+    if (!response.ok) return;
+    state.badges = (await readJson(response)).badges || { football: {}, nba: {} };
+  } catch {
+    /* les drapeaux servent de repli */
+  }
+}
+
+async function loadNba() {
+  try {
+    const response = await fetch("/api/nba");
+    if (!response.ok) return;
+    const payload = await readJson(response);
+    const previous = window.lastNbaAt;
+    state.nba = payload.games || [];
+    window.lastNbaAt = payload.updated_at;
+    renderNbaList();
+    if (state.nbaDetail && previous && previous !== payload.updated_at) {
+      const game = state.nba.find((g) => g.game_id === state.nbaDetail);
+      if (game) renderNbaDetail(game);
+    }
+  } catch {
+    /* silencieux */
   }
 }
 
@@ -1574,7 +1819,7 @@ async function poll() {
     return;
   }
   const before = state.status && (state.status.generated_at || state.status.revision);
-  await loadLive();
+  await Promise.all([loadLive(), loadNba()]);
   const after = state.status && (state.status.generated_at || state.status.revision);
   if (before && after && before !== after) {
     await loadChanges();
@@ -1729,7 +1974,15 @@ async function boot() {
   if (dateParam && dateParam !== "all") state.selectedDay = dateParam;
   else if (dateParam === "all") state.initialized = true;
 
-  await Promise.all([loadStatus(), loadMeta(), loadChanges(), loadLive()]);
+  await Promise.all([
+    loadStatus(),
+    loadMeta(),
+    loadFlags(),
+    loadBadges(),
+    loadChanges(),
+    loadLive(),
+    loadNba(),
+  ]);
   await loadMatches();
   await loadTeams();
 

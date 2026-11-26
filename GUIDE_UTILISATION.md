@@ -8,6 +8,9 @@ navigateur sur `http://127.0.0.1:8000` et reste locale à votre machine.
 
 Elle permet de :
 
+- repérer les équipes avec leur **blason de club** (219 clubs couverts), avec
+  le drapeau national en repli pour les autres, le tout stocké localement dans
+  `web/badges/` et `web/flags/` — aucune clé API ni service en ligne ;
 - parcourir **tous les jours disponibles** (aujourd’hui et les 13 suivants),
   avec un sélecteur de date, des raccourcis « Aujourd’hui / Demain » et un
   filtre par compétition ou par équipe ;
@@ -40,6 +43,21 @@ python web/server.py                        # 60 min, 14 jours
 python web/server.py --refresh-minutes 30   # toutes les 30 minutes
 python web/server.py --days 21              # 3 semaines de matchs
 python web/server.py --no-auto-refresh      # vérification manuelle seulement
+```
+
+### Matchs NBA
+
+Un panneau **NBA** affiche les matchs du jour et des jours suivants : logos des
+franchises, score, quart-temps en cours ou heure de coup d'envoi, salle. Un clic
+ouvre le détail avec l'évolution par quart-temps et les bilans.
+
+La source est le flux public ESPN (sans clé). **Le modèle IA est entraîné sur le
+football uniquement** : aucune prédiction n'est produite pour le basketball,
+l'interface l'indique explicitement. La mise à jour suit le même rythme que le
+direct football (30 s).
+
+```bash
+python -m prediction.live_service --nba   # une vérification NBA ponctuelle
 ```
 
 ### Suivi en direct pendant les matchs
@@ -208,7 +226,10 @@ appIA/
 │   ├── server.py                 # Serveur local (http://127.0.0.1:8000)
 │   ├── index.html
 │   ├── styles.css
-│   └── app.js
+│   ├── app.js
+│   ├── flags/                    # 52 drapeaux SVG (repli)
+│   └── badges/                   # Blasons de clubs + logos NBA
+├── tools/build_badges.py         # Régénère le cache de blasons
 ├── run_predictions.bat           # Script Windows (double-clic)
 ├── auto_today.bat                # Vérification automatique (toutes les 3h)
 ├── retrain_weekly.bat            # Réentraînement hebdomadaire
@@ -221,9 +242,12 @@ appIA/
 ├── prediction/                   # Modules du modèle
 │   ├── live_service.py           # Détection des changements + historique
 │   ├── live_feed.py              # Score, minute, stats et événements en direct
+│   ├── nba_feed.py               # Scores NBA (flux ESPN public)
 │   ├── inplay.py                 # Recalcul des probabilités pendant le match
 │   └── features.py               # 27 variables utilisées par le modèle
 ├── predictions_live.json         # Pronostics multi-jours + révisions
+├── data/team_countries.json      # Pays des 319 équipes du modèle
+├── data/team_badges.json         # Blasons locaux (clubs + NBA)
 ├── data/                         # Données (goal_matches.csv après entraînement)
 └── models/                       # Modèles entraînés
 ```

@@ -31,6 +31,10 @@ from prediction.teams import resolve_team  # noqa: E402
 
 MODEL_PATH = ROOT / "models" / "model.joblib"
 PREDICTIONS_PATH = ROOT / "predictions_today.json"
+FLAGS_PATH = ROOT / "data" / "team_countries.json"
+BADGES_PATH = ROOT / "data" / "team_badges.json"
+_flags_cache = None
+_badges_cache = None
 
 CONTENT_TYPES = {
     ".html": "text/html; charset=utf-8",
@@ -86,6 +90,28 @@ def get_model():
     return _model
 
 
+def flags_map() -> dict:
+    """Association équipe → pays, générée hors ligne et mise en cache."""
+    global _flags_cache
+    if _flags_cache is None:
+        try:
+            _flags_cache = json.loads(FLAGS_PATH.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _flags_cache = {}
+    return _flags_cache
+
+
+def badges_map() -> dict:
+    """Blasons des clubs (et logos NBA), téléchargés une fois dans le projet."""
+    global _badges_cache
+    if _badges_cache is None:
+        try:
+            _badges_cache = json.loads(BADGES_PATH.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _badges_cache = {}
+    return _badges_cache
+
+
 def stamp(minutes: float) -> str:
     return (datetime.now(timezone.utc).astimezone() + timedelta(minutes=minutes)).isoformat(
         timespec="seconds"
@@ -123,7 +149,10 @@ def live_refresh_loop(stop: threading.Event) -> None:
         first = False
         _live_auto["last_run_at"] = live_service.now_iso()
         try:
-            _live_auto["last_report"] = live_service.refresh_live()
+            nba_report = live_service.refresh_nba()
+            report = live_service.refresh_live()
+            report["nba"] = nba_report
+            _live_auto["last_report"] = report
         except Exception as exc:  # noqa: BLE001
             _live_auto["last_report"] = {"ok": False, "error": str(exc)}
 
@@ -208,6 +237,17 @@ class Handler(BaseHTTPRequestHandler):
             return self.api_meta()
         if parsed.path == "/api/teams":
             return self.api_teams()
+        if parsed.path == "/api/flags":
+            return self.send_json({"flags": flags_map()})
+        if parsed.path == "/api/badges":
+            return self.send_json({"badges": badges_map()})
+        if parsed.path == "/api/nba":
+            return self.send_json(
+                {
+                    "games": live_service.nba_games(),
+                    "updated_at": live_service.status().get("nba_updated_at"),
+                }
+            )
         if parsed.path == "/api/predict":
             return self.api_predict(query)
         self.send_json({"error": "Route inconnue."}, 404)
@@ -232,6 +272,7 @@ class Handler(BaseHTTPRequestHandler):
                     "count": store_status["count"],
                     "generated_at": store_status["generated_at"],
                     "live_count": store_status["live_count"],
+                    "nba_count": store_status["nba_count"],
                 },
             },
             200 if model_ready else 503,
@@ -246,6 +287,11 @@ class Handler(BaseHTTPRequestHandler):
             "last_run_at": _auto["last_run_at"],
             "next_run_at": _auto["next_run_at"],
             "last_report": _auto["last_report"],
+        }
+        payload["nba"] = {
+            "count": payload["nba_count"],
+            "updated_at": payload["nba_updated_at"],
+            "error": payload["nba_error"],
         }
         payload["live_refresh"] = {
             "enabled": _live_auto["enabled"],
@@ -263,6 +309,7 @@ class Handler(BaseHTTPRequestHandler):
         _auto["next_run_at"] = stamp(_auto["interval_minutes"])
         try:
             live_report = live_service.refresh_live()
+            live_report["nba"] = live_service.refresh_nba()
             _live_auto["last_run_at"] = live_service.now_iso()
             _live_auto["last_report"] = live_report
         except Exception as exc:  # noqa: BLE001

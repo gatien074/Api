@@ -62,6 +62,94 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.badge,
+.flag {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+  vertical-align: -5px;
+  object-fit: contain;
+  flex: none;
+}
+
+.flag {
+  width: 18px;
+  height: 13px;
+  vertical-align: -2px;
+  border: 1px solid rgba(13, 21, 18, 0.22);
+  border-radius: 1px;
+  object-fit: cover;
+}
+
+.match .flag,
+.chip .flag {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.teams .badge,
+.teams .flag {
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.12em;
+}
+
+.nba-section {
+  background: rgba(27, 77, 255, 0.09);
+  border-color: rgba(91, 123, 255, 0.42);
+}
+
+.nba-card .live-tag {
+  color: var(--accent-on-dark);
+}
+
+.nba-score {
+  color: #eaf0eb;
+}
+
+.nba-status {
+  display: inline-block;
+  min-width: 52px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: #9aa8a1;
+  text-align: right;
+}
+
+.nba-status.is-live {
+  color: var(--accent-on-dark);
+  font-weight: 600;
+}
+
+.nba-line {
+  display: grid;
+  grid-template-columns: 1fr auto repeat(4, 28px);
+  gap: 6px;
+  align-items: center;
+  font-size: 0.78rem;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.nba-line span:not(:first-child) {
+  font-family: var(--font-mono);
+  text-align: center;
+  font-weight: 600;
+}
+
+.nba-line.total {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.nba-note {
+  margin-top: 14px;
+  padding: 10px 12px;
+  font-size: 0.76rem;
+  color: var(--muted);
+  background: #edf1ff;
+  border-left: 3px solid var(--home);
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -1488,6 +1576,16 @@ body.select-mode .match {
   background: #fff0ea;
   border: 1px solid #ffc6b0;
   border-radius: 2px;
+}
+
+.live-badge.nba-final {
+  color: var(--muted);
+  background: var(--paper);
+  border-color: var(--line-strong);
+}
+
+.live-badge.nba-final::before {
+  background: var(--muted);
 }
 
 .live-badge::before {

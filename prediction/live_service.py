@@ -102,6 +102,10 @@ def empty_store() -> Dict[str, Any]:
         "live_updated_at": None,
         "live_check_at": None,
         "live_error": None,
+        "nba": [],
+        "nba_signature": None,
+        "nba_updated_at": None,
+        "nba_error": None,
     }
 
 
@@ -595,6 +599,62 @@ def live_matches() -> List[Dict[str, Any]]:
     return list(load_store().get("live") or [])
 
 
+def refresh_nba(days: int = 2) -> Dict[str, Any]:
+    """Met à jour les matchs NBA (ESPN, sans lien avec le modèle football)."""
+    from prediction import nba_feed
+
+    with _LOCK:
+        store = load_store()
+        checked_at = now_iso()
+        try:
+            games = nba_feed.fetch_nba(days)
+        except Exception as exc:  # noqa: BLE001
+            store["nba_error"] = str(exc)
+            save_store(store, write_today=False)
+            return {"ok": False, "checked_at": checked_at, "error": str(exc), "count": 0}
+
+        signature_payload = [
+            (
+                g.get("game_id"),
+                g.get("status"),
+                g.get("home_score"),
+                g.get("away_score"),
+                g.get("period"),
+                g.get("clock"),
+            )
+            for g in games
+        ]
+        new_signature = hashlib.sha256(
+            json.dumps(signature_payload, sort_keys=True).encode("utf-8")
+        ).hexdigest()[:20]
+
+        if new_signature == store.get("nba_signature") and store.get("nba"):
+            return {
+                "ok": True,
+                "checked_at": checked_at,
+                "changed": False,
+                "count": len(store["nba"]),
+                "reason": "aucun changement NBA",
+            }
+
+        store["nba"] = games
+        store["nba_signature"] = new_signature
+        store["nba_updated_at"] = now_iso()
+        store["nba_error"] = None
+        save_store(store, write_today=False)
+        return {
+            "ok": True,
+            "checked_at": checked_at,
+            "changed": True,
+            "count": len(games),
+            "live": sum(1 for g in games if g.get("status") == "LIVE"),
+        }
+
+
+def nba_games() -> List[Dict[str, Any]]:
+    return list(load_store().get("nba") or [])
+
+
 def status() -> Dict[str, Any]:
     """État local, sans appel réseau ni chargement du modèle."""
     store = load_store()
@@ -615,6 +675,9 @@ def status() -> Dict[str, Any]:
         "live_updated_at": store.get("live_updated_at"),
         "live_check_at": store.get("live_check_at"),
         "live_error": store.get("live_error"),
+        "nba_count": len(store.get("nba") or []),
+        "nba_updated_at": store.get("nba_updated_at"),
+        "nba_error": store.get("nba_error"),
     }
 
 
@@ -679,6 +742,7 @@ def main() -> None:
     parser.add_argument("--once", action="store_true", help="Une seule vérification.")
     parser.add_argument("--status", action="store_true", help="État local sans appel API.")
     parser.add_argument("--live", action="store_true", help="Une vérification des matchs en direct.")
+    parser.add_argument("--nba", action="store_true", help="Une vérification des matchs NBA.")
     parser.add_argument("--loop", action="store_true", help="Vérification périodique.")
     parser.add_argument("--minutes", type=float, default=60, help="Intervalle en minutes (défaut : 60).")
     parser.add_argument("--days", type=int, default=DEFAULT_DAYS, help="Jours à couvrir (défaut : 14).")
@@ -689,6 +753,9 @@ def main() -> None:
         return
     if args.live:
         print(json.dumps(refresh_live(), ensure_ascii=False, indent=2))
+        return
+    if args.nba:
+        print(json.dumps(refresh_nba(), ensure_ascii=False, indent=2))
         return
     if args.loop:
         print(f"Surveillance démarrée : toutes les {args.minutes:g} minutes. Ctrl+C pour arrêter.")
