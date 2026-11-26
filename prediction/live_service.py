@@ -97,6 +97,11 @@ def empty_store() -> Dict[str, Any]:
         "matches": [],
         "history": [],
         "last_report": None,
+        "live": [],
+        "live_signature": None,
+        "live_updated_at": None,
+        "live_check_at": None,
+        "live_error": None,
     }
 
 
@@ -129,12 +134,14 @@ def load_store() -> Dict[str, Any]:
     return store
 
 
-def save_store(store: Dict[str, Any]) -> None:
+def save_store(store: Dict[str, Any], write_today: bool = True) -> None:
     LIVE_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp = LIVE_PATH.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
     os.replace(tmp, LIVE_PATH)
 
+    if not write_today:
+        return
     # Le fichier historique reste valable pour les anciens scripts.
     today = date.today().isoformat()
     todays = [m for m in store["matches"] if m.get("date") == today and not m.get("archived")]
@@ -446,6 +453,148 @@ def refresh(days: int = DEFAULT_DAYS) -> Dict[str, Any]:
         return report
 
 
+def live_signature(fixtures: List[Dict[str, Any]]) -> str:
+    payload = [
+        (
+            str(f.get("fixture_id") or ""),
+            int(f.get("minute") or 0),
+            int(f.get("home_score") or 0),
+            int(f.get("away_score") or 0),
+            str(f.get("status") or ""),
+            len(f.get("events") or []),
+        )
+        for f in fixtures
+    ]
+    raw = json.dumps(payload, sort_keys=True).encode("utf-8")
+    return hashlib.sha256(raw).hexdigest()[:20]
+
+
+def refresh_live() -> Dict[str, Any]:
+    """Met à jour les matchs en direct et leurs probabilités recalculées."""
+    from prediction import inplay, live_feed
+
+    with _LOCK:
+        store = load_store()
+        checked_at = now_iso()
+        try:
+            fixtures = live_feed.fetch_live()
+        except Exception as exc:  # noqa: BLE001
+            store["live_check_at"] = checked_at
+            store["live_error"] = str(exc)
+            save_store(store, write_today=False)
+            return {"ok": False, "checked_at": checked_at, "error": str(exc), "count": 0}
+
+        new_signature = live_signature(fixtures)
+        previous_list = list(store.get("live") or [])
+        previous = {
+            str(p.get("fixture_id") or ""): p for p in previous_list if p.get("fixture_id")
+        }
+        current_ids = {str(f.get("fixture_id") or "") for f in fixtures}
+
+        if new_signature == store.get("live_signature") and previous_list:
+            store["live_check_at"] = checked_at
+            store["live_error"] = None
+            save_store(store, write_today=False)
+            return {
+                "ok": True,
+                "checked_at": checked_at,
+                "changed": False,
+                "count": len(previous_list),
+                "reason": "aucun changement en direct",
+            }
+
+        try:
+            predictions = inplay.build_live_predictions(fixtures, previous)
+        except Exception as exc:  # noqa: BLE001
+            store["live_check_at"] = checked_at
+            store["live_error"] = str(exc)
+            save_store(store, write_today=False)
+            return {"ok": False, "checked_at": checked_at, "error": str(exc), "count": 0}
+
+        events = []
+        for fid, old in previous.items():
+            if fid in current_ids:
+                continue
+            live_old = old.get("live") or {}
+            events.append(
+                {
+                    "at": now_iso(),
+                    "date": old.get("date"),
+                    "home": old.get("home_team"),
+                    "away": old.get("away_team"),
+                    "league": old.get("league"),
+                    "type": "match terminé",
+                    "changes": [
+                        {
+                            "label": "Score final",
+                            "before": "-",
+                            "after": "-".join(str(v) for v in (live_old.get("score") or [])),
+                        }
+                    ],
+                }
+            )
+
+        for prediction in predictions:
+            live = prediction.get("live") or {}
+            fid = str(prediction.get("fixture_id") or "")
+            old = previous.get(fid)
+            if not old:
+                events.append(
+                    {
+                        "at": now_iso(),
+                        "date": prediction.get("date"),
+                        "home": prediction.get("home_team"),
+                        "away": prediction.get("away_team"),
+                        "league": prediction.get("league"),
+                        "type": "entrée en direct",
+                        "changes": [],
+                    }
+                )
+                continue
+            old_live = old.get("live") or {}
+            old_score = old_live.get("score")
+            new_score = live.get("score")
+            if old_score != new_score and new_score:
+                events.append(
+                    {
+                        "at": now_iso(),
+                        "date": prediction.get("date"),
+                        "home": prediction.get("home_team"),
+                        "away": prediction.get("away_team"),
+                        "league": prediction.get("league"),
+                        "type": "but en direct",
+                        "changes": [
+                            {
+                                "label": "Score",
+                                "before": "-".join(str(v) for v in old_score or [0, 0]),
+                                "after": "-".join(str(v) for v in new_score),
+                            }
+                        ],
+                    }
+                )
+
+        store["live"] = predictions
+        store["live_signature"] = new_signature
+        store["live_updated_at"] = now_iso()
+        store["live_check_at"] = checked_at
+        store["live_error"] = None
+        if events:
+            store["history"] = (events + list(store.get("history") or []))[:MAX_HISTORY]
+        save_store(store, write_today=False)
+        return {
+            "ok": True,
+            "checked_at": checked_at,
+            "changed": True,
+            "count": len(predictions),
+            "events": len(events),
+            "live_updated_at": store["live_updated_at"],
+        }
+
+
+def live_matches() -> List[Dict[str, Any]]:
+    return list(load_store().get("live") or [])
+
+
 def status() -> Dict[str, Any]:
     """État local, sans appel réseau ni chargement du modèle."""
     store = load_store()
@@ -462,6 +611,10 @@ def status() -> Dict[str, Any]:
         "window": store.get("window"),
         "last_report": store.get("last_report"),
         "api_configured": bool(api_key()),
+        "live_count": len(store.get("live") or []),
+        "live_updated_at": store.get("live_updated_at"),
+        "live_check_at": store.get("live_check_at"),
+        "live_error": store.get("live_error"),
     }
 
 
@@ -525,6 +678,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Mise à jour automatique des pronostics.")
     parser.add_argument("--once", action="store_true", help="Une seule vérification.")
     parser.add_argument("--status", action="store_true", help="État local sans appel API.")
+    parser.add_argument("--live", action="store_true", help="Une vérification des matchs en direct.")
     parser.add_argument("--loop", action="store_true", help="Vérification périodique.")
     parser.add_argument("--minutes", type=float, default=60, help="Intervalle en minutes (défaut : 60).")
     parser.add_argument("--days", type=int, default=DEFAULT_DAYS, help="Jours à couvrir (défaut : 14).")
@@ -532,6 +686,9 @@ def main() -> None:
 
     if args.status:
         print(json.dumps(status(), ensure_ascii=False, indent=2))
+        return
+    if args.live:
+        print(json.dumps(refresh_live(), ensure_ascii=False, indent=2))
         return
     if args.loop:
         print(f"Surveillance démarrée : toutes les {args.minutes:g} minutes. Ctrl+C pour arrêter.")

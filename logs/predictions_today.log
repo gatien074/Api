@@ -685,3 +685,47 @@ Période : 2026-11-26 → 2026-11-26
 
 Résultats sauvegardés dans predictions_today.json
 [26/11/2026 15:07:26,68] Termine. Resultats : predictions_today.json 
+ 
+================================================== 
+[26/11/2026 18:06:40,61] Debut de la verification automatique 
+================================================== 
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "C:\Users\Gatien\Documents\appIA\prediction\live_service.py", line 554, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Gatien\Documents\appIA\prediction\live_service.py", line 547, in main
+    report = refresh(args.days)
+  File "C:\Users\Gatien\Documents\appIA\prediction\live_service.py", line 342, in refresh
+    save_store(store)
+    ~~~~~~~~~~^^^^^^^
+  File "C:\Users\Gatien\Documents\appIA\prediction\live_service.py", line 136, in save_store
+    os.replace(tmp, LIVE_PATH)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Accès refusé: 'C:\\Users\\Gatien\\Documents\\appIA\\predictions_live.json.tmp' -> 'C:\\Users\\Gatien\\Documents\\appIA\\predictions_live.json'
+[26/11/2026 18:06:46,73] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[26/11/2026 21:06:39,18] Debut de la verification automatique 
+================================================== 
+{
+  "ok": true,
+  "checked_at": "2026-11-26T21:09:03+01:00",
+  "changed": true,
+  "reason": "données ou modèle modifiés",
+  "count": 144,
+  "new_matches": 0,
+  "revised_matches": 144,
+  "generated_at": "2026-11-26T21:09:03+01:00",
+  "revision": 3
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-26T21:09:08+01:00",
+  "changed": true,
+  "count": 11,
+  "events": 1,
+  "live_updated_at": "2026-11-26T21:09:25+01:00"
+}
+[26/11/2026 21:09:26,43] Termine. Resultats : predictions_live.json 

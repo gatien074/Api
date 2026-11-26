@@ -1381,9 +1381,235 @@ body.select-mode .match {
   color: var(--muted);
 }
 
+/* -------------------------
+   Matchs en direct
+   ------------------------- */
+
+.live-section {
+  margin: 18px 8px 4px;
+  padding: 12px 10px;
+  background: rgba(242, 92, 5, 0.08);
+  border: 1px solid rgba(255, 122, 47, 0.35);
+  border-radius: 2px;
+}
+
+.live-list {
+  display: grid;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.live-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 9px 10px;
+  font: inherit;
+  color: #eaf0eb;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.live-card:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.live-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.live-tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #ff9d5c;
+}
+
+.live-minute {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #c3cec7;
+}
+
+.live-teams {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.live-score {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #ff9d5c;
+}
+
+.live-probs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #9aa8a1;
+}
+
+.live-probs b {
+  color: #eaf0eb;
+  font-weight: 600;
+}
+
+.live-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #b3261e;
+  background: #fff0ea;
+  border: 1px solid #ffc6b0;
+  border-radius: 2px;
+}
+
+.live-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f25c05;
+}
+
+.live-detail-score {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.live-compare {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.live-compare > div {
+  padding: 12px 14px;
+  background: var(--surface);
+}
+
+.live-compare span {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+
+.live-compare strong {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+}
+
+.live-compare small {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+}
+
+.delta-pos {
+  color: var(--good);
+}
+
+.delta-neg {
+  color: var(--bad);
+}
+
+.live-metrics {
+  display: grid;
+  gap: 11px;
+}
+
+.live-metric-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.76rem;
+}
+
+.live-metric-head span:last-child {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.live-metric-bar {
+  display: flex;
+  height: 6px;
+  margin-top: 4px;
+  background: var(--line);
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.live-metric-bar i:first-child {
+  background: var(--home);
+}
+
+.live-metric-bar i:last-child {
+  background: var(--away);
+}
+
+.live-events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 0.78rem;
+}
+
+.live-events li {
+  display: flex;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.live-events .minute {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--home);
+  min-width: 32px;
+}
+
 @media (max-width: 920px) {
   .livebar {
     padding: 9px 16px;
+  }
+
+  .live-compare {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .livebar-right {

@@ -23,6 +23,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
 const state = {
   matches: [],
+  live: [],
   dates: [],
   selectedDay: null,
   selected: -1,
@@ -69,6 +70,9 @@ const bulkBar = document.getElementById("bulk-bar");
 const bulkCount = document.getElementById("bulk-count");
 const changesList = document.getElementById("changes-list");
 const changesToggle = document.getElementById("changes-toggle");
+const liveSection = document.getElementById("live-section");
+const liveList = document.getElementById("live-list");
+const liveCount = document.getElementById("live-count");
 
 const dialog = document.getElementById("sim-dialog");
 const form = document.getElementById("sim-form");
@@ -180,6 +184,9 @@ function renderLiveBar() {
   }
 
   const pieces = [];
+  if (status.live_count) {
+    pieces.push(`${status.live_count} en direct (${whenText(status.live_updated_at)})`);
+  }
   if (status.generated_at) pieces.push(`données ${relativeText(status.generated_at)}`);
   if (status.last_check_at) pieces.push(`vérifié à ${whenText(status.last_check_at)}`);
   if (status.revision) pieces.push(`révision ${status.revision}`);
@@ -206,6 +213,327 @@ function tickCountdown() {
   refreshCountdown.textContent = `prochain contrôle dans ${minutes} min`;
 }
 
+/* ------------------------------------------------------------------ */
+/* Matchs en direct                                                    */
+/* ------------------------------------------------------------------ */
+
+function signedDelta(value, before) {
+  if (!Number.isFinite(value) || !Number.isFinite(before)) return "";
+  const delta = (value - before) * 100;
+  if (Math.abs(delta) < 0.05) return "≈ 0 pt";
+  return `${delta > 0 ? "+" : ""}${delta.toFixed(1)} pt`;
+}
+
+function liveKey(match) {
+  return `${match.date}|${match.home_team}|${match.away_team}`;
+}
+
+function findLiveFor(match) {
+  return state.live.find((live) => liveKey(live) === liveKey(match)) || null;
+}
+
+function renderLiveList() {
+  liveSection.hidden = state.live.length === 0;
+  liveList.replaceChildren();
+  if (state.live.length === 0) return;
+
+  liveCount.textContent = `· ${state.live.length}`;
+  for (const match of state.live) {
+    const live = match.live || {};
+    const score = live.score || [0, 0];
+    const card = el("button", {
+      className: "live-card",
+      attrs: { type: "button", "data-id": match.fixture_id || "" },
+    });
+
+    const top = el("span", { className: "live-card-top" });
+    top.append(
+      el("span", { className: "live-tag", text: "● EN DIRECT" }),
+      el("span", {
+        className: "live-minute",
+        text: `${live.minute || 0}' · ${whenText(live.updated_at)}`,
+      })
+    );
+    card.append(top);
+
+    const teams = el("span", { className: "live-teams" });
+    teams.append(
+      el("span", { text: `${match.home_team} ` }),
+      el("span", { className: "live-score", text: `${score[0]} – ${score[1]}` }),
+      el("span", { text: ` ${match.away_team}` })
+    );
+    card.append(teams);
+
+    const probs = el("span", { className: "live-probs" });
+    probs.append(
+      el("span", { text: "1X2 " }),
+      el("b", { text: percent(match.home_win) }),
+      el("span", { text: "/" }),
+      el("b", { text: percent(match.draw) }),
+      el("span", { text: "/" }),
+      el("b", { text: percent(match.away_win) })
+    );
+    card.append(probs);
+
+    card.addEventListener("click", () => {
+      clearSelection();
+      for (const item of list.children) {
+        item.querySelector("button.match").setAttribute("aria-current", "false");
+      }
+      renderLiveDetail(match);
+      announcer.textContent = `Match en direct : ${match.home_team} contre ${match.away_team}.`;
+    });
+    liveList.append(card);
+  }
+}
+
+async function loadLive() {
+  try {
+    const response = await fetch("/api/live");
+    if (!response.ok) return;
+    const payload = await readJson(response);
+    state.live = payload.matches || [];
+    renderLiveList();
+    const before = state.status && (state.status.generated_at || state.status.revision);
+    await loadStatus();
+    const after = state.status && (state.status.generated_at || state.status.revision);
+    const liveChanged = payload.updated_at && payload.updated_at !== window.lastLiveAt;
+    window.lastLiveAt = payload.updated_at;
+
+    if (state.selected >= 0 && !state.multi) {
+      const selected = state.matches[state.selected];
+      const live = selected ? findLiveFor(selected) : null;
+      if (live) renderLiveDetail(live);
+    }
+
+    if (liveChanged && (!before || before === after)) {
+      announcer.textContent = "Scores et statistiques en direct mis à jour.";
+    }
+  } catch {
+    /* silencieux */
+  }
+}
+
+function buildLiveGrid(match) {
+  const grid = (match.live && match.live.score_grid) || [];
+  if (!grid.length) return null;
+  let max = 0;
+  for (const row of grid) for (const value of row) max = Math.max(max, value);
+
+  const wrap = el("div", { className: "grid-wrap" });
+  const table = el("table", { className: "score-grid" });
+  table.append(
+    el("caption", {
+      text: `Probabilité en % du score final. Lignes : buts de ${match.home_team}. Colonnes : buts de ${match.away_team}. Score actuel inclus.`,
+    })
+  );
+  const head = el("thead");
+  const headRow = el("tr");
+  headRow.append(el("th", { attrs: { scope: "col" }, text: "" }));
+  for (let j = 0; j < 6; j += 1) {
+    headRow.append(el("th", { attrs: { scope: "col" }, text: String(j) }));
+  }
+  head.append(headRow);
+  table.append(head);
+
+  const body = el("tbody");
+  grid.forEach((row, i) => {
+    const tr = el("tr");
+    tr.append(el("th", { attrs: { scope: "row" }, text: String(i) }));
+    row.forEach((value, j) => {
+      const ink = pickCellInk(max > 0 ? value / max : 0);
+      const cell = el("td", {
+        text: value.toFixed(1),
+        attrs: { title: `${i} – ${j} : ${value.toFixed(1)} %` },
+      });
+      cell.style.backgroundColor = ink.background;
+      cell.style.color = ink.color;
+      if (i === j) cell.classList.add("draw-cell");
+      tr.append(cell);
+    });
+    body.append(tr);
+  });
+  table.append(body);
+  wrap.append(table);
+  return wrap;
+}
+
+function liveMetrics(match) {
+  const stats = (match.live && match.live.stats) || {};
+  const rows = [
+    ["Possession", "Ball Possession", "%"],
+    ["Tirs", "Shots Total", ""],
+    ["Tirs cadrés", "Shots On Goal", ""],
+    ["Attaques dangereuses", "Dangerous Attacks", ""],
+    ["Corners", "Corners", ""],
+  ];
+  const wrap = el("div", { className: "live-metrics" });
+  for (const [label, key, suffix] of rows) {
+    const values = stats[key];
+    if (!values) continue;
+    const home = Number(values[0]) || 0;
+    const away = Number(values[1]) || 0;
+    const total = home + away || 1;
+    const box = el("div");
+    const head = el("div", { className: "live-metric-head" });
+    head.append(
+      el("span", { text: label }),
+      el("span", {
+        text: `${home.toFixed(0)}${suffix} – ${away.toFixed(0)}${suffix}`,
+      })
+    );
+    const bar = el("div", { className: "live-metric-bar", attrs: { "aria-hidden": "true" } });
+    bar.append(
+      el("i", { style: { width: widthPercent(home / total) } }),
+      el("i", { style: { width: widthPercent(away / total) } })
+    );
+    box.append(head, bar);
+    wrap.append(box);
+  }
+  return wrap;
+}
+
+function renderLiveDetail(match) {
+  detail.replaceChildren();
+  state.multi = false;
+  const live = match.live || {};
+  const prematch = live.prematch || {};
+  const score = live.score || [0, 0];
+
+  const head = el("header", { className: "detail-head" });
+  head.append(el("p", { className: "comp", text: match.league || "Compétition" }));
+
+  const title = el("h2", { className: "teams", attrs: { id: "detail-title" } });
+  title.append(
+    el("span", { className: "team home", text: match.home_team }),
+    el("span", { className: "versus", text: "vs", attrs: { "aria-hidden": "true" } }),
+    el("span", { className: "sr-only", text: "contre" }),
+    el("span", { className: "team away", text: match.away_team })
+  );
+  head.append(title);
+
+  const liveLine = el("p", { className: "live-head" });
+  liveLine.append(
+    el("span", { className: "live-badge", text: live.finished ? "TERMINÉ" : "EN DIRECT" }),
+    el("span", { className: "live-detail-score", text: `${score[0]} – ${score[1]}` }),
+    el("span", {
+      className: "kickoff mono",
+      text: `${live.minute || 0}' · ${live.period || ""} · données ${whenText(live.updated_at)}`,
+    })
+  );
+  head.append(liveLine);
+  detail.append(head);
+
+  /* Probabilités en direct vs avant-match */
+  const block = el("section", { className: "block" });
+  block.append(el("h3", { className: "block-title", text: "Probabilités en direct" }));
+
+  const compare = el("div", { className: "live-compare" });
+  const entries = [
+    ["Victoire domicile", match.home_win, prematch.home_win],
+    ["Match nul", match.draw, prematch.draw],
+    ["Victoire extérieur", match.away_win, prematch.away_win],
+  ];
+  for (const [label, value, before] of entries) {
+    const box = el("div");
+    const delta = signedDelta(value, before);
+    box.append(
+      el("span", { text: label }),
+      el("strong", { text: percent(value) }),
+      el("small", {
+        className: delta.startsWith("+") ? "delta-pos" : delta.startsWith("-") ? "delta-neg" : "",
+        text: `${delta} vs avant-match`,
+      })
+    );
+    compare.append(box);
+  }
+  block.append(compare);
+
+  const stack = el("div", {
+    className: "stack",
+    attrs: { role: "img", "aria-label": `Probabilités en direct : ${percent(match.home_win)}, ${percent(match.draw)}, ${percent(match.away_win)}` },
+    style: { marginTop: "14px" },
+  });
+  stack.append(
+    el("i", { className: "seg-home", style: { width: widthPercent(match.home_win) } }),
+    el("i", { className: "seg-draw", style: { width: widthPercent(match.draw) } }),
+    el("i", { className: "seg-away", style: { width: widthPercent(match.away_win) } })
+  );
+  block.append(stack);
+  detail.append(block);
+
+  /* Lecture en direct */
+  const factsBlock = el("section", { className: "block" });
+  factsBlock.append(el("h3", { className: "block-title", text: "Lecture en direct" }));
+  const facts = el("div", { className: "facts" });
+  const goals = live.goals_remaining || [0, 0];
+  const projected = live.projected_score || [0, 0];
+  facts.append(
+    fact("Score projeté", `${projected[0].toFixed(2)} – ${projected[1].toFixed(2)}`),
+    fact("Buts restants attendus", `${goals[0].toFixed(2)} – ${goals[1].toFixed(2)}`),
+    fact("Résultat prédit", outcomeLabel(match)),
+    confidenceFact(match)
+  );
+  factsBlock.append(facts);
+  factsBlock.append(
+    el("p", {
+      className: "guidance",
+      text: "Calcul en direct : buts attendus avant coup d’envoi ramenés au temps restant, ajustés par les tirs et attaques dangereuses observés, puis score actuel intégré. Ce n’est pas un modèle entraîné sur du live.",
+    })
+  );
+  detail.append(factsBlock);
+
+  /* Statistiques du match */
+  const statsBlock = el("section", { className: "block" });
+  statsBlock.append(el("h3", { className: "block-title", text: "Statistiques du match" }));
+  statsBlock.append(liveMetrics(match));
+  detail.append(statsBlock);
+
+  /* Grille des scores finaux */
+  const grid = buildLiveGrid(match);
+  if (grid) {
+    const gridBlock = el("section", { className: "block" });
+    gridBlock.append(el("h3", { className: "block-title", text: "Probabilité du score final" }));
+    gridBlock.append(grid);
+    detail.append(gridBlock);
+  }
+
+  /* Événements */
+  const events = live.events || [];
+  if (events.length) {
+    const eventsBlock = el("section", { className: "block" });
+    eventsBlock.append(el("h3", { className: "block-title", text: "Faits de match" }));
+    const ul = el("ul", { className: "live-events" });
+    for (const event of events) {
+      const li = el("li");
+      li.append(
+        el("span", { className: "minute", text: `${event.minute ?? "–"}'` }),
+        el("span", {
+          text: `${event.type || "ÉVÉNEMENT"}${event.player ? ` · ${event.player}` : ""}${event.team ? ` (${event.team === "home" ? match.home_team : match.away_team})` : ""}${event.score ? ` · ${event.score}` : ""}`,
+        })
+      );
+      ul.append(li);
+    }
+    eventsBlock.append(ul);
+    detail.append(eventsBlock);
+  }
+
+  /* Retour au pronostic d'avant-match */
+  const backBlock = el("section", { className: "block" });
+  const back = el("button", {
+    className: "btn btn-inline",
+    attrs: { type: "button" },
+    text: "Voir le pronostic avant coup d’envoi",
+  });
+  back.addEventListener("click", () => {
+    const index = state.matches.findIndex((m) => liveKey(m) === liveKey(match));
+    if (index >= 0) selectMatch(index);
+    else renderDetail(match);
+  });
+  backBlock.append(back);
+  detail.append(backBlock);
+}
+
 async function manualRefresh() {
   if (state.busy) return;
   state.busy = true;
@@ -224,7 +552,12 @@ async function manualRefresh() {
     } else {
       announcer.textContent = "Aucun changement détecté.";
     }
-    await Promise.all([loadStatus(), loadChanges(), loadMatches({ keepSelection: true })]);
+    await Promise.all([
+      loadStatus(),
+      loadChanges(),
+      loadLive(),
+      loadMatches({ keepSelection: true }),
+    ]);
   } catch (error) {
     liveText.textContent = `Serveur injoignable : ${error.message}`;
   } finally {
@@ -1053,7 +1386,9 @@ function selectMatch(index, options = {}) {
   }
 
   const match = state.matches[index];
-  renderDetail(match, options);
+  const live = options.simulated ? null : findLiveFor(match);
+  if (live) renderLiveDetail(live);
+  else renderDetail(match, options);
   updateUrl(options.simulated ? null : match);
   announcer.textContent = `Match sélectionné : ${match.home_team} contre ${match.away_team}.`;
 
@@ -1234,15 +1569,24 @@ async function loadMatches(options = {}) {
 }
 
 async function poll() {
-  if (state.busy) return;
+  if (state.busy) {
+    schedulePoll();
+    return;
+  }
   const before = state.status && (state.status.generated_at || state.status.revision);
-  await loadStatus();
+  await loadLive();
   const after = state.status && (state.status.generated_at || state.status.revision);
   if (before && after && before !== after) {
     await loadChanges();
     await loadMatches({ keepSelection: true });
     announcer.textContent = "Les pronostics ont été mis à jour automatiquement.";
   }
+  schedulePoll();
+}
+
+function schedulePoll() {
+  window.clearTimeout(pollTimer);
+  pollTimer = window.setTimeout(poll, state.live.length > 0 ? 15000 : 60000);
 }
 
 /* ------------------------------------------------------------------ */
@@ -1385,13 +1729,13 @@ async function boot() {
   if (dateParam && dateParam !== "all") state.selectedDay = dateParam;
   else if (dateParam === "all") state.initialized = true;
 
-  await Promise.all([loadStatus(), loadMeta(), loadChanges()]);
+  await Promise.all([loadStatus(), loadMeta(), loadChanges(), loadLive()]);
   await loadMatches();
   await loadTeams();
 
   today.textContent = dateFormat.format(new Date());
   clockTimer = window.setInterval(tickCountdown, 1000);
-  pollTimer = window.setInterval(poll, 60000);
+  schedulePoll();
 }
 
 boot();

@@ -42,6 +42,31 @@ python web/server.py --days 21              # 3 semaines de matchs
 python web/server.py --no-auto-refresh      # vérification manuelle seulement
 ```
 
+### Suivi en direct pendant les matchs
+
+En plus du rythme horaire, le serveur interroge séparément les matchs **en cours**
+toutes les **30 secondes** : score, minute, possession, tirs, attaques
+dangereuses, corners et événements (buts, cartons). Le score est synchronisé avec
+le dernier but connu quand le champ du calendrier prend du retard.
+
+Le panneau **En direct** du rail affiche toutes les affiches en cours avec leur
+score et leurs probabilités recalculées. Un clic ouvre le détail : probabilités
+en direct comparées à l'avant-match, score projeté, buts restants attendus,
+statistiques du match, grille du score final et liste des événements.
+
+Méthode (transparente) : les buts attendus d'avant-coup d'envoi sont ramenés au
+temps restant, ajustés prudemment par les tirs / attaques dangereuses / possession
+observés, puis le score actuel est intégré. Ce n'est **pas** un modèle entraîné sur
+du live : c'est une mise à jour simple, explicitement signalée comme telle dans
+l'interface. Les compétitions suivies sont les 7 configurées ; les matchs en direct
+d'autres championnats ne sont pas affichés.
+
+```bash
+python web/server.py --live-seconds 15      # toutes les 15 secondes
+python web/server.py --no-live-refresh      # désactive le suivi en direct
+python -m prediction.live_service --live    # une vérification ponctuelle
+```
+
 Pour vérifier qu'il répond : `http://127.0.0.1:8000/health` renvoie l'état du
 modèle et le nombre de pronostics disponibles. `http://127.0.0.1:8000/api/status`
 donne les détails de la mise à jour automatique.
@@ -195,6 +220,8 @@ appIA/
 ├── diagnose_api.py               # Diagnostic API
 ├── prediction/                   # Modules du modèle
 │   ├── live_service.py           # Détection des changements + historique
+│   ├── live_feed.py              # Score, minute, stats et événements en direct
+│   ├── inplay.py                 # Recalcul des probabilités pendant le match
 │   └── features.py               # 27 variables utilisées par le modèle
 ├── predictions_live.json         # Pronostics multi-jours + révisions
 ├── data/                         # Données (goal_matches.csv après entraînement)

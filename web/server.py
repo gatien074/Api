@@ -60,6 +60,12 @@ _auto = {
     "next_run_at": None,
     "last_report": None,
 }
+_live_auto = {
+    "enabled": True,
+    "interval_seconds": 30,
+    "last_run_at": None,
+    "last_report": None,
+}
 
 
 def get_model():
@@ -105,6 +111,21 @@ def auto_refresh_loop(stop: threading.Event) -> None:
         except Exception as exc:  # noqa: BLE001
             _auto["last_report"] = {"ok": False, "error": str(exc)}
         _auto["next_run_at"] = stamp(interval)
+
+
+def live_refresh_loop(stop: threading.Event) -> None:
+    """Boucle rapide : score, minute, statistiques et événements en direct."""
+    interval = max(5, _live_auto["interval_seconds"])
+    first = True
+    while True:
+        if not first and stop.wait(interval):
+            break
+        first = False
+        _live_auto["last_run_at"] = live_service.now_iso()
+        try:
+            _live_auto["last_report"] = live_service.refresh_live()
+        except Exception as exc:  # noqa: BLE001
+            _live_auto["last_report"] = {"ok": False, "error": str(exc)}
 
 
 class Server(ThreadingHTTPServer):
@@ -163,6 +184,13 @@ class Handler(BaseHTTPRequestHandler):
             return self.api_matches(query)
         if parsed.path == "/api/dates":
             return self.send_json({"dates": live_service.dates()})
+        if parsed.path == "/api/live":
+            return self.send_json(
+                {
+                    "matches": live_service.live_matches(),
+                    "updated_at": live_service.status().get("live_updated_at"),
+                }
+            )
         if parsed.path == "/api/status":
             return self.api_status()
         if parsed.path == "/api/changes":
@@ -203,6 +231,7 @@ class Handler(BaseHTTPRequestHandler):
                     "date": default_day_for(store_status["dates"]),
                     "count": store_status["count"],
                     "generated_at": store_status["generated_at"],
+                    "live_count": store_status["live_count"],
                 },
             },
             200 if model_ready else 503,
@@ -218,6 +247,12 @@ class Handler(BaseHTTPRequestHandler):
             "next_run_at": _auto["next_run_at"],
             "last_report": _auto["last_report"],
         }
+        payload["live_refresh"] = {
+            "enabled": _live_auto["enabled"],
+            "interval_seconds": _live_auto["interval_seconds"],
+            "last_run_at": _live_auto["last_run_at"],
+            "last_report": _live_auto["last_report"],
+        }
         self.send_json(payload)
 
     def api_refresh(self) -> None:
@@ -226,6 +261,13 @@ class Handler(BaseHTTPRequestHandler):
         _auto["last_run_at"] = live_service.now_iso()
         _auto["last_report"] = report
         _auto["next_run_at"] = stamp(_auto["interval_minutes"])
+        try:
+            live_report = live_service.refresh_live()
+            _live_auto["last_run_at"] = live_service.now_iso()
+            _live_auto["last_report"] = live_report
+        except Exception as exc:  # noqa: BLE001
+            _live_auto["last_report"] = {"ok": False, "error": str(exc)}
+        report["live"] = _live_auto["last_report"]
         self.send_json(report, 200 if report.get("ok") else 502)
 
     def api_matches(self, query: dict) -> None:
@@ -436,6 +478,17 @@ def main() -> None:
         action="store_true",
         help="Désactive la vérification automatique (rafraîchissement manuel uniquement).",
     )
+    parser.add_argument(
+        "--live-seconds",
+        type=float,
+        default=30,
+        help="Intervalle de mise à jour des matchs en direct (défaut : 30 s).",
+    )
+    parser.add_argument(
+        "--no-live-refresh",
+        action="store_true",
+        help="Désactive la mise à jour en direct.",
+    )
     args = parser.parse_args()
 
     try:
@@ -448,19 +501,25 @@ def main() -> None:
     _auto["enabled"] = not args.no_auto_refresh
     _auto["interval_minutes"] = max(1, args.refresh_minutes)
     _auto["days"] = max(0, args.days)
+    _live_auto["enabled"] = not args.no_live_refresh
+    _live_auto["interval_seconds"] = max(5, args.live_seconds)
     stop = threading.Event()
-    worker = None
     if _auto["enabled"]:
-        worker = threading.Thread(
+        threading.Thread(
             target=auto_refresh_loop, args=(stop,), daemon=True, name="auto-refresh"
-        )
-        worker.start()
+        ).start()
+    if _live_auto["enabled"]:
+        threading.Thread(
+            target=live_refresh_loop, args=(stop,), daemon=True, name="live-refresh"
+        ).start()
 
     print(f"Interface prête : http://{args.host}:{args.port}")
     if _auto["enabled"]:
         print(f"Vérification automatique toutes les {args.refresh_minutes:g} min.")
     else:
         print("Vérification automatique désactivée.")
+    if _live_auto["enabled"]:
+        print(f"Matchs en direct : mise à jour toutes les {_live_auto['interval_seconds']:g} s.")
     print("Ctrl+C pour arrêter.")
     try:
         server.serve_forever()
