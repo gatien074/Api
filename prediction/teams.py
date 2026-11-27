@@ -94,4 +94,15 @@ def resolve_team(name: str, available_teams: list) -> str:
     for team in available_teams:
         if _comparison_key(team) in candidate_keys:
             return team
+
+    # L'éclaireur a découvert des noms et alias depuis les sources publiques :
+    # un club jamais vu peut ainsi être reconnu sans modifier ce fichier.
+    try:
+        from .data_scout import resolve as scout_resolve
+
+        resolved = scout_resolve(raw_name, available_teams)
+        if resolved:
+            return resolved
+    except Exception:  # noqa: BLE001 - annuaire absent ou illisible
+        pass
     return raw_name

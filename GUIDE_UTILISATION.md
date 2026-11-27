@@ -8,6 +8,8 @@ navigateur sur `http://127.0.0.1:8000` et reste locale à votre machine.
 
 Elle permet de :
 
+- choisir l'onglet **Football** ou **NBA** : les deux listes sont totalement
+  séparées, chacune avec ses propres matchs et son détail ;
 - repérer les équipes avec leur **blason de club** (219 clubs couverts), avec
   le drapeau national en repli pour les autres, le tout stocké localement dans
   `web/badges/` et `web/flags/` — aucune clé API ni service en ligne ;
@@ -45,20 +47,59 @@ python web/server.py --days 21              # 3 semaines de matchs
 python web/server.py --no-auto-refresh      # vérification manuelle seulement
 ```
 
+### Éclaireur de données (l'IA cherche toute seule)
+
+Le serveur lance toutes les **15 minutes** un module autonome
+`prediction/data_scout.py` qui :
+
+- **découvre** les compétitions et les équipes depuis la GOAL API (quand elle
+  répond) et les flux publics ESPN (football + NBA), avec repli automatique ;
+- **reconnaît** les noms d'équipes jamais vus par correspondance approximative
+  dans cet annuaire, relié aux 319 noms du modèle — un club promu ou une
+  nouvelle appellation (« Paris Saint Germain » → PSG) est résolu sans modifier
+  le code ;
+- **apprend** des résultats récents : Elo, forme et moyennes sont mis à jour
+  incrémentalement et appliqués aux pronostics **sans attendre le
+  réentraînement hebdomadaire** ;
+- **enrichit** les blasons/drapeaux des équipes découvertes.
+
+Son état s'affiche dans la bande du haut (équipes découvertes, résultats appris)
+et via `http://127.0.0.1:8000/api/scout`.
+
+```bash
+python -m prediction.data_scout --run     # découverte + apprentissage immédiats
+python -m prediction.data_scout --status
+python web/server.py --scout-minutes 30 --no-scout  # réglage / désactivation
+```
+
 ### Matchs NBA
 
 Un panneau **NBA** affiche les matchs du jour et des jours suivants : logos des
 franchises, score, quart-temps en cours ou heure de coup d'envoi, salle. Un clic
 ouvre le détail avec l'évolution par quart-temps et les bilans.
 
-La source est le flux public ESPN (sans clé). **Le modèle IA est entraîné sur le
-football uniquement** : aucune prédiction n'est produite pour le basketball,
-l'interface l'indique explicitement. La mise à jour suit le même rythme que le
-direct football (30 s).
+Chaque match NBA dispose aussi d'un **pronostic** : score projeté, vainqueur,
+écart, total de points, probabilités de victoire et confiance. Pour un match en
+cours, la projection est réactualisée avec le score et le temps restant.
+
+Ce pronostic vient d'un **modèle distinct**, entraîné sur 3 692 résultats NBA
+(2023-2025) avec une validation chronologique : les statistiques des équipes,
+la forme, le repos, le domicile/extérieur et un Elo. Il est mesuré sur les
+matchs les plus récents jamais vus à l'entraînement.
 
 ```bash
-python -m prediction.live_service --nba   # une vérification NBA ponctuelle
+python -m prediction.nba_model --train                  # réentraînement
+python -m prediction.nba_model --predict "Boston Celtics" "New York Knicks"
+python -m prediction.live_service --nba                 # vérification ponctuelle
 ```
+
+Les matchs de football terminés **disparaissent automatiquement** du panneau
+« En direct » dès que l'API ne les marque plus comme en cours ; le créneau est
+repris par les matchs réellement en cours, et la boucle tourne en continu
+(30 s côté serveur, 15 s côté navigateur quand il y a du direct). Si le flux
+API tombe, une entrée non actualisée depuis plus de 5 minutes est retirée
+plutôt que d'afficher un score figé ; le score final connu reste dans
+l'historique et sur la fiche du match.
 
 ### Suivi en direct pendant les matchs
 
@@ -243,6 +284,8 @@ appIA/
 │   ├── live_service.py           # Détection des changements + historique
 │   ├── live_feed.py              # Score, minute, stats et événements en direct
 │   ├── nba_feed.py               # Scores NBA (flux ESPN public)
+│   ├── data_scout.py             # Découverte + apprentissage autonomes
+│   ├── nba_model.py              # Modèle de pronostic NBA
 │   ├── inplay.py                 # Recalcul des probabilités pendant le match
 │   └── features.py               # 27 variables utilisées par le modèle
 ├── predictions_live.json         # Pronostics multi-jours + révisions

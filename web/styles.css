@@ -1092,6 +1092,42 @@ body {
   gap: 10px;
 }
 
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin-top: 14px;
+  padding: 3px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+}
+
+.tab {
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 8px;
+  color: #9aa8a1;
+  background: transparent;
+  border: 0;
+  border-radius: 2px;
+}
+
+.tab:hover {
+  color: #eaf0eb;
+}
+
+.tab[aria-pressed="true"] {
+  color: #0d1512;
+  background: #eaf0eb;
+}
+
+.tab:focus-visible {
+  outline-color: var(--accent-on-dark);
+}
+
 .day-nav {
   display: grid;
   grid-template-columns: 30px minmax(0, 1fr) 30px;

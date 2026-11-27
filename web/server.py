@@ -70,6 +70,12 @@ _live_auto = {
     "last_run_at": None,
     "last_report": None,
 }
+_scout_auto = {
+    "enabled": True,
+    "interval_minutes": 15,
+    "last_run_at": None,
+    "last_report": None,
+}
 
 
 def get_model():
@@ -87,6 +93,12 @@ def get_model():
                 "Modèle introuvable. Lance d'abord : python train_goal.py --seasons auto"
             )
         _model = FootballModel.load(str(MODEL_PATH))
+    try:
+        from prediction import data_scout
+
+        data_scout.apply_overlay(_model)
+    except Exception:  # noqa: BLE001 - l'apprentissage reste optionnel
+        pass
     return _model
 
 
@@ -155,6 +167,23 @@ def live_refresh_loop(stop: threading.Event) -> None:
             _live_auto["last_report"] = report
         except Exception as exc:  # noqa: BLE001
             _live_auto["last_report"] = {"ok": False, "error": str(exc)}
+
+
+def scout_loop(stop: threading.Event) -> None:
+    """L'IA cherche de nouvelles sources et apprend des résultats récents."""
+    from prediction import data_scout
+
+    interval = max(1, _scout_auto["interval_minutes"])
+    first = True
+    while True:
+        if not first and stop.wait(interval * 60):
+            break
+        first = False
+        _scout_auto["last_run_at"] = live_service.now_iso()
+        try:
+            _scout_auto["last_report"] = data_scout.run()
+        except Exception as exc:  # noqa: BLE001
+            _scout_auto["last_report"] = {"ok": False, "error": str(exc)}
 
 
 class Server(ThreadingHTTPServer):
@@ -235,6 +264,12 @@ class Handler(BaseHTTPRequestHandler):
             )
         if parsed.path == "/api/meta":
             return self.api_meta()
+        if parsed.path == "/api/scout":
+            from prediction import data_scout
+
+            payload = data_scout.state()
+            payload["schedule"] = _scout_auto
+            return self.send_json(payload)
         if parsed.path == "/api/teams":
             return self.api_teams()
         if parsed.path == "/api/flags":
@@ -292,6 +327,17 @@ class Handler(BaseHTTPRequestHandler):
             "count": payload["nba_count"],
             "updated_at": payload["nba_updated_at"],
             "error": payload["nba_error"],
+        }
+        from prediction import data_scout
+
+        scout = data_scout.state()
+        payload["scout"] = {
+            "teams_discovered": scout["teams_discovered"],
+            "learned_teams": scout["learned_teams"],
+            "learned_games": scout["learned_games"],
+            "learned_at": scout["learned_at"],
+            "last_run_at": scout["last_run_at"],
+            "last_report": scout["last_report"],
         }
         payload["live_refresh"] = {
             "enabled": _live_auto["enabled"],
@@ -536,6 +582,17 @@ def main() -> None:
         action="store_true",
         help="Désactive la mise à jour en direct.",
     )
+    parser.add_argument(
+        "--scout-minutes",
+        type=float,
+        default=15,
+        help="Intervalle de découverte et d'apprentissage en minutes (défaut : 15).",
+    )
+    parser.add_argument(
+        "--no-scout",
+        action="store_true",
+        help="Désactive l'éclaireur de données autonome.",
+    )
     args = parser.parse_args()
 
     try:
@@ -550,6 +607,8 @@ def main() -> None:
     _auto["days"] = max(0, args.days)
     _live_auto["enabled"] = not args.no_live_refresh
     _live_auto["interval_seconds"] = max(5, args.live_seconds)
+    _scout_auto["enabled"] = not args.no_scout
+    _scout_auto["interval_minutes"] = max(1, args.scout_minutes)
     stop = threading.Event()
     if _auto["enabled"]:
         threading.Thread(
@@ -559,6 +618,8 @@ def main() -> None:
         threading.Thread(
             target=live_refresh_loop, args=(stop,), daemon=True, name="live-refresh"
         ).start()
+    if _scout_auto["enabled"]:
+        threading.Thread(target=scout_loop, args=(stop,), daemon=True, name="data-scout").start()
 
     print(f"Interface prête : http://{args.host}:{args.port}")
     if _auto["enabled"]:
@@ -567,6 +628,8 @@ def main() -> None:
         print("Vérification automatique désactivée.")
     if _live_auto["enabled"]:
         print(f"Matchs en direct : mise à jour toutes les {_live_auto['interval_seconds']:g} s.")
+    if _scout_auto["enabled"]:
+        print(f"Éclaireur de données : toutes les {_scout_auto['interval_minutes']:g} min.")
     print("Ctrl+C pour arrêter.")
     try:
         server.serve_forever()

@@ -169,6 +169,13 @@ def fetch_live(limit: int = 40, tracked_only: bool = True) -> List[Dict[str, Any
     try:
         payload = client.fixtures.live()
         fixtures = payload.get("data") or []
+        # L'endpoint peut renvoyer des matchs qui viennent de se terminer :
+        # seuls les matchs réellement en cours doivent rester dans le direct.
+        fixtures = [
+            f
+            for f in fixtures
+            if str(f.get("matchStatus") or "").upper() in {"LIVE", "INPLAY", "PLAYING"}
+        ]
         if tracked_only:
             fixtures = [f for f in fixtures if is_tracked(f.get("leagueName") or "")]
         fixtures = fixtures[:limit]

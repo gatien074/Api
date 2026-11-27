@@ -26,6 +26,12 @@ def get_model():
         from prediction.model import FootballModel
 
         _model = FootballModel.load(str(live_service.MODEL_PATH))
+    try:
+        from . import data_scout
+
+        data_scout.apply_overlay(_model)
+    except Exception:  # noqa: BLE001
+        pass
     return _model
 
 

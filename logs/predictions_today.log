@@ -729,3 +729,188 @@ PermissionError: [WinError 5] Accès refusé: 'C:\\Users\\Gatien\\Documents\\app
   "live_updated_at": "2026-11-26T21:09:25+01:00"
 }
 [26/11/2026 21:09:26,43] Termine. Resultats : predictions_live.json 
+ 
+================================================== 
+[27/11/2026  0:06:40,08] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734403372-pcdzzxx
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734404662-9iqm1m4
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734406141-bcu9rw7
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734407931-dr95hao
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734410047-utcqq25
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734411047-bcs0x8o
+{
+  "ok": false,
+  "checked_at": "2026-11-27T00:06:40+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795734412212-4z6z0vh",
+  "count": 162
+}
+[27/11/2026  0:06:51,97] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[27/11/2026  3:07:02,02] Debut de la verification automatique 
+================================================== 
+{
+  "ok": true,
+  "checked_at": "2026-11-27T03:08:38+01:00",
+  "changed": true,
+  "reason": "données ou modèle modifiés",
+  "count": 148,
+  "new_matches": 4,
+  "revised_matches": 144,
+  "generated_at": "2026-11-27T03:08:38+01:00",
+  "revision": 4
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-27T03:08:42+01:00",
+  "changed": true,
+  "count": 0,
+  "events": 10,
+  "live_updated_at": "2026-11-27T03:08:48+01:00"
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-27T03:08:51+01:00",
+  "changed": false,
+  "count": 16,
+  "reason": "aucun changement NBA"
+}
+[27/11/2026  3:09:02,90] Termine. Resultats : predictions_live.json 
+ 
+================================================== 
+[27/11/2026  6:06:59,78] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Premier League : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] La Liga : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Bundesliga : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Serie A : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Champions League : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+{
+  "ok": false,
+  "checked_at": "2026-11-27T06:07:00+01:00",
+  "changed": false,
+  "error": "Could not reach https://api.goal-api.com/v1/leagues: [Errno 11001] getaddrinfo failed",
+  "count": 166
+}
+[27/11/2026  6:07:05,15] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[27/11/2026  9:06:59,15] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Premier League : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] La Liga : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Bundesliga : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Serie A : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Champions League : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+{
+  "ok": false,
+  "checked_at": "2026-11-27T09:07:00+01:00",
+  "changed": false,
+  "error": "Could not reach https://api.goal-api.com/v1/leagues: [Errno 11001] getaddrinfo failed",
+  "count": 166
+}
+[27/11/2026  9:07:11,88] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[27/11/2026 12:06:55,02] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Premier League : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] La Liga : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Bundesliga : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Serie A : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+[live] Champions League : Could not reach https://api.goal-api.com/v1/fixtures: [Errno 11001] getaddrinfo failed
+{
+  "ok": false,
+  "checked_at": "2026-11-27T12:06:55+01:00",
+  "changed": false,
+  "error": "Could not reach https://api.goal-api.com/v1/leagues: [Errno 11001] getaddrinfo failed",
+  "count": 166
+}
+[27/11/2026 12:07:06,94] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[27/11/2026 15:07:01,61] Debut de la verification automatique 
+================================================== 
+{
+  "ok": true,
+  "checked_at": "2026-11-27T15:07:02+01:00",
+  "changed": false,
+  "reason": "aucun changement détecté",
+  "count": 166,
+  "generated_at": "2026-11-27T03:08:38+01:00",
+  "revision": 4
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-27T15:07:05+01:00",
+  "changed": false,
+  "count": 5,
+  "reason": "aucun changement en direct"
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-27T15:07:11+01:00",
+  "changed": false,
+  "count": 16,
+  "reason": "aucun changement NBA"
+}
+[27/11/2026 15:07:37,32] Termine. Resultats : predictions_live.json 
+ 
+================================================== 
+[27/11/2026 18:07:06,35] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799230440-q3c2doq
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799231873-dh8zm40
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799233228-vil1uov
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799235101-tlskjzp
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799236171-2e5ptad
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799237805-a0l8i6a
+{
+  "ok": false,
+  "checked_at": "2026-11-27T18:07:07+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795799239171-ww0hect",
+  "count": 166
+}
+[27/11/2026 18:07:19,55] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[27/11/2026 21:07:04,10] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810027361-2i8mczg
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810029102-x1vlivn
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810030210-a6a5vme
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810031578-tylmypi
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810033138-uqzxpgt
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810034481-oaec1l8
+{
+  "ok": false,
+  "checked_at": "2026-11-27T21:07:04+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795810035960-49fjcio",
+  "count": 166
+}
+[27/11/2026 21:07:16,88] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[28/11/2026  0:06:42,86] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820807245-h7qpafe
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820808388-9wvzk4o
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820809316-tenghdj
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820811068-42ke6xq
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820812244-lyk8uow
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820813544-pd7ubhf
+{
+  "ok": false,
+  "checked_at": "2026-11-28T00:06:43+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795820815339-tboro2v",
+  "count": 166
+}
+[28/11/2026  0:06:54,28] Echec. Voir logs\predictions_today.log 

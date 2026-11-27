@@ -1,0 +1,30 @@
+{
+  "last_run_at": "2026-11-28T00:36:07+01:00",
+  "last_report": {
+    "ok": true,
+    "discovery": {
+      "sources": {
+        "goal": {
+          "ok": false,
+          "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795822488789-63tt74n"
+        },
+        "espn_soccer": {
+          "ok": true,
+          "teams": 364,
+          "leagues_failed": 28
+        },
+        "espn_nba": {
+          "ok": true,
+          "teams": 30
+        }
+      },
+      "teams_discovered": 462,
+      "active_sources": 2
+    },
+    "learning": {
+      "games": 35,
+      "teams": 70,
+      "source": "espn"
+    }
+  }
+}

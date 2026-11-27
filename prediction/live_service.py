@@ -20,7 +20,7 @@ import os
 import subprocess
 import threading
 import time
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -289,7 +289,10 @@ def compute(fixtures: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         raise FileNotFoundError(
             "Modèle introuvable. Lance d'abord : python train_goal.py --seasons auto"
         )
+    from prediction import data_scout
+
     model = FootballModel.load(str(MODEL_PATH))
+    data_scout.apply_overlay(model)
     names = list(model.team_stats)
     results: List[Dict[str, Any]] = []
 
@@ -348,9 +351,8 @@ def refresh(days: int = DEFAULT_DAYS) -> Dict[str, Any]:
                 "generated_at": store.get("generated_at"),
                 "revision": store.get("revision", 0),
             }
-            store["last_check_at"] = checked_at
-            store["last_report"] = report
-            save_store(store)
+            # Rien n'a changé : on ne réécrit pas le fichier, pour éviter
+            # d'écraser une mise à jour faite par un autre processus.
             return report
 
         try:
@@ -473,12 +475,54 @@ def live_signature(fixtures: List[Dict[str, Any]]) -> str:
     return hashlib.sha256(raw).hexdigest()[:20]
 
 
+LIVE_MAX_AGE_MINUTES = 5
+
+
+def expire_live(store: Dict[str, Any], minutes: int = LIVE_MAX_AGE_MINUTES) -> int:
+    """Retire les matchs dont le flux n'a plus donné de nouvelles depuis trop longtemps.
+
+    Quand l'API est momentanément indisponible, on ne peut pas savoir si un
+    match est terminé : après 5 minutes sans mise à jour, on le sort du direct
+    plutôt que d'afficher un score figé.
+    """
+    cutoff = datetime.now(timezone.utc) - timedelta(minutes=minutes)
+    kept, expired = [], []
+    for match in list(store.get("live") or []):
+        stamp = (match.get("live") or {}).get("updated_at")
+        try:
+            moment = datetime.fromisoformat(str(stamp)).astimezone(timezone.utc)
+        except (TypeError, ValueError):
+            moment = None
+        if moment is not None and moment < cutoff:
+            expired.append(match)
+        else:
+            kept.append(match)
+    if expired:
+        store["live"] = kept
+        store["live_signature"] = None
+        store["history"] = [
+            {
+                "at": now_iso(),
+                "date": match.get("date"),
+                "home": match.get("home_team"),
+                "away": match.get("away_team"),
+                "league": match.get("league"),
+                "type": "flux direct expiré",
+                "changes": [],
+            }
+            for match in expired
+        ] + list(store.get("history") or [])
+        store["history"] = store["history"][:MAX_HISTORY]
+    return len(expired)
+
+
 def refresh_live() -> Dict[str, Any]:
     """Met à jour les matchs en direct et leurs probabilités recalculées."""
     from prediction import inplay, live_feed
 
     with _LOCK:
         store = load_store()
+        expire_live(store)
         checked_at = now_iso()
         try:
             fixtures = live_feed.fetch_live()
@@ -496,9 +540,7 @@ def refresh_live() -> Dict[str, Any]:
         current_ids = {str(f.get("fixture_id") or "") for f in fixtures}
 
         if new_signature == store.get("live_signature") and previous_list:
-            store["live_check_at"] = checked_at
-            store["live_error"] = None
-            save_store(store, write_today=False)
+            # Même raison : ne pas écraser les prédictions NBA d'un autre processus.
             return {
                 "ok": True,
                 "checked_at": checked_at,
@@ -520,6 +562,16 @@ def refresh_live() -> Dict[str, Any]:
             if fid in current_ids:
                 continue
             live_old = old.get("live") or {}
+            score = live_old.get("score") or []
+            for stored in store["matches"]:
+                if (
+                    stored.get("date") == old.get("date")
+                    and stored.get("home_team") == old.get("home_team")
+                    and stored.get("away_team") == old.get("away_team")
+                ):
+                    stored["finished"] = True
+                    if len(score) == 2:
+                        stored["actual_score"] = f"{int(score[0])}-{int(score[1])}"
             events.append(
                 {
                     "at": now_iso(),
@@ -532,7 +584,7 @@ def refresh_live() -> Dict[str, Any]:
                         {
                             "label": "Score final",
                             "before": "-",
-                            "after": "-".join(str(v) for v in (live_old.get("score") or [])),
+                            "after": "-".join(str(v) for v in score),
                         }
                     ],
                 }
@@ -613,6 +665,22 @@ def refresh_nba(days: int = 2) -> Dict[str, Any]:
             save_store(store, write_today=False)
             return {"ok": False, "checked_at": checked_at, "error": str(exc), "count": 0}
 
+        from prediction import nba_model
+
+        try:
+            for game in games:
+                prediction = nba_model.predict_game(game["home_team"], game["away_team"])
+                game["prediction"] = (
+                    nba_model.update_live(prediction, game)
+                    if game.get("status") == "LIVE"
+                    else prediction
+                )
+        except Exception as exc:  # noqa: BLE001 - prédictions optionnelles
+            for game in games:
+                game["prediction"] = None
+            print(f"[nba] prédictions indisponibles : {exc}")
+
+        model_stamp = nba_model.MODEL_PATH.stat().st_mtime_ns if nba_model.MODEL_PATH.exists() else 0
         signature_payload = [
             (
                 g.get("game_id"),
@@ -623,7 +691,7 @@ def refresh_nba(days: int = 2) -> Dict[str, Any]:
                 g.get("clock"),
             )
             for g in games
-        ]
+        ] + [["modèle", model_stamp]]
         new_signature = hashlib.sha256(
             json.dumps(signature_payload, sort_keys=True).encode("utf-8")
         ).hexdigest()[:20]
@@ -655,10 +723,25 @@ def nba_games() -> List[Dict[str, Any]]:
     return list(load_store().get("nba") or [])
 
 
+def is_stale(stamp: Optional[str], minutes: int = LIVE_MAX_AGE_MINUTES) -> bool:
+    if not stamp:
+        return True
+    try:
+        moment = datetime.fromisoformat(str(stamp)).astimezone(timezone.utc)
+    except (TypeError, ValueError):
+        return True
+    return moment < datetime.now(timezone.utc) - timedelta(minutes=minutes)
+
+
 def status() -> Dict[str, Any]:
     """État local, sans appel réseau ni chargement du modèle."""
     store = load_store()
-    matches = [m for m in store["matches"] if not m.get("archived")]
+    today_iso = date.today().isoformat()
+    matches = [
+        m
+        for m in store["matches"]
+        if not m.get("finished") and str(m.get("date") or "") >= today_iso
+    ]
     dates = sorted({str(m.get("date")) for m in store["matches"] if m.get("date")})
     return {
         "available": bool(store["matches"]),
@@ -675,6 +758,7 @@ def status() -> Dict[str, Any]:
         "live_updated_at": store.get("live_updated_at"),
         "live_check_at": store.get("live_check_at"),
         "live_error": store.get("live_error"),
+        "live_stale": bool(store.get("live")) and is_stale(store.get("live_updated_at")),
         "nba_count": len(store.get("nba") or []),
         "nba_updated_at": store.get("nba_updated_at"),
         "nba_error": store.get("nba_error"),

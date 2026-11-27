@@ -32,6 +32,9 @@ if errorlevel 1 goto failed
 python -m prediction.live_service --live >> logs\predictions_today.log 2>&1
 if errorlevel 1 goto failed
 
+python -m prediction.live_service --nba >> logs\predictions_today.log 2>&1
+if errorlevel 1 goto failed
+
 echo [%date% %time%] Termine. Resultats : predictions_live.json >> logs\predictions_today.log
 exit /b 0
 
