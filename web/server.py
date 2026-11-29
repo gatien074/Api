@@ -4,9 +4,10 @@ Lancement :
     python web/server.py
 Puis ouvre http://127.0.0.1:8000
 
-Le serveur n'écoute que sur la machine locale (127.0.0.1). Un thread interne
-vérifie les données toutes les heures et ne recalcule les pronostics que si
-les statistiques ou le modèle ont changé.
+Le serveur n'écoute que sur la machine locale (127.0.0.1) et ne sert que les
+fichiers statiques : l'interface appelle l'API locale de l'IA sur le port 8001
+(voir ``api/server.py``). Les routes /api/... restent disponibles pour les
+anciens appels mais ne sont plus utilisées par l'interface.
 """
 
 from __future__ import annotations
@@ -14,8 +15,12 @@ from __future__ import annotations
 import argparse
 import difflib
 import json
+import os
+import socket
+import subprocess
 import sys
 import threading
+import time
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -56,6 +61,7 @@ LEAGUES = [
 ]
 
 _model = None
+_api_host = "127.0.0.1"
 _auto = {
     "enabled": True,
     "interval_minutes": 60,
@@ -124,6 +130,45 @@ def badges_map() -> dict:
     return _badges_cache
 
 
+def ensure_api(port: int = 8001, host: str = "127.0.0.1") -> bool:
+    """Démarre l'API locale si elle n'est pas déjà en écoute.
+
+    Ainsi, lancer seulement l'interface (même avec un ancien raccourci)
+    suffit : l'IA est joignable sur 127.0.0.1:8001.
+    """
+    def listening() -> bool:
+        probe = socket.socket()
+        probe.settimeout(0.3)
+        try:
+            return probe.connect_ex(("127.0.0.1", port)) == 0
+        finally:
+            probe.close()
+
+    if listening():
+        return True
+
+    script = ROOT / "api" / "server.py"
+    if not script.exists():
+        return False
+    flags = getattr(subprocess, "CREATE_NEW_CONSOLE", 0) if os.name == "nt" else 0
+    try:
+        subprocess.Popen(
+            [sys.executable, str(script), "--host", host],
+            cwd=str(ROOT),
+            creationflags=flags,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+    except OSError:
+        return False
+
+    for _ in range(40):
+        time.sleep(0.25)
+        if listening():
+            return True
+    return False
+
+
 def stamp(minutes: float) -> str:
     return (datetime.now(timezone.utc).astimezone() + timedelta(minutes=minutes)).isoformat(
         timespec="seconds"
@@ -167,6 +212,15 @@ def live_refresh_loop(stop: threading.Event) -> None:
             _live_auto["last_report"] = report
         except Exception as exc:  # noqa: BLE001
             _live_auto["last_report"] = {"ok": False, "error": str(exc)}
+
+
+def api_watchdog(stop: threading.Event) -> None:
+    """Relance l'API si elle tombe pendant que l'interface est ouverte."""
+    while not stop.wait(30):
+        try:
+            ensure_api(host=_api_host)
+        except Exception:  # noqa: BLE001
+            pass
 
 
 def scout_loop(stop: threading.Event) -> None:
@@ -595,6 +649,12 @@ def main() -> None:
     )
     args = parser.parse_args()
 
+    _api_host = args.host
+    api_ready = ensure_api(host=args.host)
+    if not api_ready:
+        print("Attention : API IA injoignable sur le port 8001.")
+        print("Lance aussi : python api/server.py  (ou lancer_api.bat)")
+
     try:
         server = Server((args.host, args.port), Handler)
     except OSError as exc:
@@ -620,6 +680,7 @@ def main() -> None:
         ).start()
     if _scout_auto["enabled"]:
         threading.Thread(target=scout_loop, args=(stop,), daemon=True, name="data-scout").start()
+    threading.Thread(target=api_watchdog, args=(stop,), daemon=True, name="api-watchdog").start()
 
     print(f"Interface prête : http://{args.host}:{args.port}")
     if _auto["enabled"]:

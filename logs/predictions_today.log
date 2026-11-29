@@ -914,3 +914,288 @@ PermissionError: [WinError 5] Accès refusé: 'C:\\Users\\Gatien\\Documents\\app
   "count": 166
 }
 [28/11/2026  0:06:54,28] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[28/11/2026  3:07:03,64] Debut de la verification automatique 
+================================================== 
+{
+  "ok": true,
+  "checked_at": "2026-11-28T03:07:04+01:00",
+  "changed": false,
+  "reason": "aucun changement détecté",
+  "count": 187,
+  "generated_at": "2026-11-28T01:18:40+01:00",
+  "revision": 6
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-28T03:07:11+01:00",
+  "changed": true,
+  "count": 0,
+  "events": 0,
+  "live_updated_at": "2026-11-28T03:07:21+01:00"
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-28T03:07:24+01:00",
+  "changed": false,
+  "count": 15,
+  "reason": "aucun changement NBA"
+}
+[28/11/2026  3:07:31,72] Termine. Resultats : predictions_live.json 
+ 
+================================================== 
+[28/11/2026  6:07:06,04] Debut de la verification automatique 
+================================================== 
+{
+  "ok": true,
+  "checked_at": "2026-11-28T06:07:08+01:00",
+  "changed": false,
+  "reason": "aucun changement détecté",
+  "count": 187,
+  "generated_at": "2026-11-28T01:18:40+01:00",
+  "revision": 6
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-28T06:07:15+01:00",
+  "changed": true,
+  "count": 0,
+  "events": 0,
+  "live_updated_at": "2026-11-28T06:07:24+01:00"
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-28T06:07:27+01:00",
+  "changed": false,
+  "count": 15,
+  "reason": "aucun changement NBA"
+}
+[28/11/2026  6:07:35,11] Termine. Resultats : predictions_live.json 
+ 
+================================================== 
+[28/11/2026  9:06:39,77] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853203565-bvg02bc
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853204269-4e228vj
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853205292-sp2j4sf
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853206544-1lbg9ia
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853208342-aruz7a6
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853209380-z8uvy5e
+{
+  "ok": false,
+  "checked_at": "2026-11-28T09:06:40+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795853211038-4xl5dth",
+  "count": 187
+}
+[28/11/2026  9:06:50,30] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[28/11/2026 12:06:56,39] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864020984-up94dbx
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864022258-3yjmu14
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864023729-8kdt9tl
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864025132-fehgzbq
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864026176-e7kvvia
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864027621-p45h79k
+{
+  "ok": false,
+  "checked_at": "2026-11-28T12:06:57+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795864029208-n561yuv",
+  "count": 187
+}
+[28/11/2026 12:07:08,72] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[28/11/2026 15:07:08,72] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874832372-k98nrds
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874834032-3s15iir
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874835166-3zppqzc
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874835909-wdmb00a
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874837698-gluuvnv
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874838724-wtmxvia
+{
+  "ok": false,
+  "checked_at": "2026-11-28T15:07:09+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795874840039-cedvnc3",
+  "count": 187
+}
+[28/11/2026 15:07:21,76] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[28/11/2026 18:06:40,51] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885605039-xykbfy7
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885606382-s8iwur3
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885607327-b6tzpup
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885609041-0rg7027
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885610526-q0e774o
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885612302-k9mtatw
+{
+  "ok": false,
+  "checked_at": "2026-11-28T18:06:42+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795885614228-v5pg499",
+  "count": 187
+}
+[28/11/2026 18:06:54,54] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[28/11/2026 21:07:06,63] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896431466-yh0jqhb
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896432607-ixjwuqy
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896433879-lq88xxk
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896435265-igpog6m
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896436607-5at4vnb
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896437830-au1io74
+{
+  "ok": false,
+  "checked_at": "2026-11-28T21:07:07+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795896440060-b5dcnpt",
+  "count": 187
+}
+[28/11/2026 21:07:19,35] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[29/11/2026  0:07:01,74] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907224789-dn3x8b5
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907225866-3uq9dqq
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907227097-tk7ag2z
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907228296-ymnurns
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907229301-vi4zcbf
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907230659-fya842u
+{
+  "ok": false,
+  "checked_at": "2026-11-29T00:07:02+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795907231912-twsz09x",
+  "count": 187
+}
+[29/11/2026  0:07:12,21] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[29/11/2026  3:06:50,19] Debut de la verification automatique 
+================================================== 
+{
+  "ok": true,
+  "checked_at": "2026-11-29T03:06:50+01:00",
+  "changed": false,
+  "reason": "aucun changement détecté",
+  "count": 206,
+  "generated_at": "2026-11-29T01:58:34+01:00",
+  "revision": 8
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-29T03:06:53+01:00",
+  "changed": true,
+  "count": 0,
+  "events": 0,
+  "live_updated_at": "2026-11-29T03:07:10+01:00"
+}
+{
+  "ok": true,
+  "checked_at": "2026-11-29T03:07:12+01:00",
+  "changed": false,
+  "count": 17,
+  "reason": "aucun changement NBA"
+}
+[29/11/2026  3:07:20,10] Termine. Resultats : predictions_live.json 
+ 
+================================================== 
+[29/11/2026  6:06:54,11] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928817080-2041vws
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928818773-4e7juoq
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928819909-uj7t1h2
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928821118-806vfyo
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928822178-2r7zc9g
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928823918-a02v72j
+{
+  "ok": false,
+  "checked_at": "2026-11-29T06:06:54+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795928825474-knes58r",
+  "count": 206
+}
+[29/11/2026  6:07:06,02] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[29/11/2026  9:06:55,77] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939619990-g0udzve
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939621719-nim69xn
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939623555-rermd54
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939625052-o91ov1q
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939626462-ed0zxjv
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939627778-bz8yfa6
+{
+  "ok": false,
+  "checked_at": "2026-11-29T09:06:56+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795939628801-bxrq4qf",
+  "count": 206
+}
+[29/11/2026  9:07:08,05] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[29/11/2026 12:08:55,47] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950540500-kid4mn8
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950542346-zi3yk3h
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950543262-ti2axvs
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950544811-xyvcmh2
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950546245-fz5w2in
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950547894-wdd4wss
+{
+  "ok": false,
+  "checked_at": "2026-11-29T12:08:55+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795950549416-vyzniqq",
+  "count": 206
+}
+[29/11/2026 12:09:08,44] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[29/11/2026 15:06:40,62] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961203662-w8vrlvs
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961205488-o478hr3
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961206790-f2oh8g9
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961208642-99wu46r
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961210345-okayg3c
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961211354-975l0us
+{
+  "ok": false,
+  "checked_at": "2026-11-29T15:06:41+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795961212952-cy67wgy",
+  "count": 206
+}
+[29/11/2026 15:06:53,29] Echec. Voir logs\predictions_today.log 
+ 
+================================================== 
+[29/11/2026 18:06:40,90] Debut de la verification automatique 
+================================================== 
+[live] Ligue 1 : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972005281-d7s9td1
+[live] Premier League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972007221-b9b3ici
+[live] La Liga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972008306-h1niskb
+[live] Bundesliga : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972010242-brykaup
+[live] Serie A : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972011262-srh9lr4
+[live] Champions League : Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972012749-2ok5n68
+{
+  "ok": false,
+  "checked_at": "2026-11-29T18:06:42+01:00",
+  "changed": false,
+  "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972014377-v0pylsp",
+  "count": 206
+}
+[29/11/2026 18:06:53,89] Echec. Voir logs\predictions_today.log 

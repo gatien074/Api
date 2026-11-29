@@ -540,7 +540,16 @@ def refresh_live() -> Dict[str, Any]:
         current_ids = {str(f.get("fixture_id") or "") for f in fixtures}
 
         if new_signature == store.get("live_signature") and previous_list:
-            # Même raison : ne pas écraser les prédictions NBA d'un autre processus.
+            # Score inchangé : on horodate seulement la présence du match pour
+            # qu'il ne soit pas considéré comme un flux figé. On relit le
+            # fichier juste avant d'écrire pour ne pas écraser une autre maj.
+            fresh = load_store()
+            fresh["live_check_at"] = checked_at
+            fresh["live_error"] = None
+            for item in fresh.get("live") or []:
+                live = item.get("live") or {}
+                live["updated_at"] = checked_at
+            save_store(fresh, write_today=False)
             return {
                 "ok": True,
                 "checked_at": checked_at,
@@ -757,7 +766,9 @@ def status() -> Dict[str, Any]:
         "live_count": len(store.get("live") or []),
         "live_updated_at": store.get("live_updated_at"),
         "live_check_at": store.get("live_check_at"),
-        "live_error": store.get("live_error"),
+        "live_error": None
+        if (store.get("live") and not is_stale(store.get("live_updated_at")))
+        else store.get("live_error"),
         "live_stale": bool(store.get("live")) and is_stale(store.get("live_updated_at")),
         "nba_count": len(store.get("nba") or []),
         "nba_updated_at": store.get("nba_updated_at"),

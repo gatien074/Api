@@ -2,9 +2,66 @@
 
 ## 🚀 Démarrage rapide
 
+### Utiliser l'IA sur son téléphone
+
+**Sur le même Wi-Fi (le plus simple).** Double-clique sur
+`lancer_telephone.bat`. Il affiche l'adresse du PC (ex. `http://192.168.1.74:8000`)
+et démarre les deux services sur toutes les interfaces. Ouvre cette adresse sur
+le téléphone. Si Windows demande, autorise Python dans le pare-feu. L'interface
+détecte automatiquement l'API sur la même adresse, port 8001.
+
+**Depuis l'extérieur (4G/5G).** Installe **Tailscale** sur le PC et le téléphone,
+puis ouvre `http://<ip-tailscale-du-PC>:8000` — pas de port forwarding, pas
+d'exposition publique, et le même raccourci fonctionne partout.
+
+**Hébergement public (Vercel).** Possible, mais demande une migration :
+fonctions serverless au lieu des deux serveurs, base hébergée au lieu des
+fichiers JSON/CSV, cron à la place des boucles, et variable `GOAL_API_KEY`
+dans l'environnement. Le direct 30 s nécessite un plan Pro (cron Hobby :
+1 fois/jour). Le modèle fait 22,5 Mo, à mettre en cache au démarrage.
+
+L'interface est responsive (vérifiée en 390 px) : aucun débordement horizontal.
+
+### API de l'IA (autonome, sans API externe)
+
+Double-clique sur **`lancer_api.bat`** : l'API de ton IA démarre sur
+`http://127.0.0.1:8001` et la documentation s'ouvre sur `/docs`.
+
+Elle analyse les matchs et renvoie les pronostics à partir de **tes propres
+données** : base locale `data/goal_matches.csv` (2 751 matchs), modèle entraîné
+`models/model.joblib` et apprentissage incrémental de l'éclaireur. Aucun
+fournisseur externe n'est appelé.
+
+Endpoints principaux :
+
+| Route | Rôle |
+|---|---|
+| `GET /health` | État de l'API et du modèle |
+| `GET /status` | Contenu de la base locale |
+| `GET /model` | Métadonnées du modèle |
+| `GET /teams`, `GET /teams/{nom}` | Équipes et statistiques détaillées |
+| `GET /leagues` | Compétitions de la base |
+| `GET /matches?upcoming=1&league=...` | Matchs locaux / à venir |
+| `GET /predict?home=...&away=...&league=...` | Pronostic complet |
+| `POST /predict` | Identique, corps JSON |
+| `GET /analyze?home=...&away=...` | **Analyse complète** : comparaison, contexte H2H, facteurs, conseils et pronostic |
+| `GET /h2h?home=...&away=...` | Confrontations passées |
+| `POST /learn` | Ajoute un résultat à la base locale (apprentissage sans API) |
+
+Exemple :
+
+```bash
+curl "http://127.0.0.1:8001/analyze?home=PSG&away=Marseille&league=Ligue%201"
+```
+
+`GET /openapi.json` fournit la description machine de l'API.
+
 ### 0. Interface web (le plus simple)
-Double-cliquez sur `lancer_interface.bat`. L'interface s'ouvre dans le
-navigateur sur `http://127.0.0.1:8000` et reste locale à votre machine.
+Double-cliquez sur `lancer_interface.bat`. Le script démarre l'**API locale de
+l'IA** (port 8001) si elle n'est pas déjà active, puis l'interface sur
+`http://127.0.0.1:8000`. L'interface ne lit aucun fichier directement : toutes
+ses données (matchs, pronostics, drapeaux, NBA, statistiques) passent par
+l'API `/ui/...`. Tout reste local à votre machine.
 
 Elle permet de :
 
@@ -45,6 +102,51 @@ python web/server.py                        # 60 min, 14 jours
 python web/server.py --refresh-minutes 30   # toutes les 30 minutes
 python web/server.py --days 21              # 3 semaines de matchs
 python web/server.py --no-auto-refresh      # vérification manuelle seulement
+```
+
+Lancer uniquement le serveur web suffit : il **démarre l'API IA sur le port
+8001 automatiquement** si elle n'est pas déjà active. Si l'API est momentanément
+injoignable, l'interface l'indique clairement et se reconnecte seule dès qu'elle
+répond.
+
+### Analyse « Events IA »
+
+Chaque fiche de match contient un panneau **Analyse Events IA** qui réunit :
+
+- un **récit** du match en français (probabilités, signaux dominants, état en cours) ;
+- les **points clés** classés par poids (Elo, attaque, défense, forme, domicile/extérieur, H2H, fiabilité) ;
+- les **forces et faiblesses** des deux équipes ;
+- le **momentum** en direct : possession, tirs, attaques dangereuses, corners ;
+- la **timeline des événements** : buts, changements de score et fin de match ;
+- des **scénarios chiffrés** : prochain but, aucun autre but, scénario principal et alternatif.
+
+Tout est calculé à partir des données du modèle et du flux en direct — aucun LLM n'est appelé, chaque affirmation est traçable.
+
+```bash
+curl "http://127.0.0.1:8001/ui/report?home=PSG&away=Marseille"
+```
+
+### Lecture « paris » et raisonnement de l'IA
+
+La fiche de chaque match contient un panneau **Lecture paris & raisonnement**,
+disponible **avant** le coup d'envoi **et pendant** le match :
+
+- marchés dérivés du modèle : 1X2, double chance, buts des deux équipes,
+  over/under 2,5 buts, scores exacts — chacun avec sa probabilité et sa
+  **cote équitable** (`1 / probabilité`) ;
+- saisie des cotes affichées par ton bookmaker (1 / X / 2) : l'API calcule
+  l'**écart** par rapport au modèle, la **mise Kelly plafonnée à 5 %** et la
+  **marge du bookmaker** sur le 1X2 ;
+- **raisonnement structuré** : Elo, attaque, défense, forme, domicile/extérieur,
+  confrontations, fiabilité des données et scénario en cours, avec le poids de
+  chaque facteur.
+
+L'IA ne se connecte à aucun site de paris et ne place aucun pari. Le but est de
+comparer des probabilités, pas de garantir un gain. Ne mise que ce que tu peux
+perdre.
+
+```bash
+curl "http://127.0.0.1:8001/ui/betting?home=PSG&away=Marseille&odds_1=1.80&odds_X=3.50&odds_2=4.20"
 ```
 
 ### Éclaireur de données (l'IA cherche toute seule)
@@ -119,6 +221,11 @@ observés, puis le score actuel est intégré. Ce n'est **pas** un modèle entra
 du live : c'est une mise à jour simple, explicitement signalée comme telle dans
 l'interface. Les compétitions suivies sont les 7 configurées ; les matchs en direct
 d'autres championnats ne sont pas affichés.
+
+Si le quota GOAL est dépassé, le flux football **bascule automatiquement sur le
+flux public ESPN** (sans clé) : les scores, minutes et probabilités continuent
+d'être mis à jour. L'ancien message « vérification en échec » n'apparaît plus
+quand aucun match n'est en direct et qu'aucune source ne répond.
 
 ```bash
 python web/server.py --live-seconds 15      # toutes les 15 secondes
@@ -262,6 +369,9 @@ API-Sports (repli) :
 appIA/
 ├── auto_predict.py               # Prédictions automatiques (multi-championnats)
 ├── scheduler.py                  # Planificateur (cron)
+├── lancer_api.bat                # API IA autonome (port 8001)
+├── lancer_telephone.bat          # Accès depuis le téléphone (Wi-Fi)
+├── api/server.py                 # Serveur REST de l'IA football
 ├── lancer_interface.bat          # Ouvre l'interface web
 ├── web/                          # Interface web (serveur + page)
 │   ├── server.py                 # Serveur local (http://127.0.0.1:8000)

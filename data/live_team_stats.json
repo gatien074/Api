@@ -1,212 +1,8 @@
 {
-  "updated_at": "2026-11-28T00:36:07+01:00",
+  "updated_at": "2026-11-29T18:10:34+01:00",
   "source": "espn",
-  "games": 35,
+  "games": 54,
   "teams": {
-    "Galatasaray": {
-      "played": 24,
-      "avg_scored": 1.575,
-      "avg_conceded": 1.473,
-      "home_avg_scored": 1.826,
-      "home_avg_conceded": 1.239,
-      "away_avg_scored": 1.364,
-      "away_avg_conceded": 2.091,
-      "elo": 1559.2,
-      "form": {
-        "points": 3.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 0.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Aston Villa": {
-      "played": 67,
-      "avg_scored": 1.651,
-      "avg_conceded": 1.1,
-      "home_avg_scored": 2.219,
-      "home_avg_conceded": 0.875,
-      "away_avg_scored": 1.243,
-      "away_avg_conceded": 1.304,
-      "elo": 1651.01,
-      "form": {
-        "points": 0.0,
-        "goals_scored": 0.0,
-        "goals_conceded": 1.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Arsenal": {
-      "played": 60,
-      "avg_scored": 1.822,
-      "avg_conceded": 0.716,
-      "home_avg_scored": 1.739,
-      "home_avg_conceded": 0.679,
-      "away_avg_scored": 1.967,
-      "away_avg_conceded": 0.733,
-      "elo": 1765.63,
-      "form": {
-        "points": 1.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 1.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Borussia Dortmund": {
-      "played": 19,
-      "avg_scored": 1.778,
-      "avg_conceded": 1.173,
-      "home_avg_scored": 1.714,
-      "home_avg_conceded": 1.286,
-      "away_avg_scored": 1.919,
-      "away_avg_conceded": 1.141,
-      "elo": 1587.46,
-      "form": {
-        "points": 1.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 1.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Como": {
-      "played": 43,
-      "avg_scored": 1.84,
-      "avg_conceded": 0.776,
-      "home_avg_scored": 2.069,
-      "home_avg_conceded": 0.576,
-      "away_avg_scored": 1.65,
-      "away_avg_conceded": 1.1,
-      "elo": 1659.5,
-      "form": {
-        "points": 3.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 0.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "AEK Athens": {
-      "played": 8,
-      "avg_scored": 0.771,
-      "avg_conceded": 1.429,
-      "home_avg_scored": 2.333,
-      "home_avg_conceded": 1.0,
-      "away_avg_scored": 0.3,
-      "away_avg_conceded": 1.75,
-      "elo": 1486.72,
-      "form": {
-        "points": 0.0,
-        "goals_scored": 0.0,
-        "goals_conceded": 1.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Manchester City": {
-      "played": 57,
-      "avg_scored": 1.917,
-      "avg_conceded": 1.453,
-      "home_avg_scored": 2.27,
-      "home_avg_conceded": 1.371,
-      "away_avg_scored": 1.44,
-      "away_avg_conceded": 1.52,
-      "elo": 1594.46,
-      "form": {
-        "points": 1.0,
-        "goals_scored": 2.0,
-        "goals_conceded": 2.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Napoli": {
-      "played": 43,
-      "avg_scored": 1.634,
-      "avg_conceded": 1.311,
-      "home_avg_scored": 1.65,
-      "home_avg_conceded": 1.0,
-      "away_avg_scored": 1.589,
-      "away_avg_conceded": 1.506,
-      "elo": 1561.29,
-      "form": {
-        "points": 1.0,
-        "goals_scored": 2.0,
-        "goals_conceded": 2.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "RB Leipzig": {
-      "played": 46,
-      "avg_scored": 1.947,
-      "avg_conceded": 1.304,
-      "home_avg_scored": 2.271,
-      "home_avg_conceded": 1.182,
-      "away_avg_scored": 1.4,
-      "away_avg_conceded": 1.5,
-      "elo": 1622.19,
-      "form": {
-        "points": 3.0,
-        "goals_scored": 3.0,
-        "goals_conceded": 1.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Lens": {
-      "played": 44,
-      "avg_scored": 1.443,
-      "avg_conceded": 1.671,
-      "home_avg_scored": 1.45,
-      "home_avg_conceded": 1.55,
-      "away_avg_scored": 1.473,
-      "away_avg_conceded": 1.659,
-      "elo": 1481.56,
-      "form": {
-        "points": 0.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 3.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Slovan Bratislava": {
-      "played": 18,
-      "avg_scored": 0.81,
-      "avg_conceded": 2.315,
-      "home_avg_scored": 1.051,
-      "home_avg_conceded": 1.809,
-      "away_avg_scored": 0.778,
-      "away_avg_conceded": 3.0,
-      "elo": 1429.86,
-      "form": {
-        "points": 0.0,
-        "goals_scored": 0.0,
-        "goals_conceded": 2.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Real Betis": {
-      "played": 14,
-      "avg_scored": 1.68,
-      "avg_conceded": 0.905,
-      "home_avg_scored": 1.833,
-      "home_avg_conceded": 1.333,
-      "away_avg_scored": 1.505,
-      "away_avg_conceded": 0.89,
-      "elo": 1565.89,
-      "form": {
-        "points": 3.0,
-        "goals_scored": 2.0,
-        "goals_conceded": 0.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
     "Sabah FC": {
       "played": 3,
       "avg_scored": 1.0,
@@ -222,7 +18,7 @@
         "goals_conceded": 4.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Barcelona": {
       "played": 65,
@@ -239,7 +35,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Slavia Prague": {
       "played": 23,
@@ -256,7 +52,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Villarreal": {
       "played": 47,
@@ -273,24 +69,24 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Atletico Madrid": {
-      "played": 21,
-      "avg_scored": 1.88,
-      "avg_conceded": 0.6,
-      "home_avg_scored": 1.709,
-      "home_avg_conceded": 0.582,
-      "away_avg_scored": 2.111,
-      "away_avg_conceded": 0.778,
-      "elo": 1619.29,
+      "played": 22,
+      "avg_scored": 2.11,
+      "avg_conceded": 0.85,
+      "home_avg_scored": 1.782,
+      "home_avg_conceded": 0.436,
+      "away_avg_scored": 2.467,
+      "away_avg_conceded": 1.267,
+      "elo": 1624.95,
       "form": {
         "points": 3.0,
-        "goals_scored": 2.0,
-        "goals_conceded": 0.0
+        "goals_scored": 2.5,
+        "goals_conceded": 1.0
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Viking": {
       "played": 8,
@@ -307,7 +103,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Club Brugge": {
       "played": 11,
@@ -324,75 +120,75 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Liverpool": {
-      "played": 59,
-      "avg_scored": 2.197,
+      "played": 60,
+      "avg_scored": 2.119,
       "avg_conceded": 0.931,
       "home_avg_scored": 2.276,
       "home_avg_conceded": 0.931,
-      "away_avg_scored": 2.069,
-      "away_avg_conceded": 0.995,
-      "elo": 1707.83,
+      "away_avg_scored": 2.0,
+      "away_avg_conceded": 0.99,
+      "elo": 1703.48,
       "form": {
-        "points": 3.0,
-        "goals_scored": 3.0,
-        "goals_conceded": 0.0
+        "points": 2.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 0.5
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Lille": {
-      "played": 60,
-      "avg_scored": 1.589,
-      "avg_conceded": 1.079,
-      "home_avg_scored": 1.782,
-      "home_avg_conceded": 1.186,
-      "away_avg_scored": 1.345,
-      "away_avg_conceded": 0.966,
-      "elo": 1592.67,
+      "played": 61,
+      "avg_scored": 1.551,
+      "avg_conceded": 1.141,
+      "home_avg_scored": 1.798,
+      "home_avg_conceded": 1.173,
+      "away_avg_scored": 1.298,
+      "away_avg_conceded": 1.106,
+      "elo": 1579.61,
       "form": {
-        "points": 3.0,
+        "points": 1.5,
+        "goals_scored": 1.5,
+        "goals_conceded": 1.5
+      },
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Bayern Munich": {
+      "played": 60,
+      "avg_scored": 2.67,
+      "avg_conceded": 1.149,
+      "home_avg_scored": 3.172,
+      "home_avg_conceded": 1.069,
+      "away_avg_scored": 2.536,
+      "away_avg_conceded": 1.238,
+      "elo": 1718.7,
+      "form": {
+        "points": 0.5,
+        "goals_scored": 0.5,
+        "goals_conceded": 1.0
+      },
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "PSG": {
+      "played": 63,
+      "avg_scored": 2.513,
+      "avg_conceded": 1.071,
+      "home_avg_scored": 2.579,
+      "home_avg_conceded": 1.203,
+      "away_avg_scored": 2.516,
+      "away_avg_conceded": 0.935,
+      "elo": 1747.39,
+      "form": {
+        "points": 2.0,
         "goals_scored": 2.0,
         "goals_conceded": 1.0
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "Bayern Munich": {
-      "played": 59,
-      "avg_scored": 2.878,
-      "avg_conceded": 1.229,
-      "home_avg_scored": 3.172,
-      "home_avg_conceded": 1.069,
-      "away_avg_scored": 2.734,
-      "away_avg_conceded": 1.326,
-      "elo": 1725.45,
-      "form": {
-        "points": 0.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 2.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
-    },
-    "PSG": {
-      "played": 62,
-      "avg_scored": 2.551,
-      "avg_conceded": 1.142,
-      "home_avg_scored": 2.623,
-      "home_avg_conceded": 1.284,
-      "away_avg_scored": 2.516,
-      "away_avg_conceded": 0.935,
-      "elo": 1743.6,
-      "form": {
-        "points": 1.0,
-        "goals_scored": 2.0,
-        "goals_conceded": 2.0
-      },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "AS Roma": {
       "played": 38,
@@ -409,7 +205,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Shakhtar Donetsk": {
       "played": 12,
@@ -426,7 +222,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Fenerbahce": {
       "played": 30,
@@ -443,7 +239,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Sporting CP": {
       "played": 15,
@@ -460,24 +256,24 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Manchester United": {
-      "played": 32,
-      "avg_scored": 1.635,
-      "avg_conceded": 1.466,
-      "home_avg_scored": 1.812,
-      "home_avg_conceded": 1.188,
-      "away_avg_scored": 1.419,
-      "away_avg_conceded": 1.652,
-      "elo": 1514.12,
+      "played": 33,
+      "avg_scored": 1.431,
+      "avg_conceded": 1.803,
+      "home_avg_scored": 1.345,
+      "home_avg_conceded": 1.913,
+      "away_avg_scored": 1.505,
+      "away_avg_conceded": 1.703,
+      "elo": 1505.05,
       "form": {
-        "points": 1.0,
-        "goals_scored": 2.0,
-        "goals_conceded": 2.0
+        "points": 0.5,
+        "goals_scored": 1.0,
+        "goals_conceded": 3.0
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Celta Vigo": {
       "played": 56,
@@ -494,24 +290,24 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "AFC Bournemouth": {
-      "played": 18,
-      "avg_scored": 1.685,
-      "avg_conceded": 1.135,
+      "played": 19,
+      "avg_scored": 1.753,
+      "avg_conceded": 1.106,
       "home_avg_scored": 1.111,
       "home_avg_conceded": 0.889,
-      "away_avg_scored": 2.096,
-      "away_avg_conceded": 1.382,
-      "elo": 1519.44,
+      "away_avg_scored": 2.075,
+      "away_avg_conceded": 1.3,
+      "elo": 1529.98,
       "form": {
         "points": 3.0,
         "goals_scored": 2.0,
         "goals_conceded": 1.0
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Dinamo Zagreb": {
       "played": 7,
@@ -528,7 +324,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Bayer Leverkusen": {
       "played": 57,
@@ -545,24 +341,24 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Marseille": {
-      "played": 45,
-      "avg_scored": 1.537,
-      "avg_conceded": 1.322,
-      "home_avg_scored": 1.545,
-      "home_avg_conceded": 1.409,
-      "away_avg_scored": 1.583,
-      "away_avg_conceded": 1.375,
-      "elo": 1527.44,
+      "played": 46,
+      "avg_scored": 1.574,
+      "avg_conceded": 1.19,
+      "home_avg_scored": 1.491,
+      "home_avg_conceded": 1.268,
+      "away_avg_scored": 1.659,
+      "away_avg_conceded": 1.125,
+      "elo": 1535.69,
       "form": {
         "points": 3.0,
-        "goals_scored": 1.0,
+        "goals_scored": 1.5,
         "goals_conceded": 0.0
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Levski Sofia": {
       "played": 13,
@@ -579,7 +375,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Olympiakos": {
       "played": 11,
@@ -596,7 +392,7 @@
         "goals_conceded": 4.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "AC Milan": {
       "played": 45,
@@ -613,7 +409,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Salzburg": {
       "played": 26,
@@ -630,7 +426,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Ararat-Armenia": {
       "played": 9,
@@ -647,7 +443,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Union Saint-Gilloise": {
       "played": 12,
@@ -664,7 +460,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Lech Poznan": {
       "played": 11,
@@ -681,7 +477,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Viktoria Plzen": {
       "played": 16,
@@ -698,7 +494,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Benfica": {
       "played": 24,
@@ -715,7 +511,7 @@
         "goals_conceded": 4.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Crystal Palace": {
       "played": 46,
@@ -732,7 +528,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Real Sociedad": {
       "played": 56,
@@ -749,7 +545,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Ferencvaros": {
       "played": 20,
@@ -766,7 +562,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Celje": {
       "played": 9,
@@ -783,7 +579,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Lyon": {
       "played": 63,
@@ -800,7 +596,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Lillestrom": {
       "played": 6,
@@ -817,7 +613,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Nijmegen": {
       "played": 8,
@@ -834,7 +630,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Rennes": {
       "played": 42,
@@ -851,7 +647,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "OFI Crete": {
       "played": 7,
@@ -868,7 +664,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Anderlecht": {
       "played": 19,
@@ -885,7 +681,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Sparta Prague": {
       "played": 16,
@@ -902,7 +698,7 @@
         "goals_conceded": 4.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "AZ Alkmaar": {
       "played": 5,
@@ -919,24 +715,24 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Sunderland": {
-      "played": 26,
-      "avg_scored": 0.866,
-      "avg_conceded": 1.0,
-      "home_avg_scored": 0.94,
-      "home_avg_conceded": 0.82,
+      "played": 27,
+      "avg_scored": 0.731,
+      "avg_conceded": 1.16,
+      "home_avg_scored": 0.791,
+      "home_avg_conceded": 1.014,
       "away_avg_scored": 0.727,
       "away_avg_conceded": 1.273,
-      "elo": 1522.58,
+      "elo": 1510.43,
       "form": {
-        "points": 1.0,
-        "goals_scored": 1.0,
-        "goals_conceded": 1.0
+        "points": 0.5,
+        "goals_scored": 0.5,
+        "goals_conceded": 1.5
       },
-      "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "learned": 2,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Jagiellonia Białystok": {
       "played": 2,
@@ -953,7 +749,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Torreense": {
       "played": 5,
@@ -970,7 +766,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Celtic": {
       "played": 17,
@@ -987,7 +783,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Hoffenheim": {
       "played": 49,
@@ -1004,7 +800,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Sturm Graz": {
       "played": 20,
@@ -1021,7 +817,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Nottingham Forest": {
       "played": 20,
@@ -1038,7 +834,7 @@
         "goals_conceded": 2.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Chelsea": {
       "played": 44,
@@ -1055,7 +851,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Levante": {
       "played": 27,
@@ -1072,7 +868,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Racing Santander": {
       "played": 11,
@@ -1089,7 +885,7 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Venezia": {
       "played": 23,
@@ -1106,7 +902,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Bologna": {
       "played": 49,
@@ -1123,7 +919,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Werder Bremen": {
       "played": 36,
@@ -1140,7 +936,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Borussia M'gladbach": {
       "played": 10,
@@ -1157,7 +953,7 @@
         "goals_conceded": 3.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Brest": {
       "played": 46,
@@ -1174,7 +970,7 @@
         "goals_conceded": 0.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
     },
     "Paris FC": {
       "played": 20,
@@ -1191,7 +987,704 @@
         "goals_conceded": 1.0
       },
       "learned": 1,
-      "updated_at": "2026-11-28T00:36:07+01:00"
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Brentford": {
+      "played": 36,
+      "avg_scored": 1.976,
+      "avg_conceded": 1.038,
+      "home_avg_scored": 2.0,
+      "home_avg_conceded": 1.316,
+      "away_avg_scored": 1.675,
+      "away_avg_conceded": 0.886,
+      "elo": 1555.49,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 4.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Ipswich Town": {
+      "played": 21,
+      "avg_scored": 0.96,
+      "avg_conceded": 2.12,
+      "home_avg_scored": 0.756,
+      "home_avg_conceded": 2.444,
+      "away_avg_scored": 0.909,
+      "away_avg_conceded": 1.818,
+      "elo": 1375.82,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Aston Villa": {
+      "played": 67,
+      "avg_scored": 1.772,
+      "avg_conceded": 1.16,
+      "home_avg_scored": 2.219,
+      "home_avg_conceded": 0.875,
+      "away_avg_scored": 1.365,
+      "away_avg_conceded": 1.365,
+      "elo": 1657.38,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Real Betis": {
+      "played": 14,
+      "avg_scored": 1.065,
+      "avg_conceded": 1.213,
+      "home_avg_scored": 1.269,
+      "home_avg_conceded": 1.231,
+      "away_avg_scored": 1.286,
+      "away_avg_conceded": 1.286,
+      "elo": 1547.14,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Rayo Vallecano": {
+      "played": 39,
+      "avg_scored": 1.118,
+      "avg_conceded": 1.319,
+      "home_avg_scored": 1.526,
+      "home_avg_conceded": 1.211,
+      "away_avg_scored": 0.765,
+      "away_avg_conceded": 1.554,
+      "elo": 1495.49,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Elche": {
+      "played": 29,
+      "avg_scored": 1.418,
+      "avg_conceded": 1.714,
+      "home_avg_scored": 1.543,
+      "home_avg_conceded": 1.743,
+      "away_avg_scored": 1.154,
+      "away_avg_conceded": 1.462,
+      "elo": 1452.04,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 3.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Real Madrid": {
+      "played": 63,
+      "avg_scored": 2.328,
+      "avg_conceded": 1.185,
+      "home_avg_scored": 2.725,
+      "home_avg_conceded": 1.006,
+      "away_avg_scored": 1.967,
+      "away_avg_conceded": 1.333,
+      "elo": 1746.48,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Alaves": {
+      "played": 40,
+      "avg_scored": 1.402,
+      "avg_conceded": 1.368,
+      "home_avg_scored": 1.368,
+      "home_avg_conceded": 1.158,
+      "away_avg_scored": 1.372,
+      "away_avg_conceded": 1.583,
+      "elo": 1508.95,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Frosinone": {
+      "played": 13,
+      "avg_scored": 2.389,
+      "avg_conceded": 1.111,
+      "home_avg_scored": 2.778,
+      "home_avg_conceded": 0.667,
+      "away_avg_scored": 1.5,
+      "away_avg_conceded": 2.333,
+      "elo": 1534.08,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 3.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Parma": {
+      "played": 36,
+      "avg_scored": 0.709,
+      "avg_conceded": 1.861,
+      "home_avg_scored": 0.833,
+      "home_avg_conceded": 1.833,
+      "away_avg_scored": 0.677,
+      "away_avg_conceded": 1.75,
+      "elo": 1380.08,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 3.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Torino": {
+      "played": 36,
+      "avg_scored": 1.228,
+      "avg_conceded": 1.544,
+      "home_avg_scored": 1.313,
+      "home_avg_conceded": 1.323,
+      "away_avg_scored": 1.167,
+      "away_avg_conceded": 1.722,
+      "elo": 1471.43,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Lazio": {
+      "played": 44,
+      "avg_scored": 1.873,
+      "avg_conceded": 1.0,
+      "home_avg_scored": 1.833,
+      "home_avg_conceded": 1.25,
+      "away_avg_scored": 1.905,
+      "away_avg_conceded": 0.714,
+      "elo": 1687.01,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Hamburger SV": {
+      "played": 28,
+      "avg_scored": 0.82,
+      "avg_conceded": 1.514,
+      "home_avg_scored": 1.245,
+      "home_avg_conceded": 1.179,
+      "away_avg_scored": 0.5,
+      "away_avg_conceded": 2.143,
+      "elo": 1448.12,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Mainz": {
+      "played": 38,
+      "avg_scored": 1.277,
+      "avg_conceded": 1.579,
+      "home_avg_scored": 1.405,
+      "home_avg_conceded": 1.297,
+      "away_avg_scored": 1.053,
+      "away_avg_conceded": 1.947,
+      "elo": 1458.95,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Union Berlin": {
+      "played": 39,
+      "avg_scored": 1.071,
+      "avg_conceded": 1.67,
+      "home_avg_scored": 1.1,
+      "home_avg_conceded": 1.45,
+      "away_avg_scored": 1.05,
+      "away_avg_conceded": 1.851,
+      "elo": 1412.69,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Paderborn": {
+      "played": 7,
+      "avg_scored": 3.7,
+      "avg_conceded": 1.2,
+      "home_avg_scored": 4.1,
+      "home_avg_conceded": 1.0,
+      "away_avg_scored": 0.5,
+      "away_avg_conceded": 1.5,
+      "elo": 1508.92,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 8.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Schalke": {
+      "played": 6,
+      "avg_scored": 0.52,
+      "avg_conceded": 3.8,
+      "home_avg_scored": 0.0,
+      "home_avg_conceded": 1.0,
+      "away_avg_scored": 0.7,
+      "away_avg_conceded": 3.8,
+      "elo": 1449.29,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 8.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Stuttgart": {
+      "played": 65,
+      "avg_scored": 1.81,
+      "avg_conceded": 1.663,
+      "home_avg_scored": 1.744,
+      "home_avg_conceded": 1.432,
+      "away_avg_scored": 1.871,
+      "away_avg_conceded": 1.903,
+      "elo": 1520.56,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Eintracht Frankfurt": {
+      "played": 53,
+      "avg_scored": 1.556,
+      "avg_conceded": 1.609,
+      "home_avg_scored": 1.6,
+      "home_avg_conceded": 1.44,
+      "away_avg_scored": 1.487,
+      "away_avg_conceded": 1.726,
+      "elo": 1503.43,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Angers": {
+      "played": 37,
+      "avg_scored": 1.037,
+      "avg_conceded": 2.111,
+      "home_avg_scored": 1.156,
+      "home_avg_conceded": 2.2,
+      "away_avg_scored": 0.75,
+      "away_avg_conceded": 1.625,
+      "elo": 1379.39,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 5.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Lens": {
+      "played": 44,
+      "avg_scored": 1.815,
+      "avg_conceded": 1.578,
+      "home_avg_scored": 1.45,
+      "home_avg_conceded": 1.55,
+      "away_avg_scored": 1.845,
+      "away_avg_conceded": 1.566,
+      "elo": 1495.21,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 5.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Le Havre": {
+      "played": 39,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.964,
+      "home_avg_scored": 0.866,
+      "home_avg_conceded": 2.105,
+      "away_avg_scored": 1.167,
+      "away_avg_conceded": 1.667,
+      "elo": 1341.25,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 3.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Strasbourg": {
+      "played": 35,
+      "avg_scored": 1.91,
+      "avg_conceded": 1.753,
+      "home_avg_scored": 1.667,
+      "home_avg_conceded": 1.556,
+      "away_avg_scored": 2.007,
+      "away_avg_conceded": 2.048,
+      "elo": 1476.95,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 3.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Le Mans": {
+      "played": 12,
+      "avg_scored": 1.595,
+      "avg_conceded": 1.579,
+      "home_avg_scored": 1.618,
+      "home_avg_conceded": 1.509,
+      "away_avg_scored": 1.333,
+      "away_avg_conceded": 2.0,
+      "elo": 1495.51,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Nice": {
+      "played": 55,
+      "avg_scored": 1.531,
+      "avg_conceded": 1.48,
+      "home_avg_scored": 2.006,
+      "home_avg_conceded": 1.392,
+      "away_avg_scored": 0.857,
+      "away_avg_conceded": 1.607,
+      "elo": 1481.45,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 4.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Troyes": {
+      "played": 12,
+      "avg_scored": 0.942,
+      "avg_conceded": 2.496,
+      "home_avg_scored": 1.333,
+      "home_avg_conceded": 2.0,
+      "away_avg_scored": 0.618,
+      "away_avg_conceded": 2.218,
+      "elo": 1453.86,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 4.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Lorient": {
+      "played": 22,
+      "avg_scored": 0.925,
+      "avg_conceded": 1.46,
+      "home_avg_scored": 1.167,
+      "home_avg_conceded": 1.75,
+      "away_avg_scored": 0.899,
+      "away_avg_conceded": 1.011,
+      "elo": 1487.6,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Everton": {
+      "played": 40,
+      "avg_scored": 1.23,
+      "avg_conceded": 1.138,
+      "home_avg_scored": 1.425,
+      "home_avg_conceded": 1.047,
+      "away_avg_scored": 1.05,
+      "away_avg_conceded": 1.25,
+      "elo": 1550.51,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Brighton & Hove Albion": {
+      "played": 21,
+      "avg_scored": 1.64,
+      "avg_conceded": 1.24,
+      "home_avg_scored": 1.382,
+      "home_avg_conceded": 1.073,
+      "away_avg_scored": 2.444,
+      "away_avg_conceded": 1.556,
+      "elo": 1601.83,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Newcastle United": {
+      "played": 20,
+      "avg_scored": 1.499,
+      "avg_conceded": 1.247,
+      "home_avg_scored": 2.0,
+      "home_avg_conceded": 1.4,
+      "away_avg_scored": 1.175,
+      "away_avg_conceded": 1.404,
+      "elo": 1523.02,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Fulham": {
+      "played": 39,
+      "avg_scored": 1.165,
+      "avg_conceded": 1.435,
+      "home_avg_scored": 1.298,
+      "home_avg_conceded": 1.404,
+      "away_avg_scored": 1.087,
+      "away_avg_conceded": 1.391,
+      "elo": 1527.34,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Tottenham Hotspur": {
+      "played": 34,
+      "avg_scored": 1.547,
+      "avg_conceded": 1.385,
+      "home_avg_scored": 1.333,
+      "home_avg_conceded": 1.333,
+      "away_avg_scored": 1.658,
+      "away_avg_conceded": 1.562,
+      "elo": 1458.87,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Valencia": {
+      "played": 40,
+      "avg_scored": 1.138,
+      "avg_conceded": 1.345,
+      "home_avg_scored": 1.09,
+      "home_avg_conceded": 1.224,
+      "away_avg_scored": 1.211,
+      "away_avg_conceded": 1.526,
+      "elo": 1540.37,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Osasuna": {
+      "played": 38,
+      "avg_scored": 1.169,
+      "avg_conceded": 1.313,
+      "home_avg_scored": 1.478,
+      "home_avg_conceded": 1.13,
+      "away_avg_scored": 0.745,
+      "away_avg_conceded": 1.637,
+      "elo": 1436.71,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Udinese": {
+      "played": 35,
+      "avg_scored": 1.234,
+      "avg_conceded": 1.427,
+      "home_avg_scored": 1.098,
+      "home_avg_conceded": 1.373,
+      "away_avg_scored": 1.438,
+      "away_avg_conceded": 1.688,
+      "elo": 1435.08,
+      "form": {
+        "points": 3.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Fiorentina": {
+      "played": 36,
+      "avg_scored": 1.063,
+      "avg_conceded": 1.709,
+      "home_avg_scored": 1.0,
+      "home_avg_conceded": 1.765,
+      "away_avg_scored": 1.23,
+      "away_avg_conceded": 1.738,
+      "elo": 1413.59,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 1.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Sassuolo": {
+      "played": 23,
+      "avg_scored": 1.004,
+      "avg_conceded": 1.599,
+      "home_avg_scored": 0.967,
+      "home_avg_conceded": 1.785,
+      "away_avg_scored": 1.273,
+      "away_avg_conceded": 1.727,
+      "elo": 1449.45,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Napoli": {
+      "played": 43,
+      "avg_scored": 1.443,
+      "avg_conceded": 1.12,
+      "home_avg_scored": 1.65,
+      "home_avg_conceded": 1.0,
+      "away_avg_scored": 1.398,
+      "away_avg_conceded": 1.316,
+      "elo": 1557.11,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 0.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Freiburg": {
+      "played": 48,
+      "avg_scored": 1.533,
+      "avg_conceded": 1.513,
+      "home_avg_scored": 1.92,
+      "home_avg_conceded": 1.364,
+      "away_avg_scored": 1.083,
+      "away_avg_conceded": 1.625,
+      "elo": 1594.26,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "RB Leipzig": {
+      "played": 46,
+      "avg_scored": 1.858,
+      "avg_conceded": 1.393,
+      "home_avg_scored": 2.2,
+      "home_avg_conceded": 1.2,
+      "away_avg_scored": 1.453,
+      "away_avg_conceded": 1.544,
+      "elo": 1615.07,
+      "form": {
+        "points": 1.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
+    },
+    "Auxerre": {
+      "played": 38,
+      "avg_scored": 1.253,
+      "avg_conceded": 1.614,
+      "home_avg_scored": 1.314,
+      "home_avg_conceded": 1.108,
+      "away_avg_scored": 1.333,
+      "away_avg_conceded": 2.167,
+      "elo": 1457.6,
+      "form": {
+        "points": 0.0,
+        "goals_scored": 0.0,
+        "goals_conceded": 2.0
+      },
+      "learned": 1,
+      "updated_at": "2026-11-29T18:10:34+01:00"
     }
   }
 }

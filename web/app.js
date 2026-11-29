@@ -19,6 +19,17 @@ const dateFormat = new Intl.DateTimeFormat("fr-FR", {
 const timeFormat = new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", minute: "2-digit" });
 const shortDateFormat = new Intl.DateTimeFormat("fr-FR", { day: "2-digit", month: "2-digit" });
 
+/* L'interface ne lit aucun fichier : toutes les données viennent de l'API
+   locale de l'IA (http://127.0.0.1:8001). */
+const API_BASE =
+  new URLSearchParams(window.location.search).get("api") ||
+  window.localStorage.getItem("pronostic-api") ||
+  `${window.location.protocol}//${window.location.hostname}:8001`;
+
+function api(path) {
+  return `${API_BASE.replace(/\/$/, "")}${path}`;
+}
+
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const state = {
@@ -227,8 +238,10 @@ function renderLiveBar() {
   if (!status) return;
 
   const lastReport = status.refresh && status.refresh.last_report;
+  const liveProblem =
+    !status.live_count && Boolean(status.live_error || status.live_stale);
   const failed =
-    (lastReport && lastReport.ok === false) || Boolean(status.live_error || status.live_stale);
+    liveProblem || Boolean(lastReport && lastReport.ok === false && !status.live_count);
   liveDot.className = "live-dot " + (failed ? "is-error" : status.generated_at ? "is-live" : "is-stale");
 
   if (failed) {
@@ -243,7 +256,9 @@ function renderLiveBar() {
   if (status.live_count) {
     pieces.push(`${status.live_count} en direct (${whenText(status.live_updated_at)})`);
   }
-  if (status.live_error || status.live_stale) pieces.push("flux direct indisponible");
+  if (!status.live_count && (status.live_error || status.live_stale)) {
+    pieces.push("flux direct indisponible");
+  }
   if (status.nba_count) pieces.push(`${status.nba_count} NBA`);
   if (status.scout) {
     pieces.push(`${status.scout.teams_discovered} équipes découvertes`);
@@ -570,7 +585,7 @@ function renderLiveList() {
 
 async function loadLive() {
   try {
-    const response = await fetch("/api/live");
+    const response = await fetch(api("/ui/live"));
     if (!response.ok) return;
     const payload = await readJson(response);
     state.live = payload.matches || [];
@@ -764,6 +779,8 @@ function renderLiveDetail(match) {
     })
   );
   detail.append(factsBlock);
+  detail.append(buildReportBlock(match));
+  detail.append(buildBettingBlock(match));
 
   /* Statistiques du match */
   const statsBlock = el("section", { className: "block" });
@@ -823,7 +840,7 @@ async function manualRefresh() {
   refreshButton.textContent = "Vérification…";
   liveText.textContent = "Vérification des données en cours…";
   try {
-    const response = await fetch("/api/refresh", { method: "POST" });
+    const response = await fetch(api("/ui/refresh"), { method: "POST" });
     const payload = await readJson(response);
     if (!response.ok) {
       liveText.textContent = payload.error || "Échec de la vérification.";
@@ -1415,6 +1432,281 @@ function buildRevisionPanel(match, events = []) {
   return block;
 }
 
+function bettingParams(match, odds = {}) {
+  const params = new URLSearchParams({ home: match.home_team, away: match.away_team });
+  if (match.league) params.set("league", match.league);
+  for (const [key, value] of Object.entries(odds)) {
+    if (value && Number(value) > 1) params.set(`odds_${key}`, value);
+  }
+  return params;
+}
+
+function renderBettingPayload(container, payload) {
+  container.replaceChildren();
+  if (!payload || !payload.markets) {
+    container.textContent = "Analyse indisponible.";
+    return;
+  }
+
+  const table = el("table", { className: "betting-table" });
+  table.append(
+    el("caption", {
+      text: "Cote équitable = 1 / probabilité du modèle. Compare-la avec la cote affichée par ton bookmaker.",
+    })
+  );
+  const head = el("tr");
+  for (const label of ["Marché", "Probabilité", "Cote équitable", "Cote saisie", "Écart", "Mise Kelly"]) {
+    head.append(el("th", { attrs: { scope: "col" }, text: label }));
+  }
+  const thead = el("thead");
+  thead.append(head);
+  table.append(thead);
+
+  const evaluated = new Map((payload.evaluated || []).map((item) => [item.key, item]));
+  const body = el("tbody");
+  for (const item of payload.markets.slice(0, 16)) {
+    const row = el("tr");
+    const offer = evaluated.get(item.key);
+    row.append(
+      el("td", { text: item.label }),
+      el("td", { className: "mono", text: percent(item.probability) }),
+      el("td", { className: "mono", text: item.fair_odds ? item.fair_odds.toFixed(2) : "—" }),
+      el("td", {
+        className: "mono",
+        text: offer ? offer.offered_odds.toFixed(2) : "—",
+      })
+    );
+    const edgeCell = el("td", { className: "mono" });
+    if (offer) {
+      edgeCell.textContent = `${offer.edge > 0 ? "+" : ""}${(offer.edge * 100).toFixed(1)} %`;
+      edgeCell.classList.add(offer.edge > 0.02 ? "value-pos" : "value-neg");
+    } else {
+      edgeCell.textContent = "—";
+    }
+    row.append(edgeCell);
+    row.append(
+      el("td", {
+        className: "mono",
+        text: offer ? `${(offer.kelly_fraction * 100).toFixed(1)} %` : "—",
+      })
+    );
+    body.append(row);
+  }
+  table.append(body);
+  container.append(table);
+
+  if (payload.bookmaker_margin != null) {
+    container.append(
+      el("p", {
+        className: "grid-hint",
+        text: `Marge du bookmaker sur le 1X2 : ${payload.bookmaker_margin.toFixed(1)} %. Plus elle est élevée, moins les cotes sont avantageuses.`,
+      })
+    );
+  }
+
+  const reasons = el("ul", { className: "betting-reason" });
+  for (const factor of payload.reasoning || []) {
+    const li = el("li");
+    li.append(
+      el("b", { text: factor.factor }),
+      el("span", { text: factor.reading }),
+      el("i", { text: `${factor.direction} · ${(factor.weight * 100).toFixed(0)}%` })
+    );
+    reasons.append(li);
+  }
+  container.append(el("h4", { className: "block-title", text: "Raisonnement de l'IA", style: { marginTop: "18px" } }), reasons);
+  container.append(el("p", { className: "betting-note", text: payload.disclaimer || "" }));
+}
+
+function renderReportPayload(container, report) {
+  container.replaceChildren();
+  if (!report) {
+    container.textContent = "Analyse indisponible.";
+    return;
+  }
+
+  container.append(el("p", { className: "report-summary", text: report.summary }));
+
+  const grid = el("div", { className: "report-grid" });
+  const cards = [];
+
+  const keyCard = el("div", { className: "report-card" });
+  keyCard.append(el("h4", { text: "Points clés" }));
+  const keyList = el("ul");
+  for (const item of report.key_points || []) {
+    keyList.append(
+      el("li", { text: `${item.factor} : ${item.reading} (${item.direction})` })
+    );
+  }
+  keyCard.append(keyList);
+  cards.push(keyCard);
+
+  const strengthCard = el("div", { className: "report-card" });
+  strengthCard.append(el("h4", { text: "Forces et faiblesses" }));
+  const strengthList = el("ul");
+  for (const [label, values] of [
+    [`Forces ${report.home_team}`, (report.strengths?.home || []).map((v) => `${v} (domicile)`)],
+    [`Forces ${report.away_team}`, (report.strengths?.away || []).map((v) => `${v} (extérieur)`)],
+    ["Points de vigilance", report.weaknesses || []],
+  ]) {
+    if (values.length) strengthList.append(el("li", { text: `${label} : ${values.join(", ")}` }));
+  }
+  strengthCard.append(strengthList);
+  cards.push(strengthCard);
+
+  const momentum = report.momentum || {};
+  if (momentum.available) {
+    const momentumCard = el("div", { className: "report-card" });
+    momentumCard.append(el("h4", { text: `Momentum — ${momentum.label}` }));
+    const ul = el("ul", { className: "event-list" });
+    for (const signal of momentum.signals || []) {
+      const li = el("li");
+      li.append(
+        el("span", { className: "event-time", text: signal.label }),
+        el("span", { text: `${signal.home.toFixed(0)} % / ${signal.away.toFixed(0)} %` })
+      );
+      ul.append(li);
+    }
+    momentumCard.append(ul);
+    cards.push(momentumCard);
+  }
+
+  const scenarioCard = el("div", { className: "report-card" });
+  scenarioCard.append(el("h4", { text: "Scénarios" }));
+  const scenarioList = el("ol");
+  for (const scenario of report.scenarios || []) {
+    scenarioList.append(
+      el("li", { text: `${scenario.title} : ${scenario.reading}` })
+    );
+  }
+  scenarioCard.append(scenarioList);
+  cards.push(scenarioCard);
+
+  if ((report.events || []).length) {
+    const eventsCard = el("div", { className: "report-card" });
+    eventsCard.append(el("h4", { text: "Événements du match" }));
+    const eventsList = el("ul", { className: "event-list" });
+    for (const event of report.events) {
+      const li = el("li");
+      li.append(
+        el("span", { className: "event-time", text: event.minute != null ? `${event.minute}'` : "—" }),
+        el("span", {
+          text: `${event.type}${event.team ? " · " + event.team : ""}${event.detail ? " · " + event.detail : ""}${event.score ? " · " + event.score : ""}`,
+        })
+      );
+      eventsList.append(li);
+    }
+    eventsCard.append(eventsList);
+    cards.push(eventsCard);
+  }
+
+  for (const card of cards) grid.append(card);
+  container.append(grid);
+  container.append(el("p", { className: "report-note", text: report.note || "" }));
+}
+
+function buildReportBlock(match) {
+  const section = el("section", { className: "block" });
+  section.append(el("h3", { className: "block-title", text: "Analyse Events IA" }));
+  const details = el("details", { className: "report-details" });
+  details.append(
+    el("summary", {
+      text: "Récit, points clés, momentum, événements et scénarios",
+    })
+  );
+  const content = el("div", { className: "report-content", text: "Analyse en cours…" });
+  details.append(content);
+  section.append(details);
+
+  const params = bettingParams(match);
+  fetch(api(`/ui/report?${params.toString()}`))
+    .then((response) => (response.ok ? response.json() : null))
+    .then((report) => {
+      if (report) renderReportPayload(content, report);
+      else content.textContent = "Analyse indisponible.";
+    })
+    .catch(() => {
+      content.textContent = "API IA injoignable.";
+    });
+
+  return section;
+}
+
+function buildBettingBlock(match) {
+  const section = el("section", { className: "block" });
+  section.append(el("h3", { className: "block-title", text: "Lecture paris & raisonnement" }));
+
+  const details = el("details", { className: "betting-details" });
+  details.append(
+    el("summary", { text: "Voir les marchés, les cotes équitables et le raisonnement" })
+  );
+  const content = el("div", { className: "betting-content" });
+  const form = el("form", { className: "betting-form" });
+  const inputs = {};
+  for (const [key, label] of [["1", "Cote 1"], ["X", "Cote X"], ["2", "Cote 2"]]) {
+    const field = el("div");
+    const input = el("input", {
+      attrs: {
+        type: "number",
+        step: "0.01",
+        min: "1.01",
+        inputmode: "decimal",
+        placeholder: "—",
+        "aria-label": label,
+      },
+    });
+    inputs[key] = input;
+    field.append(el("label", { text: label }), input);
+    form.append(field);
+  }
+  const button = el("button", {
+    className: "btn btn-inline",
+    attrs: { type: "submit" },
+    text: "Évaluer les cotes",
+  });
+  const buttonField = el("div");
+  buttonField.style.alignSelf = "end";
+  buttonField.append(button);
+  form.append(buttonField);
+
+  const results = el("div", { className: "betting-results", text: "Analyse en cours…" });
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const params = bettingParams(match, {
+      "1": inputs["1"].value,
+      X: inputs.X.value,
+      "2": inputs["2"].value,
+    });
+    try {
+      const response = await fetch(api(`/ui/betting?${params.toString()}`));
+      const payload = await readJson(response);
+      if (!response.ok) {
+        results.textContent = payload.error || "Analyse indisponible.";
+        return;
+      }
+      renderBettingPayload(results, payload);
+    } catch {
+      results.textContent = "API IA injoignable.";
+    }
+  });
+
+  content.append(form, results);
+  details.append(content);
+  section.append(details);
+
+  const params = bettingParams(match);
+  fetch(api(`/ui/betting?${params.toString()}`))
+    .then((response) => (response.ok ? response.json() : null))
+    .then((payload) => {
+      if (payload) renderBettingPayload(results, payload);
+    })
+    .catch(() => {
+      results.textContent = "Analyse indisponible.";
+    });
+
+  return section;
+}
+
 function renderDetail(match, options = {}) {
   detail.replaceChildren();
   state.multi = false;
@@ -1535,6 +1827,8 @@ function renderDetail(match, options = {}) {
   );
   factsBlock.append(facts);
   detail.append(factsBlock);
+  detail.append(buildReportBlock(match));
+  detail.append(buildBettingBlock(match));
 
   /* Décomposition du modèle */
   const breakdown = el("section", { className: "block" });
@@ -1559,7 +1853,7 @@ function renderDetail(match, options = {}) {
     home: match.home_team,
     away: match.away_team,
   });
-  fetch(`/api/history?${params.toString()}`)
+  fetch(api(`/ui/history?${params.toString()}`))
     .then((response) => (response.ok ? response.json() : null))
     .then((payload) => {
       if (!payload || !payload.events || payload.events.length === 0) return;
@@ -1786,7 +2080,7 @@ async function readJson(response) {
 
 async function loadMeta() {
   try {
-    const response = await fetch("/api/meta");
+    const response = await fetch(api("/ui/meta"));
     if (response.ok) applyMeta(await readJson(response));
   } catch {
     /* silencieux : la page reste utilisable sans méta */
@@ -1795,7 +2089,7 @@ async function loadMeta() {
 
 async function loadFlags() {
   try {
-    const response = await fetch("/api/flags");
+    const response = await fetch(api("/ui/flags"));
     if (!response.ok) return;
     state.flags = (await readJson(response)).flags || {};
   } catch {
@@ -1805,7 +2099,7 @@ async function loadFlags() {
 
 async function loadBadges() {
   try {
-    const response = await fetch("/api/badges");
+    const response = await fetch(api("/ui/badges"));
     if (!response.ok) return;
     state.badges = (await readJson(response)).badges || { football: {}, nba: {} };
   } catch {
@@ -1815,7 +2109,7 @@ async function loadBadges() {
 
 async function loadNba() {
   try {
-    const response = await fetch("/api/nba");
+    const response = await fetch(api("/ui/nba"));
     if (!response.ok) return;
     const payload = await readJson(response);
     const previous = window.lastNbaAt;
@@ -1833,7 +2127,7 @@ async function loadNba() {
 
 async function loadTeams() {
   try {
-    const response = await fetch("/api/teams");
+    const response = await fetch(api("/ui/teams"));
     if (!response.ok) return;
     const payload = await readJson(response);
     for (const team of payload.teams || []) {
@@ -1846,19 +2140,19 @@ async function loadTeams() {
 
 async function loadStatus() {
   try {
-    const response = await fetch("/api/status");
+    const response = await fetch(api("/ui/status"));
     if (!response.ok) return;
     state.status = await readJson(response);
     renderLiveBar();
   } catch {
-    liveText.textContent = "Serveur injoignable";
+    liveText.textContent = "API IA injoignable — lance lancer_api.bat (port 8001)";
     liveDot.className = "live-dot is-error";
   }
 }
 
 async function loadChanges() {
   try {
-    const response = await fetch("/api/changes?limit=60");
+    const response = await fetch(api("/ui/changes?limit=60"));
     if (!response.ok) return;
     state.changes = (await readJson(response)).changes || [];
     renderChanges();
@@ -1875,7 +2169,7 @@ async function loadMatches(options = {}) {
   if (state.query) params.set("q", state.query);
 
   try {
-    const response = await fetch(`/api/matches?${params.toString()}`);
+    const response = await fetch(api(`/ui/matches?${params.toString()}`));
     const payload = await readJson(response);
 
     if (!response.ok) {
@@ -1924,9 +2218,12 @@ async function loadMatches(options = {}) {
     else selectMatch(index);
   } catch (error) {
     empty.hidden = false;
-    empty.textContent = "Serveur injoignable. Relance python web/server.py.";
+    empty.textContent = "API IA injoignable : lance lancer_api.bat (port 8001).";
     detail.replaceChildren(
-      el("p", { className: "placeholder", text: `Erreur réseau : ${error.message}` })
+      el("p", {
+        className: "placeholder",
+        text: "L'interface attend l'API locale. Elle se reconnectera automatiquement dès qu'elle répond.",
+      })
     );
   }
 }
@@ -2049,7 +2346,7 @@ form.addEventListener("submit", async (event) => {
   if (league) params.set("league", league);
 
   try {
-    const response = await fetch(`/api/predict?${params.toString()}`);
+    const response = await fetch(api(`/ui/predict?${params.toString()}`));
     const payload = await readJson(response);
 
     if (!response.ok) {
@@ -2111,6 +2408,24 @@ async function boot() {
   today.textContent = dateFormat.format(new Date());
   clockTimer = window.setInterval(tickCountdown, 1000);
   schedulePoll();
+
+  if (!state.status) {
+    let tries = 0;
+    const retry = window.setInterval(async () => {
+      tries += 1;
+      await Promise.all([
+        loadStatus(),
+        loadMeta(),
+        loadFlags(),
+        loadBadges(),
+        loadChanges(),
+        loadLive(),
+        loadNba(),
+      ]);
+      await loadMatches();
+      if (state.status || tries >= 8) window.clearInterval(retry);
+    }, 4000);
+  }
 }
 
 boot();

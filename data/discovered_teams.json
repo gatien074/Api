@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:35:30+01:00",
+  "updated_at": "2026-11-29T18:09:58+01:00",
   "teams": {
     "afcbournemouth": {
       "name": "AFC Bournemouth",
@@ -2947,7 +2947,7 @@
   "sources": {
     "goal": {
       "ok": false,
-      "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795822488789-63tt74n"
+      "error": "Rate limit exceeded code=RATE_LIMIT_EXCEEDED status=429 correlation_id=gw-1795972157888-hrp7t2l"
     },
     "espn_soccer": {
       "ok": true,

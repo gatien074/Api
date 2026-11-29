@@ -7,11 +7,15 @@ en cours, afin de recalculer les probabilités en direct.
 
 from __future__ import annotations
 
+import json
 import re
+import urllib.request
+from datetime import datetime
 from typing import Any, Dict, List, Optional
 
 from goal_api import GoalAPI
 
+from . import live_service
 from .live_service import api_key
 
 # Compétitions suivies par le modèle. Le suffixe « - League Phase » est accepté,
@@ -160,14 +164,95 @@ def _parse_fixture(
     }
 
 
+ESPN_LIVE_LEAGUES = {
+    "eng.1": "Premier League",
+    "esp.1": "La Liga",
+    "ita.1": "Serie A",
+    "ger.1": "Bundesliga",
+    "fra.1": "Ligue 1",
+    "uefa.champions": "UEFA Champions League",
+    "uefa.europa": "UEFA Europa League",
+}
+
+
+def _espn_live() -> List[Dict[str, Any]]:
+    """Repli live football : flux public ESPN, sans clé ni quota GOAL."""
+    from prediction import data_scout
+    from prediction.model import FootballModel
+
+    known = list(FootballModel.load(str(live_service.MODEL_PATH)).team_stats)
+    results: List[Dict[str, Any]] = []
+    for slug, league_name in ESPN_LIVE_LEAGUES.items():
+        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(request, timeout=12) as response:
+                payload = json.load(response)
+        except Exception:  # noqa: BLE001
+            continue
+        for event in payload.get("events") or []:
+            comp = (event.get("competitions") or [{}])[0]
+            info = comp.get("status") or {}
+            if info.get("type", {}).get("state") != "in":
+                continue
+            competitors = comp.get("competitors") or []
+            home = next((c for c in competitors if c.get("homeAway") == "home"), None)
+            away = next((c for c in competitors if c.get("homeAway") == "away"), None)
+            if not home or not away:
+                continue
+
+            def score(team: dict) -> int:
+                raw = team.get("score")
+                if isinstance(raw, dict):
+                    raw = raw.get("value")
+                try:
+                    return int(float(raw))
+                except (TypeError, ValueError):
+                    return 0
+
+            clock = str(info.get("displayClock") or "")
+            period = int(info.get("period") or 1)
+            numbers = re.findall(r"\d+", clock)
+            clock_minutes = int(numbers[0]) if numbers else 0
+            minute = min(90, max(1, (period - 1) * 45 + clock_minutes))
+            home_name = home["team"].get("displayName") or home["team"]["name"]
+            away_name = away["team"].get("displayName") or away["team"]["name"]
+            results.append(
+                {
+                    "fixture_id": f"espn-{event.get('id')}",
+                    "date": str(event.get("date") or "")[:10],
+                    "league": league_name,
+                    "home_team": data_scout.resolve(home_name, known) or home_name,
+                    "away_team": data_scout.resolve(away_name, known) or away_name,
+                    "home_score": score(home),
+                    "away_score": score(away),
+                    "status": "LIVE",
+                    "period": period,
+                    "clock": clock,
+                    "minute": minute,
+                    "clock_updated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+                    "stats": {},
+                    "events": [],
+                }
+            )
+    return results
+
+
 def fetch_live(limit: int = 40, tracked_only: bool = True) -> List[Dict[str, Any]]:
-    """Matchs en direct avec score, minute, statistiques et événements."""
+    """Matchs en direct avec score, minute, statistiques et événements.
+
+    GOAL API d'abord ; si elle est indisponible ou sans match live suivi,
+    repli automatique sur le flux public ESPN.
+    """
     key = api_key()
     if not key:
-        raise RuntimeError("Clé GOAL_API_KEY absente.")
+        return _espn_live()
     client = GoalAPI(api_key=key)
     try:
-        payload = client.fixtures.live()
+        try:
+            payload = client.fixtures.live()
+        except Exception:  # noqa: BLE001 - quota / incident GOAL : on bascule
+            return _espn_live()
         fixtures = payload.get("data") or []
         # L'endpoint peut renvoyer des matchs qui viennent de se terminer :
         # seuls les matchs réellement en cours doivent rester dans le direct.
@@ -195,6 +280,8 @@ def fetch_live(limit: int = 40, tracked_only: bool = True) -> List[Dict[str, Any
                 except Exception:  # noqa: BLE001 - événements optionnels
                     events = {}
             results.append(_parse_fixture(fixture, stats, events))
+        if not results:
+            return _espn_live()
         return results
     finally:
         client.close()

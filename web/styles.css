@@ -141,6 +141,226 @@ body {
   border-bottom: 1px solid var(--line-strong);
 }
 
+.report-details {
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.report-details summary {
+  cursor: pointer;
+  padding: 12px 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.report-details summary:hover {
+  background: var(--paper);
+}
+
+.report-content {
+  padding: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.report-summary {
+  margin: 0 0 14px;
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.report-card {
+  background: var(--surface);
+  padding: 12px 14px;
+}
+
+.report-card h4 {
+  margin: 0 0 8px;
+  font-size: 0.74rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.report-card ul,
+.report-card ol {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.report-card li + li {
+  margin-top: 5px;
+}
+
+.event-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event-list li {
+  display: flex;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.76rem;
+}
+
+.event-list .event-time {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  min-width: 36px;
+  color: var(--home);
+}
+
+.report-note {
+  margin: 14px 0 0;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.betting-details {
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.betting-details summary {
+  cursor: pointer;
+  padding: 12px 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.betting-details summary:hover {
+  background: var(--paper);
+}
+
+.betting-content {
+  padding: 4px 14px 16px;
+  border-top: 1px solid var(--line);
+}
+
+.betting-form {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(70px, 1fr));
+  gap: 10px;
+  align-items: end;
+  margin: 14px 0;
+}
+
+.betting-form label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+
+.betting-form input {
+  font: inherit;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 7px 8px;
+  width: 100%;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+}
+
+.betting-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.76rem;
+}
+
+.betting-table caption {
+  text-align: left;
+  font-size: 0.7rem;
+  color: var(--muted);
+  padding: 6px 0 8px;
+}
+
+.betting-table th,
+.betting-table td {
+  padding: 7px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+
+.betting-table th:first-child,
+.betting-table td:first-child {
+  text-align: left;
+}
+
+.betting-table thead th {
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.betting-table td.mono {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.value-pos {
+  color: var(--good);
+}
+
+.value-neg {
+  color: var(--bad);
+}
+
+.betting-reason {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.betting-reason li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 0.76rem;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--line);
+}
+
+.betting-reason b {
+  min-width: 118px;
+  font-weight: 600;
+}
+
+.betting-reason span {
+  color: var(--muted);
+  flex: 1;
+}
+
+.betting-reason i {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--muted);
+  font-style: normal;
+}
+
+.betting-note {
+  margin: 14px 0 0;
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
 .nba-note {
   margin-top: 14px;
   padding: 10px 12px;
